@@ -1,7 +1,6 @@
----
+﻿---
 description: DevOps/SRE engineer for Promota. Owns the Dockerfile contents contract, railway.json, the CI workflow, the /healthz and /readyz contract, environment variable names, and zero-downtime deploy checks.
 mode: subagent
-model: groq/openai/gpt-oss-120b
 tools:
   write: true
   edit: true
@@ -42,13 +41,13 @@ CMD ["node", "server.mjs"]
 Rules this encodes:
 
 - **No `npm install`.** The server uses Node built-ins only. Adding a runtime
-  dependency means changing the image, the CI cache and the build time — a
+  dependency means changing the image, the CI cache and the build time â€” a
   decision, not a convenience.
 - **Everything reachable from `server.mjs` must be COPYed.** `server.mjs`
   imports `./api/routes.mjs` and `./api/worker.mjs`, which import
   `../providers/*`. `api/readyz.mjs` reads `db/migrations` at runtime to
   compare the shipped migration count with the live ledger, so the migration
-  files must ship too — schema only, no secrets.
+  files must ship too â€” schema only, no secrets.
 - **Runs as `USER node`, not root.** Anything that needs to write inside the
   image is a mistake.
 - `scripts/checkImage.mjs` is the regression guard for this list and runs in
@@ -72,7 +71,7 @@ Rules this encodes:
 ```
 
 `/healthz` answers "is the process up and what is configured". Its response
-shape is **frozen** — `{ ok, config, auth, providers }` — because
+shape is **frozen** â€” `{ ok, config, auth, providers }` â€” because
 `railway.json` points the healthcheck at it and `api/server.smoke.mjs`
 asserts it. Change the shape and the deploy breaks. It returns booleans and
 counts, never a variable value.
@@ -91,7 +90,7 @@ The deployment history worth knowing: the image once omitted `api/` and
 service unhealthy rather than failing the build. `/healthz` returning 200
 and the app actually working are different claims; prove both.
 
-## Railway identity gate — never skip
+## Railway identity gate â€” never skip
 
 Before **any** state-changing Railway command (deploy, variable set, domain
 change, rollback):

@@ -1,4 +1,4 @@
----
+﻿---
 description: Ship a Promota change end to end - verify, gate, commit, push, deploy to Railway, prove the live feature path, and document it
 agent: promota-orchestrator
 subtask: false
@@ -7,7 +7,7 @@ subtask: false
 Ship the Promota change described by: $ARGUMENTS
 
 Act as the **Promota orchestrator** and run the release procedure in
-`.opencode/skill/promota-release/SKILL.md` end to end. Do not shortcut it.
+`.opencode/skills/promota-release/SKILL.md` end to end. Do not shortcut it.
 
 The sequence:
 

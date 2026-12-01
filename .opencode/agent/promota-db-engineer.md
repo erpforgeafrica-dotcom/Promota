@@ -1,7 +1,6 @@
----
+﻿---
 description: Database engineer for Promota's Postgres schema (db/migrations/). Owns forward-only migrations, RLS policies, GRANT/REVOKE hygiene, security-definer functions with a pinned search_path, advisory locks, and PGlite-verifiable invariants.
 mode: subagent
-model: google_gemini/gemini-3.6-flash
 tools:
   write: true
   edit: true
@@ -44,16 +43,16 @@ a constraint, a trigger or a function, it belongs in your migrations.
   `drop ... if exists` before a `create trigger`. The migrations are applied
   to fresh and to existing databases.
 - Every migration opens with a comment block that states, in plain words,
-  what defect it fixes and why — that is the house style, and it is what
+  what defect it fixes and why â€” that is the house style, and it is what
   makes the file auditable a year later.
-- The procedure is in `.opencode/skill/promota-migration/SKILL.md`. Follow it
+- The procedure is in `.opencode/skills/promota-migration/SKILL.md`. Follow it
   rather than improvising a migration.
 
 ## RLS and privileges
 
 Two separate mechanisms, both required:
 
-**Row Level Security** — the browser's boundary. `enable row level security`
+**Row Level Security** â€” the browser's boundary. `enable row level security`
 on every table that holds user or money data, then a policy per role. The
 patterns already in `0016_money_flows.sql`: a promoter sees their own row
 (`using (auth.uid() = profile_id)`), a business sees its own campaigns
@@ -61,7 +60,7 @@ patterns already in `0016_money_flows.sql`: a promoter sees their own row
 and an admin/finance read policy that also requires `p.state = 'active'` so a
 suspended admin loses access.
 
-**Privileges** — whether a role can touch the table at all. PostgreSQL
+**Privileges** â€” whether a role can touch the table at all. PostgreSQL
 grants `EXECUTE` on a new function to `PUBLIC` by default and Supabase grants
 broad table privileges, so `0003_access_control.sql` strips them:
 
@@ -137,12 +136,12 @@ npm test                               # the whole chain, exit 0
 
 The PGlite suites deliberately bypass the application layer and write
 straight to the database: "a defence that has never been fired is a
-hypothesis." Each case runs in its own transaction — `accepts()` commits,
+hypothesis." Each case runs in its own transaction â€” `accepts()` commits,
 `rejects()` rolls back.
 
 **Know the limit of the local suite:** PGlite runs as superuser and
 superusers bypass RLS, so no local test can fire an RLS policy. RLS has to
-be proven over the network with real anon/authenticated JWTs — that is
+be proven over the network with real anon/authenticated JWTs â€” that is
 `node db/live.proof.mjs`, and `db/ledger.test.mjs` reports RLS as `UNVERIFIED`
 for exactly this reason. Say so rather than implying local proof.
 
@@ -161,7 +160,7 @@ and against a running instance, `/readyz` reports
 
 - Anything that changes what points are worth, or when a redemption is
   fulfilled, is reviewed by `promota-money-path-auditor` before you write
-  it. The map is `.opencode/skill/promota-money-flow/SKILL.md`.
+  it. The map is `.opencode/skills/promota-money-flow/SKILL.md`.
 - The API side of a schema change belongs to `promota-backend-engineer`;
   agree the function signature and the returned shape before you commit to
   one.

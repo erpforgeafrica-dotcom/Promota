@@ -1,4 +1,4 @@
----
+﻿---
 name: promota-money-flow
 description: "How to touch the Promota points, redemption and payout path without breaking idempotency or introducing a false success. Maps every table, function, provider call and state transition on the points -> data -> cash flow, and lists the traps that have already caused real defects."
 metadata:
@@ -78,7 +78,7 @@ change does not reintroduce them.
 **Amount-scoped idempotency key.** The old key was
 `redeem:<profile>:<kind>:<points>:<network>`. A promoter's legitimate second
 redemption of the same value looked like a replay: the API returned the old
-redemption id with no debit and no fulfilment — a silently unpaid promoter.
+redemption id with no debit and no fulfilment â€” a silently unpaid promoter.
 The key is now `redeem:<profile>:<nonce>`, with the nonce supplied per
 request.
 
@@ -103,7 +103,7 @@ That is why `providers/dataManager.mjs` requires an explicit delivered status
 **A webhook treated as proof.** The Flutterwave webhook is replayable and
 the body is caller-supplied. The authoritative amount and status come from
 `flw.verifyTransfer(id)`, by id, not from the body. The amount is converted
-as `Math.round(amountNaira) * 100` — integer naira to kobo, never a float
+as `Math.round(amountNaira) * 100` â€” integer naira to kobo, never a float
 times 100.
 
 **A topic with no handler silently dropped.** The worker used to mark an
@@ -111,13 +111,13 @@ unknown topic `dead`, which dropped the event. It now leaves the row queued
 and logs once, so a redeploy that adds the handler still drains it.
 
 **A negative balance guard that was too broad.** The first version of the
-balance guard fired on every `point_entries` insert and forbade corrections —
+balance guard fired on every `point_entries` insert and forbade corrections â€”
 but a reversal can legitimately drive the balance negative, because that
 negative number *is* the promoter's debt. The guard is now scoped to
 `new.kind = 'redemption'`. Widening it again breaks reversals; narrowing it
 lets a hand-run redemption overdraw.
 
-## The failover matrix — do not change the semantics
+## The failover matrix â€” do not change the semantics
 
 `providers/dataManager.mjs`:
 
@@ -149,7 +149,7 @@ The second and third are not implied by the first. A handler that parks a
 redemption as `failed` or `processing` and returns normally has delivered the
 *event*; it has not delivered the *bundle*. And a handler that swallows a
 provider error and returns normally has marked a row delivered while nothing
-happened — that is the defect this rule exists to prevent.
+happened â€” that is the defect this rule exists to prevent.
 
 ## Two gaps that are still open
 
@@ -168,14 +168,14 @@ closing them is a legitimate task.
 Until those are wired, a cash redemption is a debit with no transfer behind
 it. That is honest to state and dishonest to hide.
 
-## Changing the money path — the checklist
+## Changing the money path â€” the checklist
 
 Before writing code:
 
 - [ ] Which invariant does this touch? (1 fulfilment, 2 minting, 3
       idempotency/audit, 4 RLS, 5 evidence)
 - [ ] Does the rule belong in SQL? If it can be a constraint, a trigger or a
-      function, it goes in `db/migrations/` — see the `promota-migration`
+      function, it goes in `db/migrations/` â€” see the `promota-migration`
       skill.
 - [ ] What is the idempotency key, and is it request-scoped rather than
       amount-scoped?
@@ -208,8 +208,8 @@ it is the role that exists to catch exactly what you might have missed.
 
 ## Related
 
-- `.opencode/agent/promota-money-path-auditor.md` — the role that reviews this
-- `.opencode/agent/promota-backend-engineer.md` — the API side
-- `.opencode/agent/promota-db-engineer.md` — the SQL side
-- `.opencode/skill/promota-release/SKILL.md` — the release procedure that
+- `.opencode/agent/promota-money-path-auditor.md` â€” the role that reviews this
+- `.opencode/agent/promota-backend-engineer.md` â€” the API side
+- `.opencode/agent/promota-db-engineer.md` â€” the SQL side
+- `.opencode/skills/promota-release/SKILL.md` â€” the release procedure that
   carries these guarantees
