@@ -1,0 +1,286 @@
+{
+  "when": "2026-12-15T15:38:14.507Z",
+  "base": "https://promota.click",
+  "assets": {
+    "/index.html": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "liveSha256": "e1cdbdb45aa65cfb42836ba59b46ee836e89a4a6f3dfd2fb70a82c2c2fd2d3b8",
+      "localSha256": "ecebc6c8d551971ca3e704366ded6ae779e47a33234773b7eaaf2d35ee0396de",
+      "matchesLocal": false,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 21478
+    },
+    "/styles.css": {
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "liveSha256": "dd7c04b312d48d173e5e8a54c7dfc89049c66935e326c2435a49ed171d7991bd",
+      "localSha256": "56d6977ffee8ff2c578a19568b2098a1e000ebbea7ae2513315d8ee4c3de0bf3",
+      "matchesLocal": false,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 32587
+    },
+    "/landing.js": {
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "liveSha256": "002eb63e961b157be1b04bb60c26c978d9a12f46b9c2c3b2d3bccbc5515b1e76",
+      "localSha256": "e88f350c42c49203cff872adcdb0885cb7ddea2df59b0bbf6cbddca125fc5017",
+      "matchesLocal": false,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 13317
+    },
+    "/robots.txt": {
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "liveSha256": "d246d7bf9e48b3f375720754cb9cd2864b12998481101711a5ff709bf9b06fa8",
+      "localSha256": "d246d7bf9e48b3f375720754cb9cd2864b12998481101711a5ff709bf9b06fa8",
+      "matchesLocal": true,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 266
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "contentType": "application/xml; charset=utf-8",
+      "liveSha256": "74e0d60155ece09ffbd5d8895f396509353a9027c0e2b80bac9536a2bd8ea81d",
+      "localSha256": "74e0d60155ece09ffbd5d8895f396509353a9027c0e2b80bac9536a2bd8ea81d",
+      "matchesLocal": true,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 759
+    },
+    "/terms.html": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "liveSha256": "052c64799cb468d08daca493bdfddd35edf533ec98d1667f2022fafee5bcb7db",
+      "localSha256": "3f84167c4804fa0cf1661827a82ce61fa938ff712d6bf68b5da1a14e341de079",
+      "matchesLocal": false,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 9499
+    },
+    "/privacy.html": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "liveSha256": "e28a0b3609919a62017cb56ecadcc5937209b49d210946cc51061798d34a0136",
+      "localSha256": "33c7ec2be4ce0ccd198d1cb484bb4e301e9331c3050e0c19597ba33b4ff5d147",
+      "matchesLocal": false,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 9359
+    },
+    "/dashboard.html": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "liveSha256": "c82c415264ebe0006e8ade9d5064b7432a8314dfedd5a4120adc7b97dd94dd44",
+      "localSha256": "41783976b4f47297f9020aba3fe9cf84399c7ca94941c96bcf00cc415dbb5db9",
+      "matchesLocal": false,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 16509
+    },
+    "/admin.html": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "liveSha256": "32d4f52c29f887c775ffec841c24a1941b6023a2eb90632c0ad66aae3fb849e7",
+      "localSha256": "b8b9a5c1355e7ecc4bdc9bcfbdfa94d1c5109e5a1f099050b581e8456e707f86",
+      "matchesLocal": false,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 15163
+    },
+    "/business.html": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "liveSha256": "ce26148177ec4e6b9e23d44c79cb6e3618e942977aed38cb8d2db514469ac3a5",
+      "localSha256": "4e0d0116f4c172d2fdfb9b5caaaf282dea773e1ec490983933a6af0d09d786c2",
+      "matchesLocal": false,
+      "matchesLocalAfterLineEndingNormalization": true,
+      "bytes": 11156
+    }
+  },
+  "userAgents": {
+    "chrome": {
+      "status": 200,
+      "server": "hcdn",
+      "contentType": "text/html; charset=utf-8",
+      "bodySnippet": "<!DOCTYPE html> <html lang=\"en-NG\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta name=\"descr"
+    },
+    "googlebot": {
+      "status": 403,
+      "server": "hcdn",
+      "contentType": "text/html",
+      "bodySnippet": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\" /> <title> 403 Forbidden"
+    },
+    "googlebotSmartphone": {
+      "status": 403,
+      "server": "hcdn",
+      "contentType": "text/html",
+      "bodySnippet": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\" /> <title> 403 Forbidden"
+    },
+    "bingbot": {
+      "status": 403,
+      "server": "hcdn",
+      "contentType": "text/html",
+      "bodySnippet": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\" /> <title> 403 Forbidden"
+    },
+    "facebook": {
+      "status": 200,
+      "server": "hcdn",
+      "contentType": "text/html; charset=utf-8",
+      "bodySnippet": "<!DOCTYPE html> <html lang=\"en-NG\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta name=\"descr"
+    },
+    "twitter": {
+      "status": 200,
+      "server": "hcdn",
+      "contentType": "text/html; charset=utf-8",
+      "bodySnippet": "<!DOCTYPE html> <html lang=\"en-NG\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta name=\"descr"
+    }
+  },
+  "headers": {
+    "index": {
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "content-encoding": "br",
+        "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none', upgrade-insecure-requests",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Tue, 15 Dec 2026 15:38:15 GMT",
+        "panel": "hpanel",
+        "permissions-policy": "geolocation=(), camera=(), microphone=()",
+        "platform": "hostinger",
+        "referrer-policy": "no-referrer",
+        "server": "hcdn",
+        "strict-transport-security": "max-age=31536000; includeSubDomains",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-request-id": "b93b759f95523fcf83cb445933fdc4f2-int-edge10",
+        "x-hcdn-upstream-rt": "0.021"
+      }
+    },
+    "healthz": {
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-store",
+        "content-encoding": "br",
+        "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none', upgrade-insecure-requests",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Tue, 15 Dec 2026 15:38:16 GMT",
+        "panel": "hpanel",
+        "permissions-policy": "geolocation=(), camera=(), microphone=()",
+        "platform": "hostinger",
+        "referrer-policy": "no-referrer",
+        "server": "hcdn",
+        "strict-transport-security": "max-age=31536000; includeSubDomains",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-request-id": "b1aa990576212d009dd4d462381577ed-int-edge10",
+        "x-hcdn-upstream-rt": "0.019",
+        "x-ratelimit-remaining": "60"
+      }
+    },
+    "readyz": {
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-store",
+        "content-encoding": "br",
+        "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none', upgrade-insecure-requests",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Tue, 15 Dec 2026 15:38:16 GMT",
+        "panel": "hpanel",
+        "permissions-policy": "geolocation=(), camera=(), microphone=()",
+        "platform": "hostinger",
+        "referrer-policy": "no-referrer",
+        "server": "hcdn",
+        "strict-transport-security": "max-age=31536000; includeSubDomains",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-request-id": "10defee2c0b446f70d683dc5dd3d875f-int-edge10",
+        "x-hcdn-upstream-rt": "0.237",
+        "x-ratelimit-remaining": "60"
+      }
+    },
+    "robots": {
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "content-encoding": "br",
+        "content-length": "199",
+        "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none', upgrade-insecure-requests",
+        "content-type": "text/plain; charset=utf-8",
+        "date": "Tue, 15 Dec 2026 15:38:16 GMT",
+        "panel": "hpanel",
+        "permissions-policy": "geolocation=(), camera=(), microphone=()",
+        "platform": "hostinger",
+        "referrer-policy": "no-referrer",
+        "server": "hcdn",
+        "strict-transport-security": "max-age=31536000; includeSubDomains",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-hcdn-cache-status": "MISS",
+        "x-hcdn-request-id": "3e66c333a322762dd22318c9ede9cfc7-int-edge10",
+        "x-hcdn-upstream-rt": "0.022"
+      }
+    },
+    "sitemap": {
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-cache",
+        "content-encoding": "br",
+        "content-length": "274",
+        "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none', upgrade-insecure-requests",
+        "content-type": "application/xml; charset=utf-8",
+        "date": "Tue, 15 Dec 2026 15:38:16 GMT",
+        "panel": "hpanel",
+        "permissions-policy": "geolocation=(), camera=(), microphone=()",
+        "platform": "hostinger",
+        "referrer-policy": "no-referrer",
+        "server": "hcdn",
+        "strict-transport-security": "max-age=31536000; includeSubDomains",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-hcdn-cache-status": "DYNAMIC",
+        "x-hcdn-request-id": "51c586ec60476bd1cc521f202dad37f8-int-edge10",
+        "x-hcdn-upstream-rt": "0.017"
+      }
+    }
+  },
+  "bodies": {
+    "healthz": "{\"ok\":true,\"config\":true,\"auth\":true,\"providers\":{\"supabase\":true,\"sms\":true,\"smsProvider\":\"termii\",\"termii\":true,\"flutterwave\":true,\"sessions\":true,\"data\":{\"ready\":true,\"provider\":\"twenty5\",\"detail\":[{\"provider\":\"twenty5\",\"ready\":true,\"reason\":null},{\"provider\":\"vtung\",\"ready\":true,\"reason\":null}],\"unknown\":[]}}}",
+    "readyz": "{\"ready\":true,\"checks\":{\"supabase\":{\"ok\":true},\"flags\":{\"ok\":true},\"migrations\":{\"ok\":true,\"repo\":20,\"applied\":20}}}",
+    "robots": "# Promota — public marketing pages are indexable. Consoles and APIs are not.\nUser-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /dashboard.html\nDisallow: /admin.html\nDisallow: /business.html\nDisallow: /approval-queue.html\n\nSitemap: https://promota.click/sitemap.xml\n",
+    "sitemap": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://promota.click/</loc>\n    <lastmod>2026-12-15</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>https://promota.click/about.html</loc>\n    <lastmod>2026-12-15</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://promota.click/contact.html</loc>\n    <lastmod>2026-12-15</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://promota.click/blog.html</loc>\n    <lastmod>2026-12-15</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>\n"
+  },
+  "indexMarkers": {
+    "novalidate": true,
+    "authBackHidden": true,
+    "authOtpStepHidden": true,
+    "otpInputDisabled": true,
+    "dialogRole": true,
+    "ariaModal": true,
+    "inlineStylePresent": false,
+    "matchesLocalAfterLineEndingNormalization": true
+  },
+  "cssMarkers": {
+    "globalHiddenRule": true,
+    "legalPageRules": true,
+    "noFontShorthandInherit": true
+  },
+  "jsMarkers": {
+    "focusTrap": true,
+    "escapeClose": true,
+    "otpRequest": true
+  },
+  "noInlineStyle/terms.html": true,
+  "noInlineStyle/privacy.html": true,
+  "noInlineStyle/refund.html": true
+}

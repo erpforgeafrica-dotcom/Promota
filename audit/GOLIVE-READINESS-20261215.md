@@ -25,31 +25,50 @@ broken while `npm test` passes.
 
 ## Remediation status (2026-12-15)
 
-The defects below were reworked in the tree after this review; a live deploy and the real OTP round
-trip are still required before the verdict can change. Detail and raw captures are appended to
-`PROOF/GOLIVE-REMEDIATION-20261215/` when the live checks run.
+The defects below were reworked after this review and the fix was auto-built by Hostinger from
+push `2b49ed0` on `main`. A real OTP **delivery** round trip is still impossible while P0-2 is
+blocked; the client-side sign-in bug is fixed and verified in a live browser. Raw captures are in
+`PROOF/GOLIVE-REMEDIATION-20261215/` (`pre-deploy/`, `post-deploy/`, `manifest.sha256`).
 
 | Finding | Status | Evidence / remaining gate |
 |---|---|---|
-| P0-1 sign-in silent no-op | **FIXED in tree, live re-check pending** | `novalidate`, OTP starts disabled, step toggling, dialog semantics, focus trap, Escape and focus restore. Local Edge run issued `POST /api/auth/otp/request`; signed-out dashboard `#signout` hidden; legal page layout measured. |
-| P0-2 Nigeria SMS | **BLOCKED (owner/provider)** | Live request still returns `termii sms/otp/send: Country Inactive` (502); no BulkSMS token configured. |
-| P0-3 search crawlers | **BLOCKED (host) + files added** | Hostinger edge still answers Googlebot/Bingbot with 403. `robots.txt` + `sitemap.xml` are now shipped and will be served after deploy; the edge rule still needs the owner/host. |
-| P1-1 CI gate | **PARTIAL (owner billing)** | Workflow now defaults to `https://promota.click`, reads env instead of requiring `.env`, adds the fail-closed deploy gate and `workflow_dispatch`. Root cause confirmed: GitHub check-run annotation says the account is billing-locked. |
-| P1-2 deploy gate fails open | **FIXED** | `predeploy-check.js` treats unreachable DB or unreadable ledger as FAIL, not WARN/GO. Local run with no credentials is NO-GO. |
+| P0-1 sign-in silent no-op | **FIXED & LIVE-VERIFIED** | Live Edge run: modal opens, OTP starts disabled/hidden, phone step submits `POST /api/auth/otp/request` (HTTP 502 from Termii), 8-Tab focus trap holds, Escape closes and restores focus. `live-ui-test.json`. |
+| P0-2 Nigeria SMS | **BLOCKED (owner/provider)** | Live re-confirmed: `POST /api/auth/otp/request` → `termii sms/otp/send: Country Inactive` (502); no BulkSMS token configured. |
+| P0-3 search crawlers | **PARTIAL — files live, crawler 403 remains (host)** | `/robots.txt` (text/plain) and `/sitemap.xml` (application/xml) are live 200. Googlebot, Googlebot-smartphone and Bingbot still receive 403 from `hcdn`; Chrome/Facebook/Twitter get 200. Owner/host must allow verified search crawlers. |
+| P1-1 CI gate | **PARTIAL (owner billing)** | Workflow now defaults to `https://promota.click`, reads env instead of requiring `.env`, adds the fail-closed deploy gate and `workflow_dispatch`. Run `49577715050` again has zero steps; check-run annotation: "The job was not started because your account is locked due to a billing issue." |
+| P1-2 deploy gate fails open | **FIXED (local NO-GO proven; CI step added)** | `predeploy-check.js` treats unreachable DB or unreadable ledger as FAIL, not WARN/GO. Local run with no credentials is NO-GO (`pre-deploy/predeploy-local-nocreds.log`); the CI step runs once billing is restored and repo secrets exist. |
 | P1-3 campaign refund/cancel | **OPEN (owner decision)** | No product path; needs either implementation or a written manual runbook accepted by the owner. |
 | P1-4 live money paths | **BLOCKED (owner)** | No real funding/payout/bundle transaction was run. |
-| P1-5 legal page layout | **FIXED in tree** | `.legal-page`/`.container`/`.legal-meta` CSS, skip-link inline style removed; local terms h1 32px, container max-width 780px. |
-| P2-1 mojibake | **FIXED in tree** | `npm run site` scans 24 web files UTF-8 clean; live re-check after deploy. |
-| P2-2 signed-out sign-out | **FIXED in tree** | Dashboard/admin/business HTML start the control hidden; local signed-out check confirms `display:none`. |
-| P2-3 hidden controls | **FIXED in tree** | Global `[hidden]` rule; `#auth-back` measured `display:none`. |
+| P1-5 legal page layout | **FIXED & LIVE-VERIFIED** | Live `/terms.html`: `.legal-page h1` 48px at desktop, container max-width 780px, 0 inline `style` attributes; no mojibake. |
+| P2-1 mojibake | **FIXED & LIVE-VERIFIED** | `npm run site` scans 24 web files UTF-8 clean; live browser found no mojibake on `/`, about, blog, contact, terms, privacy and refund. |
+| P2-2 signed-out sign-out | **FIXED & LIVE-VERIFIED** | Live signed-out dashboard, admin and business pages: `#signout` has `hidden=true` and `display:none`. |
+| P2-3 hidden controls | **FIXED & LIVE-VERIFIED** | Global `[hidden]` rule deployed; hidden OTP step and `#auth-back` measure `display:none`; hidden attrs present. |
 | P2-4 docs drift | **FIXED** | README/STATUS/DEPLOYED_STATE/ADMIN-GUIDE reconciled to the Hostinger + provider reality. |
-| P2-5 security/crawler hygiene | **PARTIAL** | HSTS, `.xml` MIME, `robots.txt`, `sitemap.xml` added; search-bot 403 remains a Hostinger setting. |
-| P2-7 mobile Escape | **FIXED in tree** | Local Edge run closes the mobile menu and clears `aria-expanded`. |
-| P2-8 modal accessibility | **FIXED in tree** | `role="dialog"`, `aria-modal`, `aria-labelledby`, Tab focus trap, Escape close, focus restore. |
+| P2-5 security/crawler hygiene | **PARTIAL** | Live HSTS `max-age=31536000; includeSubDomains`; `.xml` MIME and `robots.txt`/`sitemap.xml` correct. Search-bot 403 remains a Hostinger setting. |
+| P2-7 mobile Escape | **FIXED & LIVE-VERIFIED** | Live 390×844 run: menu open (`aria-expanded=true`), Escape closes (`display:none`, `aria-expanded=false`). |
+| P2-8 modal accessibility | **FIXED & LIVE-VERIFIED** | Live DOM: `role="dialog"`, `aria-modal="true"`, `aria-labelledby="modal-title"`, initial focus on `#auth-phone`, Tab trapped inside, Escape closes and focus returns to the trigger. |
 | P2-9 advisory polish | **PARTIAL** | Invalid `.btn`/`.theme-btn`/`.q`/`.tab` font shorthand fixed; tap-target and legal-nav advisories remain. |
 
 Local gate after remediation: `npm test` EXIT 0; `npm run site` **227 PASS / 0 FAIL**;
 `checkImage` 7/0; `audit:ui` 5/0; `audit:dom` 2/0.
+
+### Post-deploy live verification (2026-12-15, commit `2b49ed0`)
+
+- `node scripts/verifyLive.mjs https://promota.click` → **PASS 19 / FAIL 0**, `DEPLOY VERIFY: ALL HOLD`;
+  the write-probe E2E prints `SKIP` because no admin key is available locally.
+- Live `/healthz` → `ok:true`, providers configured, `smsProvider:"termii"`; live `/readyz` →
+  `ready:true`, migrations `{repo:20, applied:20}`.
+- Live `/`, `/styles.css`, `/landing.js`, `/robots.txt`, `/sitemap.xml`, legal pages and console
+  pages match HEAD after CRLF normalization (10/10 assets). HSTS is present on `/`.
+- Real Edge browser run (Playwright, headless; Hostinger first served its JS browser challenge, which
+  resolved to the site): sign-in submits the owner number `09067992418` and receives HTTP 502 with the
+  Termii `Country Inactive` message; no sign-in is possible until P0-2 is fixed.
+- Same crawler results as the review: Googlebot/Googlebot-smartphone/Bingbot 403, Chrome/Facebook/
+  Twitter 200. `hostinger` headless-browser challenge also confirms the edge bot-protection layer is
+  active.
+- Evidence: `PROOF/GOLIVE-REMEDIATION-20261215/post-deploy/probe-report.json`,
+  `live-ui-test.json`, `verify-live-post-deploy.log`, `gh-check-run-annotations.json`, screenshots
+  `live-01`…`live-05`.
 
 ---
 

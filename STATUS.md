@@ -9,21 +9,32 @@ cannot be proven here are marked UNVERIFIED with their proof venue, never passed
 - **Local gate:** `npm test` EXIT 0; `npm run site` **227 PASS / 0 FAIL**;
   `node scripts/checkImage.mjs` **7 PASS / 0 FAIL**; `audit:ui` 5/0;
   `audit:dom` 2/0.
-- **Live production:** `https://promota.click` returns 200; `/readyz` reports
+- **Live production (commit `2b49ed0`, auto-built by Hostinger):**
+  `https://promota.click` returns 200 with HSTS
+  `max-age=31536000; includeSubDomains`; `/readyz` reports
   `{ready:true, migrations:{repo:20, applied:20}}`; `/healthz` reports
-  config/auth/Supabase/Flutterwave/data configured.
-- **Sign-in client bug:** reproduced from the live site and fixed in
-  `apps/web/index.html` + `landing.js` (`novalidate`, OTP starts disabled,
-  correct step toggling, focus trap, Escape, restored focus). The fix is
-  verified in a local real-browser run that issued
-  `POST /api/auth/otp/request`; live re-verification follows the deploy.
-- **Still blocked:** Nigeria OTP delivery (`termii ... Country Inactive`, 502),
-  Hostinger edge 403 for Googlebot/Bingbot, GitHub Actions billing lock, and
-  owner-approved live money smokes. See `audit/GOLIVE-READINESS-20261215.md`
-  and `README.md` for the exact owner actions.
+  config/auth/Supabase/Flutterwave/data configured. `node scripts/verifyLive.mjs
+  https://promota.click` → **19 PASS / 0 FAIL** (write-probe E2E `SKIP`
+  locally: no admin key). `/robots.txt` (text/plain) and `/sitemap.xml`
+  (application/xml) are live 200; the 10 probed assets match HEAD after CRLF
+  normalization. Evidence: `PROOF/GOLIVE-REMEDIATION-20261215/`.
+- **Sign-in client bug:** fixed in `apps/web/index.html` + `landing.js`
+  (`novalidate`, OTP starts disabled, step toggling, dialog semantics, focus
+  trap, Escape, restored focus) and **live-verified in a real Edge browser**:
+  the form now issues `POST /api/auth/otp/request` with the owner number
+  `09067992418`; modal hides `#auth-back`/OTP step until valid, 8-Tab trap
+  holds, Escape closes, signed-out `#signout` is hidden on dashboard/admin/
+  business, legal pages render (0 inline styles, no mojibake).
+- **Still blocked:** Nigeria OTP delivery (`termii ... Country Inactive`, 502 —
+  the live request now reaches the API and returns this error), Hostinger edge
+  403 for Googlebot/Bingbot (robots/sitemap 404s are fixed, the edge block is
+  not), GitHub Actions billing lock (run `49577715050`: zero steps, annotation
+  confirms billing), and owner-approved live money smokes. See
+  `audit/GOLIVE-READINESS-20261215.md` and `README.md` for owner actions.
 - **Deploy:** `scripts/deploy-hostinger.mjs` requires the owner-machine token
-  file; Hostinger also auto-builds pushes to `main`. A build is not a release
-  until the live checks in `.opencode/skills/promota-release/SKILL.md` pass.
+  file; Hostinger auto-built push `2b49ed0` to `main` (confirmed by live new
+  behaviour). A build is not a release until the live checks in
+  `.opencode/skills/promota-release/SKILL.md` pass.
 
 ## Where this code comes from
 

@@ -1,0 +1,12 @@
+alt-svc: h3=":443"; ma=86400
+cache-control: private, no-cache, no-store, must-revalidate, max-age=0
+content-encoding: zstd
+content-security-policy: upgrade-insecure-requests
+content-type: text/html
+date: Tue, 15 Dec 2026 15:38:18 GMT
+panel: hpanel
+platform: hostinger
+pragma: no-cache
+server: hcdn
+vary: Accept-Encoding
+x-hcdn-request-id: 3802ed8f3fca4bdc4e2cada1be1f6d25-int-edge10

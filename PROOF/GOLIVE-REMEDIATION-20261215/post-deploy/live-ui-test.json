@@ -1,0 +1,102 @@
+{
+  "when": "2026-12-15T15:42:47.836Z",
+  "base": "https://promota.click",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+  "challengeSeen": true,
+  "initial": {
+    "modalHidden": true,
+    "modalDisplay": "none",
+    "title": "Promota — Earn from Verified Brand Promotion",
+    "mojibakeInBody": false
+  },
+  "modalOpen": {
+    "hidden": false,
+    "display": "flex",
+    "role": "dialog",
+    "ariaModal": "true",
+    "ariaLabelledby": "modal-title",
+    "activeId": "auth-phone",
+    "phoneDisabled": false,
+    "otpDisabled": true,
+    "otpStepHidden": true,
+    "otpStepDisplay": "none",
+    "backHidden": true,
+    "backDisplay": "none"
+  },
+  "focusTrap8Tabs": true,
+  "otpRequest": {
+    "status": 502,
+    "url": "https://promota.click/api/auth/otp/request",
+    "method": "POST",
+    "body": "{\"error\":\"could not send the code: termii sms/otp/send: Country Inactive. Contact Administrator to activate country\"}"
+  },
+  "afterSubmit": {
+    "statusText": "could not send the code: termii sms/otp/send: Country Inactive. Contact Administrator to activate country",
+    "otpStepHidden": true,
+    "otpStepDisplay": "none",
+    "otpDisabled": true,
+    "backHidden": true,
+    "phoneDisabled": false
+  },
+  "afterEscape": {
+    "modalHidden": true,
+    "modalDisplay": "none",
+    "focusRestoredToTrigger": true,
+    "activeTag": "BUTTON"
+  },
+  "terms": {
+    "h1FontSize": "48px",
+    "containerMaxWidth": "780px",
+    "inlineStyles": 0,
+    "mojibakeInBody": false,
+    "bodyTextSample": "Skip to content Promota NIGERIA PILOT Home Privacy Policy Refund Policy Dark Back to Promota Terms of Service Effective"
+  },
+  "mobile": {
+    "menuBtnVisible": true,
+    "beforeEscape": {
+      "menuDisplay": "flex",
+      "ariaExpanded": "true"
+    },
+    "afterEscape": {
+      "menuDisplay": "none",
+      "menuHidden": false,
+      "ariaExpanded": "false"
+    }
+  },
+  "signedOutSignout": {
+    "/dashboard.html": {
+      "hidden": true,
+      "display": "none"
+    },
+    "/admin.html": {
+      "hidden": true,
+      "display": "none"
+    },
+    "/business.html": {
+      "hidden": true,
+      "display": "none"
+    }
+  },
+  "mojibakeByPage": {
+    "/": false,
+    "/about.html": false,
+    "/blog.html": false,
+    "/contact.html": false,
+    "/terms.html": false,
+    "/privacy.html": false,
+    "/refund.html": false
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 502 ()"
+  ],
+  "pageErrors": [],
+  "apiResponses": [
+    {
+      "method": "POST",
+      "url": "https://promota.click/api/auth/otp/request",
+      "status": 502
+    }
+  ]
+}

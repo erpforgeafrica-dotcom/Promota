@@ -51,7 +51,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   controls and a malformed `.btn`/`.theme-btn`/`.q`/`.tab` font shorthand were
   fixed, and all marketing/legal/test/docs mojibake was re-encoded to UTF-8.
   Verified locally: real Edge run issued `POST /api/auth/otp/request`; `npm test`
-  EXIT 0; `npm run site` 227 PASS / 0 FAIL; `checkImage` 7/0.
+  EXIT 0; `npm run site` 227 PASS / 0 FAIL; `checkImage` 7/0. Live-verified
+  after Hostinger auto-built push `2b49ed0`: `verifyLive` 19 PASS / 0 FAIL,
+  HSTS + `/robots.txt` + `/sitemap.xml` live, and a live Edge run issued
+  `POST /api/auth/otp/request` for `09067992418` (HTTP 502 from Termii
+  `Country Inactive`; delivery remains blocked on P0-2). Evidence:
+  `PROOF/GOLIVE-REMEDIATION-20261215/`.
 - **2026-12-15:** `verifyLive.mjs` no longer requires a local `.env` (CI and
   hosted runners use process env), skips its write probe when no admin key is
   present, and checks HSTS/robots/sitemap. `predeploy-check.js` now fails closed

@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "headers": {
+    "accept-ranges": "bytes",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "no-cache",
+    "content-encoding": "br",
+    "content-length": "274",
+    "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none', upgrade-insecure-requests",
+    "content-type": "application/xml; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 15:38:16 GMT",
+    "panel": "hpanel",
+    "permissions-policy": "geolocation=(), camera=(), microphone=()",
+    "platform": "hostinger",
+    "referrer-policy": "no-referrer",
+    "server": "hcdn",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-hcdn-cache-status": "DYNAMIC",
+    "x-hcdn-request-id": "51c586ec60476bd1cc521f202dad37f8-int-edge10",
+    "x-hcdn-upstream-rt": "0.017"
+  }
+}

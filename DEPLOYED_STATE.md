@@ -40,9 +40,12 @@ Deploy script: `scripts/deploy-hostinger.mjs` (token file on the owner machine:
 ### Latest verification
 
 Recorded in `STATUS.md` and the dated sections there; raw captures live in
-`PROOF/` and `audit/`. The 2026-10-24 Hostinger baseline recorded `verifyLive`
-PASS 19 / FAIL 0 at commit `03fd5d9`. Re-run the live checks before quoting
-any number as current.
+`PROOF/` and `audit/`. The 2026-12-15 remediation (commit `2b49ed0`,
+auto-built from `main`) recorded `verifyLive` PASS 19 / FAIL 0, live HSTS,
+`/robots.txt` and `/sitemap.xml` 200, and a live Edge sign-in request reaching
+`POST /api/auth/otp/request` (HTTP 502, Termii `Country Inactive`). Raw
+captures: `PROOF/GOLIVE-REMEDIATION-20261215/`. Re-run the live checks before
+quoting any number as current.
 
 ---
 

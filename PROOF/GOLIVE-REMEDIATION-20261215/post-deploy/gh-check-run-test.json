@@ -1,0 +1,7 @@
+﻿gh : function not defined: test/0
+At line:1 char:639
++ ... ="; $sha = (gh api repos/erpforgeafrica-dotcom/Promota/commits/2b49ed ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (function not defined: test/0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
