@@ -100,10 +100,11 @@ Local gate after remediation: `npm test` EXIT 0; `npm run site` **227 PASS / 0 F
 `07-fresh-session-login.png`; `auditor-solo` report at
 `C:\Users\user\audit-evidence\auditor-solo-otp-20261215\report.md`.
 
-**Fix shape (not applied — owner approval required):** toggle `#auth-otp.required`/`disabled` in
-`showPhoneStep()`/`showOtpStep()`, or move the OTP input out of the phone form, or add
-`novalidate` and validate in JS. Add a browser test that clicks **Send code** and asserts a
-`POST /api/auth/otp/request`. Add a real `[hidden] { display:none !important; }` rule.
+**Fix applied (commit `2b49ed0`):** `landing.js` toggles the OTP step and
+`disabled` state, the form uses `novalidate`, and a global
+`[hidden] { display:none !important; }` rule hides inactive controls. The
+modal now has dialog semantics, a Tab focus trap, Escape close and focus
+restore. Live-verified in `PROOF/GOLIVE-REMEDIATION-20261215/post-deploy/live-ui-test.json`.
 
 ### P0-2. SMS provider cannot deliver to Nigeria (provider-side)
 
