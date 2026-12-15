@@ -1,0 +1,185 @@
+[
+  {
+    "filename": "landing-390x844-pricing.png",
+    "route": "/",
+    "selectorMode": "selector",
+    "target": "#pricing",
+    "pos": {
+      "ok": true,
+      "text": "Pricing\n\nPromoters never pay to use Promota. Businesses fund"
+    },
+    "st": {
+      "scrollY": 5205,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "landing-390x844-testimonials.png",
+    "route": "/",
+    "selectorMode": "selector",
+    "target": "#testimonials",
+    "pos": {
+      "ok": true,
+      "text": "Early promoter feedback\n\nSample attributions from the pilot "
+    },
+    "st": {
+      "scrollY": 6723,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "landing-390x844-blogteaser.png",
+    "route": "/",
+    "selectorMode": "selector",
+    "target": "#blog-teaser",
+    "pos": {
+      "ok": true,
+      "text": "From the blog\n\nGuides for promoters and campaign playbooks f"
+    },
+    "st": {
+      "scrollY": 8049,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "landing-390x844-footer.png",
+    "route": "/",
+    "selectorMode": "selector",
+    "target": "footer",
+    "pos": {
+      "ok": true,
+      "text": "Promota\n\nVerified brand promotion for Nigerian creators and "
+    },
+    "st": {
+      "scrollY": 9362,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "landing-390x844-howitworks.png",
+    "route": "/",
+    "selectorMode": "selector",
+    "target": "#how-it-works",
+    "pos": {
+      "ok": true,
+      "text": "How it works\n\nFour steps from phone number to data bundle.\n\n"
+    },
+    "st": {
+      "scrollY": 2843,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "terms-390x844-cash.png",
+    "route": "/terms.html",
+    "selectorMode": "text",
+    "target": "8. Cash Rewards",
+    "pos": {
+      "ok": true,
+      "text": "8. Cash Rewards"
+    },
+    "st": {
+      "scrollY": 2455,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "terms-390x844-footer.png",
+    "route": "/terms.html",
+    "selectorMode": "bottom",
+    "target": "",
+    "pos": {
+      "ok": true
+    },
+    "st": {
+      "scrollY": 3822,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "blog-390x844-footer.png",
+    "route": "/blog.html",
+    "selectorMode": "selector",
+    "target": "footer",
+    "pos": {
+      "ok": true,
+      "text": "Promota\n\nVerified brand promotion for Nigerian creators and "
+    },
+    "st": {
+      "scrollY": 13372,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "about-390x844-footer.png",
+    "route": "/about.html",
+    "selectorMode": "bottom",
+    "target": "",
+    "pos": {
+      "ok": true
+    },
+    "st": {
+      "scrollY": 781,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "privacy-390x844-footer.png",
+    "route": "/privacy.html",
+    "selectorMode": "bottom",
+    "target": "",
+    "pos": {
+      "ok": true
+    },
+    "st": {
+      "scrollY": 3356,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  },
+  {
+    "filename": "refund-390x844-footer.png",
+    "route": "/refund.html",
+    "selectorMode": "bottom",
+    "target": "",
+    "pos": {
+      "ok": true
+    },
+    "st": {
+      "scrollY": 1956,
+      "bodyBg": "rgb(244, 247, 242)",
+      "theme": "light",
+      "sw": 390,
+      "cw": 390
+    }
+  }
+]

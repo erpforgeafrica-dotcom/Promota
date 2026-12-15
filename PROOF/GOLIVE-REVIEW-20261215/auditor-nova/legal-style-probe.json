@@ -1,0 +1,623 @@
+{
+  "/terms.html": {
+    "status": 200,
+    "title": "Terms of Service â€” Promota",
+    "theme": "light",
+    "body": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgb(244, 247, 242)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 4666
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "main": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 69,
+        "w": 390,
+        "h": 4029
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "container": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 69,
+        "w": 390,
+        "h": 4029
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "h1": {
+      "fontFamily": "Georgia, \"Times New Roman\", serif",
+      "fontSize": "32px",
+      "lineHeight": "37.76px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px 0px 16px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 69,
+        "w": 390,
+        "h": 38
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "p": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "16px 0px",
+      "maxW": "638.25px",
+      "rect": {
+        "x": 0,
+        "y": 123,
+        "w": 390,
+        "h": 26
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "a": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(109, 85, 24)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 180,
+        "y": 4074,
+        "w": 132,
+        "h": 21
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "footer": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "40px 22px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 4115,
+        "w": 390,
+        "h": 551
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "skip": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(244, 220, 157)",
+      "bg": "rgb(22, 16, 3)",
+      "pad": "12px 18px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": -9999,
+        "y": 0,
+        "w": 151,
+        "h": 50
+      },
+      "position": "absolute",
+      "left": "-9999px"
+    },
+    "sheets": [
+      {
+        "href": "https://promota.click/styles.css",
+        "rules": 270
+      }
+    ],
+    "legalRuleSelectors": [],
+    "errors": [
+      "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-D+7dnuFDr5coEinrvgULSLZidEVxuF0uQaGLi7Fkxwc='), or a nonce ('nonce-...') is required to enable inline executi"
+    ],
+    "failed": []
+  },
+  "/privacy.html": {
+    "status": 200,
+    "title": "Privacy Policy â€” Promota",
+    "theme": "light",
+    "body": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgb(244, 247, 242)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 4200
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "main": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 69,
+        "w": 390,
+        "h": 3564
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "container": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 69,
+        "w": 390,
+        "h": 3564
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "h1": {
+      "fontFamily": "Georgia, \"Times New Roman\", serif",
+      "fontSize": "32px",
+      "lineHeight": "37.76px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px 0px 16px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 69,
+        "w": 390,
+        "h": 38
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "p": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "16px 0px",
+      "maxW": "638.25px",
+      "rect": {
+        "x": 0,
+        "y": 123,
+        "w": 390,
+        "h": 26
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "a": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(109, 85, 24)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 238,
+        "w": 148,
+        "h": 21
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "footer": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "40px 22px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 3649,
+        "w": 390,
+        "h": 551
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "skip": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(244, 220, 157)",
+      "bg": "rgb(22, 16, 3)",
+      "pad": "12px 18px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": -9999,
+        "y": 0,
+        "w": 151,
+        "h": 50
+      },
+      "position": "absolute",
+      "left": "-9999px"
+    },
+    "sheets": [
+      {
+        "href": "https://promota.click/styles.css",
+        "rules": 270
+      }
+    ],
+    "legalRuleSelectors": [],
+    "errors": [
+      "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-D+7dnuFDr5coEinrvgULSLZidEVxuF0uQaGLi7Fkxwc='), or a nonce ('nonce-...') is required to enable inline executi"
+    ],
+    "failed": []
+  },
+  "/refund.html": {
+    "status": 200,
+    "title": "Refund Policy â€” Promota",
+    "theme": "light",
+    "body": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgb(244, 247, 242)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 2800
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "main": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 69,
+        "w": 390,
+        "h": 2164
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "container": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 69,
+        "w": 390,
+        "h": 2164
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "h1": {
+      "fontFamily": "Georgia, \"Times New Roman\", serif",
+      "fontSize": "32px",
+      "lineHeight": "37.76px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px 0px 16px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 69,
+        "w": 390,
+        "h": 38
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "p": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "16px 0px",
+      "maxW": "638.25px",
+      "rect": {
+        "x": 0,
+        "y": 123,
+        "w": 390,
+        "h": 26
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "a": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(109, 85, 24)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 122,
+        "y": 2167,
+        "w": 152,
+        "h": 21
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "footer": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "40px 22px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 2249,
+        "w": 390,
+        "h": 551
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "skip": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(244, 220, 157)",
+      "bg": "rgb(22, 16, 3)",
+      "pad": "12px 18px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": -9999,
+        "y": 0,
+        "w": 151,
+        "h": 50
+      },
+      "position": "absolute",
+      "left": "-9999px"
+    },
+    "sheets": [
+      {
+        "href": "https://promota.click/styles.css",
+        "rules": 270
+      }
+    ],
+    "legalRuleSelectors": [],
+    "errors": [
+      "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-D+7dnuFDr5coEinrvgULSLZidEVxuF0uQaGLi7Fkxwc='), or a nonce ('nonce-...') is required to enable inline executi"
+    ],
+    "failed": []
+  },
+  "/about.html": {
+    "status": 200,
+    "title": "About â€” Promota",
+    "theme": "light",
+    "body": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgb(244, 247, 242)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1625
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "main": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "76px 22px",
+      "margin": "0px",
+      "maxW": "1200px",
+      "rect": {
+        "x": 0,
+        "y": 64,
+        "w": 390,
+        "h": 1133
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "container": null,
+    "h1": {
+      "fontFamily": "Georgia, \"Times New Roman\", serif",
+      "fontSize": "32px",
+      "lineHeight": "37.76px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px 0px 16px",
+      "maxW": "none",
+      "rect": {
+        "x": 22,
+        "y": 140,
+        "w": 346,
+        "h": 38
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "p": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16.96px",
+      "lineHeight": "27.984px",
+      "color": "rgb(77, 90, 81)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "16.96px 0px",
+      "maxW": "676.146px",
+      "rect": {
+        "x": 22,
+        "y": 195,
+        "w": 346,
+        "h": 84
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "a": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(109, 85, 24)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "0px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 70,
+        "y": 963,
+        "w": 59,
+        "h": 21
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "footer": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pad": "40px 22px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": 0,
+        "y": 1197,
+        "w": 390,
+        "h": 428
+      },
+      "position": "static",
+      "left": "auto"
+    },
+    "skip": {
+      "fontFamily": "\"Segoe UI\", system-ui, -apple-system, Roboto, Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "26.4px",
+      "color": "rgb(244, 220, 157)",
+      "bg": "rgb(22, 16, 3)",
+      "pad": "12px 18px",
+      "margin": "0px",
+      "maxW": "none",
+      "rect": {
+        "x": -9999,
+        "y": 0,
+        "w": 151,
+        "h": 50
+      },
+      "position": "absolute",
+      "left": "-9999px"
+    },
+    "sheets": [
+      {
+        "href": "https://promota.click/styles.css",
+        "rules": 270
+      }
+    ],
+    "legalRuleSelectors": [],
+    "errors": [],
+    "failed": []
+  }
+}

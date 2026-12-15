@@ -1,14 +1,15 @@
 #!/usr/bin/env node
 /**
- * predeploy-check.js — deploy gate. Fails the build before Railway does.
+ * predeploy-check.js — deploy gate. Fails closed before a Hostinger build ships.
  *
  *   (a) required env NAMES present (presence only — values are never printed)
- *   (b) repo migration count matches the database's max applied version,
- *       but ONLY when the DB is reachable; otherwise warn-and-skip
+ *   (b) repo migration count matches the database's max applied version
+ *       (fails when the database cannot be reached or no service credential
+ *       exists — a skipped parity check is NO-GO, never a silent pass)
  *   (c) the CSP snapshot in server.mjs still contains script-src 'self'
  *
- * Exit 0 when green (or DB-unreachable with a warning), non-zero on failure.
- * Node built-ins only: the Dockerfile runs no `npm install`.
+ * Exit 0 only when green, non-zero on failure or an unverifiable parity check.
+ * Node built-ins only: the production server runs no `npm install`.
  */
 const { readdirSync, readFileSync, existsSync } = require('node:fs');
 const { join, dirname } = require('node:path');
@@ -26,7 +27,7 @@ const warn = (label, detail) => {
   console.log(`  WARN  ${label}${detail ? `\n          -> ${detail}` : ''}`);
 };
 
-/* Load .env keys as a fallback so a local run behaves like Railway, where
+/* Load .env keys as a fallback so a local run behaves like Hostinger, where
  * these arrive as real environment variables. Only NAMES are ever reported. */
 function loadDotEnv() {
   const found = [];
@@ -44,7 +45,7 @@ function loadDotEnv() {
         found.push(k);
       }
     }
-  } catch { /* no .env — Railway provides real env vars */ }
+  } catch { /* no .env — rely on the real environment */ }
   return found;
 }
 
@@ -59,12 +60,15 @@ const REQUIRED_ENV = [
  * belongs to is a deployment choice (BulkSMS is the default, Termii the
  * fallback and the carrier-lookup adapter), so this is an either/or. */
 const SMS_CREDENTIALS = ['BULKSMS_API_TOKEN', 'TERMII_API_KEY'];
+const SERVICE_CREDENTIALS = ['SUPABASE_SECRET_KEY', 'SUPABASE_SERVICE_ROLE_KEY'];
 
 loadDotEnv();
 {
   const missing = REQUIRED_ENV.filter((n) => !String(process.env[n] || '').trim());
-  if (missing.length === 0) ok(`required env names present (${REQUIRED_ENV.length}/${REQUIRED_ENV.length})`);
-  else bad('required env names present', `missing: ${missing.join(', ')}`);
+  const serviceCred = SERVICE_CREDENTIALS.filter((n) => String(process.env[n] || '').trim());
+  const allMissing = missing.concat(serviceCred.length ? [] : ['SUPABASE_SECRET_KEY OR SUPABASE_SERVICE_ROLE_KEY']);
+  if (allMissing.length === 0) ok(`required env names present (${REQUIRED_ENV.length + 1}/${REQUIRED_ENV.length + 1})`);
+  else bad('required env names present', `missing: ${allMissing.join(', ')}`);
 
   const sms = SMS_CREDENTIALS.filter((n) => String(process.env[n] || '').trim());
   if (sms.length) ok(`SMS credential present (${sms.join(' + ')})`);
@@ -83,7 +87,7 @@ async function checkMigrations() {
   const base = String(process.env.SUPABASE_URL || '').trim();
   const key = String(process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
   if (!base || !key) {
-    warn('migration parity skipped', 'database is not reachable from here (no service credential in env)');
+    bad('migration parity', 'cannot verify: no database service credential in env (set SUPABASE_SECRET_KEY or SUPABASE_SERVICE_ROLE_KEY, and SUPABASE_URL)');
     return;
   }
   let res;
@@ -97,7 +101,7 @@ async function checkMigrations() {
       }
     );
   } catch (e) {
-    warn('migration parity skipped', `database is not reachable: ${String(e.message || e).slice(0, 120)}`);
+    bad('migration parity', `database is not reachable: ${String(e.message || e).slice(0, 120)}`);
     return;
   }
   if (!res.ok) {

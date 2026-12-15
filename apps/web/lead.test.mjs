@@ -114,7 +114,7 @@ t('lowercase rejected (codes are uppercase)', !isReferralCodeFormat('ab12cd34'))
   t('twitter intent encoded', s.twitter.includes('twitter.com/intent/tweet') && s.twitter.includes('AB12CD34'));
   t('facebook intent encoded', s.facebook.includes('facebook.com/sharer') && s.facebook.includes(encodeURIComponent('https://owoworks.example/?ref=AB12CD34')));
   t('share copy makes no income promise',
-    !/earn â‚¦|guaranteed|instant|passive/i.test(decodeURIComponent(s.whatsapp)));
+    !/earn ₦|guaranteed|instant|passive/i.test(decodeURIComponent(s.whatsapp)));
 }
 
 console.log(`\n  PASS ${pass}   FAIL ${fail}`);

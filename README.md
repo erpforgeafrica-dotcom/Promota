@@ -16,10 +16,10 @@ data first, cash as they grow — for checked results only.
 ## Run
 
 ```powershell
-npm test      # phone (17), lead client (24), API layer (80), image contents (7),
-              # ledger (56), lead capture (41), points (56), data failover (26)
-              # — 307 checks, 5 of them marked UNVERIFIED
-npm run site  # page integrity: anchors, assets, SEO basics, theme switch, a11y tokens
+npm test      # all suites: phone, lead client, auth, API, image, ledger,
+              # lead capture, points, policy, redemption, views, mutual
+              # promotion, SMS/data providers, payout crypto, UI wiring, DOM
+npm run site  # page integrity: anchors, assets, SEO, theme, a11y, crawler files
 npm run serve # preview at http://127.0.0.1:8080 (loopback only)
 ```
 
@@ -31,7 +31,7 @@ apps/web/          vanilla JS frontend: landing + OTP sign-in, promoter
                    legal pages (lead capture still ships in app.js but no page
                    exposes the waitlist form today)
 api/               production API: OTP sessions, tasks, redeem, referrals, worker
-providers/         Termii (SMS/OTP), Flutterwave (bank transfers), data.mjs +
+providers/         BulkSMS + Termii (SMS/OTP), Flutterwave (bank transfers), data.mjs +
                    dataManager.mjs (twenty5 -> vtung failover), payoutCrypto.mjs
 db/migrations/     Supabase schema 0001-0020: RBAC, ledger, escrow, tasks,
                    payouts, disputes, points/levels, competitions, RLS,
@@ -59,17 +59,32 @@ docs/              BRAND.md, BRAND-SKILLS.md, LEAD-CAPTURE.md, USER-GUIDE.md, AD
   `audit/PROMOTA-PLATFORM-POLICY-REVIEW.md` and
   `docs/CREATOR-DELIVERY-PROTOCOL.md`.
 - **Not built:** the partner portal.
-- **Blocked on external providers/owner decisions:** Termii API key (SMS),
-  the data-provider credentials behind the twenty5/vtung failover
-  (`providers/dataManager.mjs` is wired; without credentials a data
-  redemption is refused loudly and stays reversible), Flutterwave merchant KYC,
-  trademark/CAC/domain clearance.
+- **Live provider state (2026-12-15):** `/healthz` reports Supabase, Termii
+  (SMS), Flutterwave and the data-bundle failover (`twenty5` + `vtung`) as
+  configured. A real OTP request to a Nigerian number still fails with
+  `termii sms/otp/send: Country Inactive` (HTTP 502); BulkSMS is wired as the
+  preferred provider but no `BULKSMS_API_TOKEN` is configured. Activate Termii
+  Nigeria or supply a BulkSMS token and `SMS_PROVIDER=bulksms`, then prove a
+  real request → code → verify round trip.
+- **Money paths:** campaign funding, cash payouts and data-bundle purchases are
+  armed but not end-to-end proven in production. Flutterwave merchant KYC and
+  one owner-approved live smoke per path are still required.
+- **Search crawlers:** the Hostinger edge returns HTTP 403 to Googlebot and
+  Bingbot while normal browsers get 200. That is a host bot-protection setting,
+  not the app; it must be changed in Hostinger before organic launch traffic.
+- **GitHub Actions:** the workflow is configured but GitHub refuses to start
+  jobs because the account is billing-locked. Resolve the GitHub billing issue
+  before treating CI as a gate.
+- **Legal:** trademark, CAC and domain clearance are still UNVERIFIED.
 
 
 ## Pre-launch truths (do not edit these away without proof)
 
 - Lead capture IS implemented: `submit_lead` RPC + referral engine + outbox events proven live (14/0/0).
-- `noindex` stays until the SEO-D1 removal trigger is met (see amplo `docs/SEO.md`).
+- Indexing posture: `index.html`, `about.html`, `contact.html` and `blog.html` are
+  indexable; legal pages and the signed-in consoles carry `noindex,nofollow`.
+  `robots.txt` and `sitemap.xml` cover the public pages, but Hostinger's edge
+  currently blocks Googlebot/Bingbot with 403 (owner/host action).
 - RLS policies are deployed AND PROVEN — staging with real JWTs verified 14/0/0 (2026-10-05).
 - "Promota" cleared a web prior-art check only. Trademark + CAC + domain: UNVERIFIED.
 - Oracle fix (0007) applied: duplicate phone returns identical success shape — no membership leak.

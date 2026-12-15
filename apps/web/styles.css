@@ -26,6 +26,12 @@
 
 * { box-sizing: border-box; }
 
+/* The hidden attribute must always win over component display rules
+   (.btn { display:inline-block }, .field { display:block }, etc.). Without
+   this, a hidden control stays visible and a hidden required input blocks
+   form submission with "An invalid form control is not focusable". */
+[hidden] { display: none !important; }
+
 /* The site is dark-only today. color-scheme makes form controls, scrollbars
    and the UA default canvas match, instead of rendering light chrome on a
    dark page. A theme switch will override this on :root[data-theme]. */
@@ -155,7 +161,8 @@ a { color: var(--gold-bright); }
 .theme-btn {
   margin-left: auto; background: none; color: var(--text);
   border: 1px solid var(--line); border-radius: 3px; padding: 9px 14px; cursor: pointer;
-  font: 600 .85rem/1.2 inherit; white-space: nowrap;
+  font-family: inherit; font-weight: 600; font-size: .85rem; line-height: 1.2;
+  white-space: nowrap;
 }
 .theme-btn:hover { border-color: var(--gold-dim); }
 .nav-cta .theme-btn { margin-left: 0; }
@@ -167,7 +174,7 @@ a { color: var(--gold-bright); }
 .btn {
   display: inline-block; text-decoration: none; cursor: pointer;
   border: 1px solid transparent; border-radius: 3px;
-  padding: 11px 20px; font: 600 .92rem/1.2 inherit;
+  padding: 11px 20px; font-family: inherit; font-weight: 600; font-size: .92rem; line-height: 1.2;
   transition: transform .15s ease, background-color .15s ease, border-color .15s ease;
 }
 .btn.big { padding: 15px 26px; font-size: 1rem; }
@@ -355,7 +362,7 @@ a { color: var(--gold-bright); }
   border: 1px solid var(--line); border-radius: 4px;
   padding: 16px 18px; margin-top: 10px;
   display: flex; justify-content: space-between; align-items: center; gap: 16px;
-  font: 600 1rem/1.4 inherit;
+  font-family: inherit; font-weight: 600; font-size: 1rem; line-height: 1.4;
 }
 .q span { color: var(--gold); font-size: 1.2rem; }
 .q[aria-expanded="true"] { border-color: var(--line-gold); }
@@ -367,7 +374,7 @@ a { color: var(--gold-bright); }
 .tab {
   cursor: pointer; background: transparent; color: var(--text);
   border: 1px solid var(--line-strong); border-radius: 3px; padding: 10px 20px;
-  font: 600 .9rem/1.2 inherit;
+  font-family: inherit; font-weight: 600; font-size: .9rem; line-height: 1.2;
 }
 /* role="radio" is signalled with aria-checked, not aria-selected. The old
    selector matched aria-selected, which never appears here, so the selected
@@ -447,6 +454,33 @@ input[aria-invalid="true"] { border-color: var(--danger); }
 .foot-inner h2 { font-size: .95rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
 .foot-inner p { color: var(--muted); font-size: .92rem; }
 .copy { max-width: 1156px; margin: 26px auto 0; color: var(--faint); font-size: .82rem; }
+.legal-links {
+  max-width: 1156px; margin: 12px auto 0;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+  color: var(--faint); font-size: .82rem;
+}
+.legal-links a { color: var(--muted); text-decoration: none; }
+.legal-links a:hover, .legal-links a:focus-visible { color: var(--gold-bright); text-decoration: underline; }
+
+/* ---------- legal pages (terms / privacy / refund) ---------- */
+.legal-page {
+  max-width: 860px; margin: 0 auto; padding: 56px 22px 72px;
+}
+.legal-page .container { max-width: 780px; margin: 0 auto; }
+.legal-page h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: .2em; }
+.legal-page .legal-meta { color: var(--muted); font-size: .85rem; margin: 0 0 12px; }
+.legal-page section { margin-top: 34px; }
+.legal-page h2 { font-size: clamp(1.25rem, 2.4vw, 1.6rem); margin-bottom: .45em; }
+.legal-page p, .legal-page li, .legal-page dd { color: var(--text); }
+.legal-page p { margin: 0 0 14px; }
+.legal-page ul, .legal-page ol { margin: 0 0 14px; padding-left: 1.35rem; }
+.legal-page li { margin: 6px 0; }
+.legal-page dl { margin: 0; }
+.legal-page dt { color: var(--text); font-weight: 600; margin-top: 14px; }
+.legal-page dd { margin: 4px 0 0; color: var(--muted); }
+@media (max-width: 720px) {
+  .legal-page { padding: 36px 18px 56px; }
+}
 
 /* ---------- responsive ---------- */
 @media (max-width: 960px) {

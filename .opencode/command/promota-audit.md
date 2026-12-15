@@ -19,8 +19,7 @@ current tree, not a summary of the last one.
    live read-only commands. The previous audit's identity block is a record
    of a past event, not a source of truth.
 3. **Read the current source.** `api/`, `providers/`, `db/migrations/`,
-   `apps/web/`, `scripts/`, `Dockerfile`, `railway.json`,
-   `.github/workflows/`.
+   `apps/web/`, `scripts/`, `Dockerfile`, `.github/workflows/`.
 4. **Run the checks, and record the actual output.** At minimum:
    ```powershell
    npm test

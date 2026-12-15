@@ -125,7 +125,7 @@ The reward economy the owner described is roughly **70% built**:
 
 - Hostinger `promota.click` live; `GET /healthz` 200 today with `config:true`, `auth:true`, every provider true.
 - `scripts/deploy-hostinger.mjs` + `docs/DEPLOY-HOSTINGER.md`; Git deployment from `main`.
-- `verifyLive.mjs` 19/0 on 2026-10-24; Railway remains a fallback target.
+- `verifyLive.mjs` 19/0 on 2026-10-24; the former host remained a fallback target.
 
 ---
 

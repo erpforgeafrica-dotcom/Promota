@@ -128,6 +128,101 @@ for (const f of html) {
   else ok('light theme tokens present');
   if (!/:root\s*\{\s*color-scheme:\s*dark/i.test(css) && !/color-scheme:\s*dark/i.test(css)) bad('color-scheme', 'no color-scheme declaration - form controls render in the wrong chrome');
   else ok('color-scheme declared');
+
+  /* Regression guards for launch-blocking defects fixed on 2026-12-15. */
+  if (!/\[hidden\]\s*\{\s*display:\s*none\s*!important;?\s*\}/.test(css)) bad('hidden attribute CSS', 'styles.css lacks a global [hidden] { display:none !important } rule');
+  else ok('global [hidden] rule present');
+
+  if (/<[^>]+\sstyle="/i.test(c)) bad('inline style', 'style= attribute is blocked by CSP style-src \'self\'');
+  else ok('no inline style attributes');
+
+  const formTag = (c.match(/<form[^>]*id="auth-form"[^>]*>/) || [''])[0];
+  if (formTag) {
+    if (!/\bnovalidate\b/i.test(formTag)) bad('auth form', 'sign-in form lacks novalidate; a hidden required input blocks submit');
+    else ok('auth form is novalidate (JS validates each step)');
+    const otpTag = (c.match(/<input[^>]*id="auth-otp"[^>]*>/) || [''])[0];
+    if (otpTag && /\brequired\b/i.test(otpTag) && !/\bdisabled\b/i.test(otpTag)) {
+      bad('auth form', 'hidden required #auth-otp must start disabled');
+    } else ok('hidden OTP input starts disabled');
+    if (!/id="modal-content"[^>]*role="dialog"[^>]*aria-modal="true"[^>]*aria-labelledby=/.test(c)) {
+      bad('auth dialog semantics', 'modal card missing role=dialog / aria-modal / aria-labelledby');
+    } else ok('auth dialog has role=dialog and aria-modal');
+  }
+
+  const signoutTag = (c.match(/<button[^>]*id="signout"[^>]*>/) || [''])[0];
+  if (signoutTag) {
+    if (!/\bhidden\b/i.test(signoutTag)) bad('signed-out chrome', '#signout must be hidden until a session is proven');
+    else ok('sign-out button hidden until signed in');
+  }
+}
+
+/* ---------- cross-page regressions ---------- */
+{
+  const css = readFileSync(join(WWW, 'styles.css'), 'utf8');
+  const legalPages = html.filter(f => /class="legal-page"/.test(readFileSync(join(WWW, f), 'utf8')));
+  if (legalPages.length) {
+    if (!/\.legal-page\s*\{/.test(css)) bad('legal page layout', '.legal-page has no CSS rule');
+    else ok('.legal-page layout rule present');
+    if (!/\.legal-page\s+\.container\s*\{/.test(css) && !/\.legal-page\s+\.container\s*,/.test(css)) bad('legal page layout', '.legal-page .container has no CSS rule');
+    else ok('.legal-page .container rule present');
+    if (!/\.legal-meta\s*\{/.test(css)) bad('legal page meta', '.legal-meta has no CSS rule');
+    else ok('.legal-meta rule present');
+  }
+
+  const textFiles = files.filter(f => /\.(html|js|css)$/.test(f));
+  const badEncoding = [];
+  for (const f of textFiles) {
+    const t = readFileSync(join(WWW, f), 'utf8');
+    if (/[\u00c2\u00c3][\u0080-\u00bf]|\u00e2[\u20ac\u201a\u2020\u201e\u0153\u009d]|\ufffd/.test(t)) badEncoding.push(f);
+  }
+  if (badEncoding.length) bad('text encoding', `mojibake in: ${badEncoding.join(', ')}`);
+  else ok(`UTF-8 clean across ${textFiles.length} web files`);
+
+  const badFontShorthands = [...css.matchAll(/font:([^;}]+);/g)]
+    .map(m => m[1].trim())
+    .filter(v => v !== 'inherit' && /\binherit\b/.test(v));
+  if (badFontShorthands.length) {
+    bad('font shorthand', `font shorthand uses inherit as a family: ${badFontShorthands.join(' | ')}`);
+  } else ok('font shorthands do not use inherit as a family');
+
+  /* Crawler metadata: robots.txt must point at a real sitemap, and every
+     sitemap URL must resolve to a shipped page. Console pages stay noindex. */
+  const robotsFile = join(WWW, 'robots.txt');
+  if (!existsSync(robotsFile)) bad('robots.txt', 'missing');
+  else {
+    const robots = readFileSync(robotsFile, 'utf8');
+    if (!/^User-agent:\s*\*/m.test(robots)) bad('robots.txt', 'no User-agent: * block');
+    else if (!/^Sitemap:\s*https:\/\/promota\.click\/sitemap\.xml\s*$/m.test(robots)) bad('robots.txt', 'missing canonical sitemap URL');
+    else ok('robots.txt allows the public site and names the sitemap');
+  }
+
+  const sitemapFile = join(WWW, 'sitemap.xml');
+  if (!existsSync(sitemapFile)) bad('sitemap.xml', 'missing');
+  else {
+    const sitemap = readFileSync(sitemapFile, 'utf8');
+    if (!/<urlset\b/.test(sitemap)) bad('sitemap.xml', 'not a urlset document');
+    else {
+      const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+      const invalid = locs.filter(u => !u.startsWith('https://promota.click/')
+        || /dashboard|admin|business|approval-queue|privacy|refund|terms/i.test(u));
+      const missingUrls = locs.filter(u => {
+        const pathname = u.replace('https://promota.click/', '').split('?')[0].split('#')[0];
+        return pathname && !existsSync(join(WWW, pathname));
+      });
+      if (locs.length < 2) bad('sitemap.xml', 'fewer than two public URLs');
+      else if (invalid.length) bad('sitemap.xml', `private/legal URL(s) should not be listed: ${invalid.join(', ')}`);
+      else if (missingUrls.length) bad('sitemap.xml', `URL(s) have no shipped page: ${missingUrls.join(', ')}`);
+      else ok(`sitemap.xml lists ${locs.length} shipped public pages`);
+    }
+  }
+
+  const landing = existsSync(join(WWW, 'landing.js')) ? readFileSync(join(WWW, 'landing.js'), 'utf8') : '';
+  if (html.some(f => /src="\/landing\.js"/.test(readFileSync(join(WWW, f), 'utf8')))) {
+    if (!/e\.key !== 'Tab'/.test(landing) || !/focusableInModal/.test(landing)) bad('modal focus trap', 'landing.js has no Tab focus trap');
+    else ok('modal focus trap present');
+    if (!/e\.key === 'Escape' && mobileMenu\.classList\.contains\('open'\)/.test(landing)) bad('mobile menu Escape', 'landing.js mobile menu does not close on Escape');
+    else ok('mobile menu closes on Escape');
+  }
 }
 
 function warnLine(f, msg) { say(`  WARN  ${f}: ${msg}`); }

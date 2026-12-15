@@ -128,6 +128,8 @@
     if (p) p.textContent = copy;
     if (gate) gate.hidden = false;
     if (app) app.hidden = true;
+    var so = document.getElementById('signout');
+    if (so) so.hidden = true;
     FB && FB.ready();
   }
 
@@ -804,6 +806,7 @@
         whoami.hidden = false;
         whoami.textContent = label || 'Business workspace';
       }
+      if (signoutBtn) signoutBtn.hidden = false;
       return r.body;
     });
   }

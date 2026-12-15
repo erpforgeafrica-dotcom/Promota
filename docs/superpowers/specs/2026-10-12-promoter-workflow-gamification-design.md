@@ -186,4 +186,4 @@ To align the public landing page with these laws and mechanics:
 2. **Migration 0009 Creation:** Draft `0009_competitions_ambassadors.sql` for competitions, raffles, and social accounts.
 3. **UI/Landing Page Copy Updates:** Update `apps/web/index.html` to reflect these exact workflows and rules.
 4. **Backend Route Implementation:** Wire task submission, points calculation, and redemption endpoints.
-5. **Test & Deploy:** Run full test suite (`npm test`), verify site (`npm run site`), commit, push to GitHub, and redeploy to Railway.
+5. **Test & Deploy:** Run full test suite (`npm test`), verify site (`npm run site`), commit, push to GitHub, and redeploy to Hostinger (`promota.click`).

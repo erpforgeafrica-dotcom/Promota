@@ -67,7 +67,9 @@ and walk the landing page + lead submit in a real browser.
 
 ## Rollback
 
-Railway remains the previous production target
-(`web-production-045b1.up.railway.app`). If a Hostinger build goes bad, point
-the domain back or fix forward with a new commit and rerun `deploy` — never
-edit the deployed site files directly.
+If a Hostinger build goes bad, capture the build log first
+(`node scripts/deploy-hostinger.mjs logs <uuid>`), then fix forward with a new
+commit and rerun `deploy`; `node scripts/deploy-hostinger.mjs restart` restarts
+the running Node app without a rebuild. Never edit the deployed site files
+directly, and never roll back an applied migration in place — write a new
+forward migration.

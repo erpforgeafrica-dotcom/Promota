@@ -1,0 +1,98 @@
+{
+  "menuTabSteps": [
+    {
+      "tag": "button",
+      "id": "menu-btn",
+      "text": "Menu",
+      "inDialog": false,
+      "inMenu": false,
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Features",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "How It Works",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Pricing",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "FAQ",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Business console",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Blog",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "id": "themeBtnMenu",
+      "text": "Toggle light and dark theme",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "id": "login-m",
+      "text": "Login",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "id": "signup-m",
+      "text": "Signup",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "id": "signup-cta",
+      "text": "Create free account",
+      "inDialog": false,
+      "inMenu": false,
+      "visible": true
+    }
+  ],
+  "menuAfterEscape": {
+    "theme": "light",
+    "btnAriaExpanded": "true",
+    "menuDisplay": "flex",
+    "activeEl": "menu-btn"
+  }
+}

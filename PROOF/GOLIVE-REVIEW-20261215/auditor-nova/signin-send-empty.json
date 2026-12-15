@@ -1,0 +1,21 @@
+{
+  "phoneValueLength": 0,
+  "validationMessage": "Please fill out this field.",
+  "valid": false,
+  "valueMissing": true,
+  "focusedId": "auth-phone",
+  "statusText": "",
+  "statusClass": "form-status",
+  "ariaInvalid": null,
+  "modalHiddenAttr": false,
+  "otpStepHiddenAttr": true,
+  "scrollY": 9322,
+  "bodyBg": "rgb(244, 247, 242)",
+  "apiRequests": [],
+  "consoleErrors": [
+    {
+      "phase": "signin-modal",
+      "text": "An invalid form control with name='otp' is not focusable."
+    }
+  ]
+}

@@ -5,7 +5,7 @@
  * HISTORY: the image once COPYed only apps/web + server.mjs, while server.mjs
  * imports ./api/routes.mjs and ./api/worker.mjs, which in turn import
  * ../providers/*. The container therefore died at boot with
- * ERR_MODULE_NOT_FOUND and the Railway /healthz check failed — a silent deploy
+ * ERR_MODULE_NOT_FOUND and the deploy /healthz check failed — a silent deploy
  * failure that only shows up as "unhealthy", not as a build error.
  *
  * This test walks every local (./ or ../) import reachable from server.mjs,

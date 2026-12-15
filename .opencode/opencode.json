@@ -12,7 +12,7 @@
     { "action": "bash", "resource": "git push*", "effect": "ask" },
     { "action": "bash", "resource": "git reset*", "effect": "ask" },
     { "action": "bash", "resource": "git clean*", "effect": "ask" },
-    { "action": "bash", "resource": "railway *", "effect": "ask" },
+    { "action": "bash", "resource": "node scripts/deploy-hostinger.mjs *", "effect": "ask" },
     { "action": "bash", "resource": "npm publish*", "effect": "ask" },
     { "action": "bash", "resource": "Remove-Item*", "effect": "ask" },
     { "action": "bash", "resource": "rm -rf*", "effect": "deny" }

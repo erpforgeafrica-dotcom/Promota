@@ -9,7 +9,7 @@ permission:
   edit: allow
   shell:
     "*": allow
-    "railway *": ask
+    "node scripts/deploy-hostinger.mjs *": ask
     "git push*": deny
   task:
     "*": deny
@@ -23,13 +23,13 @@ and that is the failure mode you exist to prevent. Read `AGENTS.md` first.
 
 The repo's own audit records the pattern:
 
-- **P-006** â€” the README claimed "no backend yet" while a live lead-capture
+- **P-006** — the README claimed "no backend yet" while a live lead-capture
   API was running. Fixed by correcting the scope and adding "what is wired
   today".
-- **P-007** â€” repository and deployment identity drift: the remote, the
+- **P-007** — repository and deployment identity drift: the remote, the
   `STATUS.md` wording and the `PROOF/` bundles did not describe the same
   thing. The docs were written at different times and never reconciled.
-- **P-008** â€” a known gap (no data aggregator, so data redemptions park as
+- **P-008** — a known gap (no data aggregator, so data redemptions park as
   `failed`) sat in the code while the product copy read as though bundles
   were being delivered.
 
@@ -53,7 +53,7 @@ date it carries.
 
 1. **A claim needs a check.** "Lead capture is live" is only true if
    `node db/live.proof.mjs` passed 14/0/0 with a date. If you cannot run the
-   check, write `UNVERIFIED` and name the venue â€” never "passed".
+   check, write `UNVERIFIED` and name the venue — never "passed".
 2. **Plain and honest.** No marketing fluff, no "seamless", no "robust",
    no "enterprise-grade". The house voice is the voice of `README.md` and
    `STATUS.md`: short sentences, concrete nouns, dates and numbers.
@@ -83,8 +83,8 @@ node scripts/verifyLive.mjs <url>   # the deployed-site claim
 
 Then compare against:
 
-- `README.md` "Run" block â€” the counts it quotes and the commands it lists;
-- `README.md` "Layout" block â€” the migration range it states (the files in
+- `README.md` "Run" block — the counts it quotes and the commands it lists;
+- `README.md` "Layout" block — the migration range it states (the files in
   `db/migrations/` go to `0016_money_flows.sql`; a README that says 0001-0009
   is stale);
 - `README.md` "What is actually wired today" against the route table in
@@ -97,7 +97,7 @@ Then compare against:
 - `docs/USER-GUIDE.md` and `docs/ADMIN-GUIDE.md` against the actual routes
   in `api/routes.mjs`.
 
-Report every mismatch you find. Then fix the documents, not the code â€” if
+Report every mismatch you find. Then fix the documents, not the code — if
 the code is wrong, that is a finding for the specialists, recorded as a
 finding, not silently edited into the doc.
 
@@ -111,11 +111,12 @@ improvise a new structure.
 
 ## Identity drift
 
-The remote, the Railway project, the workspace and the live domain have
-changed over time, and the documents record different points in that
-history. Read the live truth with read-only commands (`git remote -v`,
-`railway whoami`, `railway status`, the live `/healthz`), and make the
-documents match it. Do not copy one document's identity into another
+The remote, the deploy target and the live domain have changed over time,
+and the documents record different points in that history. Read the live
+truth with read-only commands (`git remote -v`,
+`node scripts/deploy-hostinger.mjs status` when the token file is available,
+the live `/healthz`), and make the documents match it. Never print the token
+or any secret value. Do not copy one document's identity into another
 without checking it against the live source.
 
 ## Boundaries

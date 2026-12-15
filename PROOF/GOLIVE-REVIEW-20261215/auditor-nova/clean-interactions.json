@@ -1,0 +1,837 @@
+{
+  "startedAt": "2026-12-15T12:11:15.584Z",
+  "environment": {
+    "viewport": "390x844",
+    "dpr": 2,
+    "isMobile": true,
+    "hasTouch": true,
+    "colorScheme": "light",
+    "locale": "en-NG",
+    "profile": "fresh temp profile; no fullPage screenshots in this run (fullPage earlier corrupted emulated colors)",
+    "note": "All /api/** requests aborted in-browser during valid-format submit experiment; nothing sent to server."
+  },
+  "consoleErrors": [
+    {
+      "phase": "signin-modal",
+      "text": "An invalid form control with name='otp' is not focusable."
+    },
+    {
+      "phase": "signin-modal",
+      "text": "An invalid form control with name='otp' is not focusable."
+    },
+    {
+      "phase": "signin-modal",
+      "text": "An invalid form control with name='otp' is not focusable."
+    },
+    {
+      "phase": "terms-menu",
+      "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-D+7dnuFDr5coEinrvgULSLZidEVxuF0uQaGLi7Fkxwc='), or a nonce ('nonce-...') is required to enable inline executi"
+    }
+  ],
+  "pageErrors": [],
+  "apiRequests": [],
+  "phases": {
+    "landingHttp": 200,
+    "initialState": {
+      "theme": "light",
+      "forcedColors": false,
+      "bodyBg": "rgb(244, 247, 242)",
+      "bodyColor": "rgb(16, 25, 21)",
+      "scrollY": 0
+    },
+    "menuOpen": {
+      "theme": "light",
+      "bodyBg": "rgb(244, 247, 242)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "btnAriaExpanded": "true",
+      "activeEl": "menu-btn",
+      "menu": {
+        "display": "flex",
+        "rect": {
+          "x": 0,
+          "y": 63,
+          "w": 390,
+          "h": 485
+        }
+      },
+      "linkColor": "rgb(16, 25, 21)",
+      "links": [
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Features",
+          "w": 346,
+          "h": 51,
+          "fontSize": "16px"
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "How It Works",
+          "w": 346,
+          "h": 51,
+          "fontSize": "16px"
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Pricing",
+          "w": 346,
+          "h": 51,
+          "fontSize": "16px"
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "FAQ",
+          "w": 346,
+          "h": 51,
+          "fontSize": "16px"
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Business console",
+          "w": 346,
+          "h": 51,
+          "fontSize": "16px"
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Blog",
+          "w": 346,
+          "h": 51,
+          "fontSize": "16px"
+        },
+        {
+          "tag": "button",
+          "id": "themeBtnMenu",
+          "text": "Theme",
+          "w": 346,
+          "h": 35,
+          "fontSize": "13.3333px"
+        },
+        {
+          "tag": "button",
+          "id": "login-m",
+          "text": "Login",
+          "w": 346,
+          "h": 39,
+          "fontSize": "13.3333px"
+        },
+        {
+          "tag": "button",
+          "id": "signup-m",
+          "text": "Signup",
+          "w": 346,
+          "h": 39,
+          "fontSize": "13.3333px"
+        }
+      ]
+    },
+    "menu": {
+      "before": {
+        "theme": "light",
+        "bodyBg": "rgb(244, 247, 242)",
+        "btn": {
+          "ariaExpanded": "false",
+          "ariaControls": "mobile-menu",
+          "fontSize": "13.3333px",
+          "rect": {
+            "x": 304.6,
+            "y": 14,
+            "w": 63.4,
+            "h": 35
+          }
+        },
+        "menuDisplay": "none"
+      },
+      "open": {
+        "theme": "light",
+        "bodyBg": "rgb(244, 247, 242)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "btnAriaExpanded": "true",
+        "activeEl": "menu-btn",
+        "menu": {
+          "display": "flex",
+          "rect": {
+            "x": 0,
+            "y": 63,
+            "w": 390,
+            "h": 485
+          }
+        },
+        "linkColor": "rgb(16, 25, 21)",
+        "links": [
+          {
+            "tag": "a",
+            "id": "",
+            "text": "Features",
+            "w": 346,
+            "h": 51,
+            "fontSize": "16px"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "text": "How It Works",
+            "w": 346,
+            "h": 51,
+            "fontSize": "16px"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "text": "Pricing",
+            "w": 346,
+            "h": 51,
+            "fontSize": "16px"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "text": "FAQ",
+            "w": 346,
+            "h": 51,
+            "fontSize": "16px"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "text": "Business console",
+            "w": 346,
+            "h": 51,
+            "fontSize": "16px"
+          },
+          {
+            "tag": "a",
+            "id": "",
+            "text": "Blog",
+            "w": 346,
+            "h": 51,
+            "fontSize": "16px"
+          },
+          {
+            "tag": "button",
+            "id": "themeBtnMenu",
+            "text": "Theme",
+            "w": 346,
+            "h": 35,
+            "fontSize": "13.3333px"
+          },
+          {
+            "tag": "button",
+            "id": "login-m",
+            "text": "Login",
+            "w": 346,
+            "h": 39,
+            "fontSize": "13.3333px"
+          },
+          {
+            "tag": "button",
+            "id": "signup-m",
+            "text": "Signup",
+            "w": 346,
+            "h": 39,
+            "fontSize": "13.3333px"
+          }
+        ]
+      },
+      "tabSteps": [
+        {
+          "tag": "button",
+          "id": "menu-btn",
+          "text": "Menu",
+          "inDialog": false,
+          "inMenu": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Features",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "How It Works",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Pricing",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "FAQ",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Business console",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Blog",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "id": "themeBtnMenu",
+          "text": "Toggle light and dark theme",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "id": "login-m",
+          "text": "Login",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "id": "signup-m",
+          "text": "Signup",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "id": "signup-cta",
+          "text": "Create free account",
+          "inDialog": false,
+          "inMenu": false,
+          "visible": true
+        }
+      ],
+      "afterEscape": {
+        "theme": "light",
+        "btnAriaExpanded": "true",
+        "menuDisplay": "flex",
+        "activeEl": "menu-btn"
+      }
+    },
+    "signinOpen": {
+      "theme": "light",
+      "bodyBg": "rgb(244, 247, 242)",
+      "scrollY": 511,
+      "modal": {
+        "hiddenAttr": false,
+        "display": "flex",
+        "position": "fixed",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 844
+        },
+        "bg": "rgba(4, 18, 11, 0.72)"
+      },
+      "card": {
+        "rect": {
+          "x": 22,
+          "y": 154,
+          "w": 346,
+          "h": 536
+        },
+        "bg": "rgb(233, 240, 227)",
+        "color": "rgb(16, 25, 21)",
+        "fontSize": "16px",
+        "borderColor": "rgb(213, 221, 210)",
+        "role": "dialog",
+        "ariaModal": "true",
+        "ariaLabelledby": "modal-title",
+        "labelledbyText": "Sign in"
+      },
+      "title": "Sign in",
+      "subtitle": "Enter your phone number to continue",
+      "formBox": {
+        "rect": {
+          "x": 51,
+          "y": 302,
+          "w": 288,
+          "h": 359
+        },
+        "bg": "rgb(255, 255, 255)",
+        "border": "1px solid rgb(213, 221, 210)",
+        "padding": "26px"
+      },
+      "phone": {
+        "valueLength": 0,
+        "required": true,
+        "labels": [
+          "Phone number"
+        ],
+        "placeholder": "0803 000 0000",
+        "autocomplete": "tel",
+        "inputMode": "tel",
+        "rect": {
+          "x": 78,
+          "y": 378,
+          "w": 234,
+          "h": 50
+        },
+        "fontSize": "16px",
+        "color": "rgb(16, 25, 21)",
+        "bg": "rgb(244, 247, 242)",
+        "borderColor": "rgb(77, 109, 88)",
+        "ariaInvalid": null,
+        "ariaDescribedby": null
+      },
+      "otpStep": {
+        "hiddenAttr": true,
+        "display": "none",
+        "otpRequired": true,
+        "otpWillValidate": true,
+        "otpVisible": false
+      },
+      "backBtn": {
+        "hiddenAttr": true,
+        "display": "inline-block",
+        "visible": true,
+        "rect": {
+          "x": 78,
+          "y": 595,
+          "w": 234,
+          "h": 39
+        },
+        "text": "Change number",
+        "fontSize": "13.3333px",
+        "color": "rgb(16, 25, 21)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "status": {
+        "text": "",
+        "cls": "form-status",
+        "role": "status",
+        "ariaLive": null,
+        "rect": {
+          "x": 78,
+          "y": 500,
+          "w": 234,
+          "h": 20
+        }
+      },
+      "buttons": [
+        {
+          "id": "close-modal",
+          "text": "Close",
+          "ariaLabel": "Close dialog",
+          "hiddenAttr": false,
+          "display": "inline-block",
+          "visible": true,
+          "rect": {
+            "x": 51,
+            "y": 183,
+            "w": 76,
+            "h": 39
+          },
+          "fontSize": "13.3333px",
+          "color": "rgb(16, 25, 21)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "id": "auth-submit",
+          "text": "Send code",
+          "ariaLabel": null,
+          "hiddenAttr": false,
+          "display": "inline-block",
+          "visible": true,
+          "rect": {
+            "x": 78,
+            "y": 538,
+            "w": 234,
+            "h": 39
+          },
+          "fontSize": "13.3333px",
+          "color": "rgb(22, 16, 3)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "id": "auth-back",
+          "text": "Change number",
+          "ariaLabel": null,
+          "hiddenAttr": true,
+          "display": "inline-block",
+          "visible": true,
+          "rect": {
+            "x": 78,
+            "y": 595,
+            "w": 234,
+            "h": 39
+          },
+          "fontSize": "13.3333px",
+          "color": "rgb(16, 25, 21)",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "activeEl": {
+        "tag": "INPUT",
+        "id": "auth-phone"
+      },
+      "background": {
+        "mainInert": false,
+        "mainAriaHidden": null,
+        "ariaHiddenOutside": 0
+      },
+      "menuStillOpen": true,
+      "menuExpanded": "true",
+      "autofillPresentBeforeClear": false
+    },
+    "emptySend": {
+      "phoneValueLength": 0,
+      "validationMessage": "Please fill out this field.",
+      "valid": false,
+      "valueMissing": true,
+      "focusedId": "auth-phone",
+      "statusText": "",
+      "statusClass": "form-status",
+      "ariaInvalid": null,
+      "modalHiddenAttr": false,
+      "otpStepHiddenAttr": true,
+      "scrollY": 9322,
+      "bodyBg": "rgb(244, 247, 242)",
+      "apiRequests": [],
+      "consoleErrors": [
+        {
+          "phase": "signin-modal",
+          "text": "An invalid form control with name='otp' is not focusable."
+        }
+      ]
+    },
+    "invalidSend": {
+      "phoneValueLength": 3,
+      "phoneValid": true,
+      "validationMessagePhone": "",
+      "otpRequired": true,
+      "otpValidityValueMissing": true,
+      "otpValidationMessage": "Please fill out this field.",
+      "formCheckValidity": false,
+      "focusedId": "auth-submit",
+      "activeTag": "BUTTON",
+      "statusText": "",
+      "statusClass": "form-status",
+      "statusRole": "status",
+      "statusAriaLive": null,
+      "statusColor": "rgb(16, 25, 21)",
+      "ariaInvalid": null,
+      "modalHiddenAttr": false,
+      "otpStepHiddenAttr": true,
+      "scrollY": 9847,
+      "bodyBg": "rgb(244, 247, 242)",
+      "apiRequests": [],
+      "consoleErrors": [
+        {
+          "phase": "signin-modal",
+          "text": "An invalid form control with name='otp' is not focusable."
+        }
+      ]
+    },
+    "validityProbe": {
+      "inputTested": "placeholder-format 0803 000 0000 (no click)",
+      "phoneValid": true,
+      "otpRequired": true,
+      "otpWillValidate": true,
+      "otpValidityValueMissing": true,
+      "otpFocusable": false,
+      "otpStepHiddenAttr": true,
+      "otpStepDisplay": "none",
+      "formCheckValidity": false
+    },
+    "blockedValidFormatSubmit": {
+      "phoneValueLength": 11,
+      "phoneValid": true,
+      "otpValidationMessage": "Please fill out this field.",
+      "otpValidityValueMissing": true,
+      "formCheckValidity": false,
+      "focusedId": "auth-submit",
+      "statusText": "",
+      "statusClass": "form-status",
+      "otpStepHiddenAttr": true,
+      "modalHiddenAttr": false,
+      "submitBtnText": "Send code",
+      "submitBtnDisabled": false,
+      "scrollY": 9847,
+      "apiRequests": [],
+      "consoleErrors": [
+        {
+          "phase": "signin-modal",
+          "text": "An invalid form control with name='otp' is not focusable."
+        }
+      ]
+    },
+    "signinModalFocus": {
+      "modalFocusStart": {
+        "tag": "input",
+        "id": "auth-phone",
+        "text": "0803 000 0000",
+        "inDialog": true,
+        "inMenu": false,
+        "visible": true
+      },
+      "modalTabSteps": [
+        {
+          "tag": "input",
+          "id": "auth-phone",
+          "text": "0803 000 0000",
+          "inDialog": true,
+          "inMenu": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "id": "auth-submit",
+          "text": "Send code",
+          "inDialog": true,
+          "inMenu": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "id": "auth-back",
+          "text": "Change number",
+          "inDialog": true,
+          "inMenu": false,
+          "visible": true
+        },
+        {
+          "tag": "body",
+          "id": "",
+          "text": "Skip to content Promota Menu Features How It Works Pricing FAQ Busines",
+          "inDialog": false,
+          "inMenu": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Skip to content",
+          "inDialog": false,
+          "inMenu": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Promota home",
+          "inDialog": false,
+          "inMenu": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "id": "menu-btn",
+          "text": "Menu",
+          "inDialog": false,
+          "inMenu": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "id": "",
+          "text": "Features",
+          "inDialog": false,
+          "inMenu": true,
+          "visible": true
+        }
+      ],
+      "shiftTab1": {
+        "tag": "button",
+        "id": "close-modal",
+        "text": "Close dialog",
+        "inDialog": true,
+        "inMenu": false,
+        "visible": true
+      },
+      "shiftTab2": {
+        "tag": "a",
+        "id": "",
+        "text": "Refund",
+        "inDialog": false,
+        "inMenu": false,
+        "visible": true
+      },
+      "closedByBtn": {
+        "modalHiddenAttr": true,
+        "modalDisplay": "none",
+        "activeEl": "BODY",
+        "menuStillOpen": true,
+        "menuExpanded": "true",
+        "bodyBg": "rgb(244, 247, 242)"
+      },
+      "reopened": {
+        "modalHidden": false,
+        "phoneValueLength": 0,
+        "activeId": "auth-phone"
+      },
+      "closedByEsc": {
+        "modalHiddenAttr": true,
+        "modalDisplay": "none",
+        "activeEl": "BODY",
+        "menuStillOpen": true
+      },
+      "snapshot": {
+        "saved": "signin-modal-a11y-snapshot.yml",
+        "length": 11116,
+        "lines": 225
+      }
+    },
+    "signupHttp": 200,
+    "signupFlow": {
+      "steps": [
+        "Tap \"Create free account\" (#signup-cta)"
+      ],
+      "ctaBefore": {
+        "theme": "light",
+        "modalHidden": true,
+        "menuExpanded": "false"
+      },
+      "ctaAfter": {
+        "modalHiddenAttr": false,
+        "modalDisplay": "flex",
+        "title": "Sign up",
+        "subtitle": "Create your account with your phone number",
+        "phoneLabel": "Phone number",
+        "activeId": "auth-phone",
+        "phoneValueLength": 0,
+        "cardBg": "rgb(233, 240, 227)",
+        "cardColor": "rgb(16, 25, 21)",
+        "bodyBg": "rgb(244, 247, 242)",
+        "backBtnHiddenAttr": true,
+        "backBtnVisible": true,
+        "backBtnText": "Change number",
+        "submitText": "Create free account",
+        "submitFontSize": "13.3333px",
+        "closeFontSize": "13.3333px",
+        "scrollY": 0
+      },
+      "afterEscape": {
+        "modalHiddenAttr": true,
+        "modalDisplay": "none",
+        "activeEl": "BODY",
+        "bodyBg": "rgb(244, 247, 242)"
+      }
+    },
+    "termsHttp": 200,
+    "termsMenu": {
+      "before": {
+        "theme": "light",
+        "bodyBg": "rgb(244, 247, 242)",
+        "btnFound": true,
+        "btnRect": {
+          "x": 305,
+          "y": 17,
+          "w": 63,
+          "h": 35
+        },
+        "btnAriaExpanded": "false",
+        "btnAriaControls": "mobileMenu",
+        "menuFound": true,
+        "menuDisplay": "none",
+        "menuLinks": [
+          {
+            "text": "Home",
+            "href": "/",
+            "h": 0
+          },
+          {
+            "text": "Privacy Policy",
+            "href": "/privacy.html",
+            "h": 0
+          },
+          {
+            "text": "Refund Policy",
+            "href": "/refund.html",
+            "h": 0
+          }
+        ]
+      },
+      "afterClick": {
+        "btnAriaExpanded": "true",
+        "menuClass": "mobile-menu open",
+        "menuDisplay": "flex",
+        "menuRect": {
+          "x": 0,
+          "y": 68,
+          "w": 390,
+          "h": 229
+        },
+        "menuVisibleLinks": [
+          {
+            "text": "Home",
+            "href": "/",
+            "w": 346,
+            "h": 51
+          },
+          {
+            "text": "Privacy Policy",
+            "href": "/privacy.html",
+            "w": 346,
+            "h": 51
+          },
+          {
+            "text": "Refund Policy",
+            "href": "/refund.html",
+            "w": 346,
+            "h": 51
+          }
+        ],
+        "activeEl": "menuBtn",
+        "scrollW": 390,
+        "clientW": 390
+      },
+      "afterEscape": {
+        "btnAriaExpanded": "false",
+        "menuDisplay": "none",
+        "activeEl": "menuBtn"
+      }
+    },
+    "aboutHttp": 200,
+    "aboutMenu": {
+      "afterClick": {
+        "theme": "light",
+        "bodyBg": "rgb(244, 247, 242)",
+        "btnAriaExpanded": "true",
+        "menuDisplay": "flex",
+        "menuRect": {
+          "x": 0,
+          "y": 63,
+          "w": 390,
+          "h": 229
+        },
+        "visibleLinkCount": 4,
+        "scrollW": 390,
+        "clientW": 390
+      },
+      "afterEscape": {
+        "btnAriaExpanded": "true",
+        "menuDisplay": "flex"
+      }
+    }
+  },
+  "finishedAt": "2026-12-15T12:11:34.542Z"
+}

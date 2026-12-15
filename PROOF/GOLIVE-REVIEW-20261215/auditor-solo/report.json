@@ -1,0 +1,91 @@
+﻿{
+  "auditor": "auditor-solo",
+  "lane": "go-live-review-promota-phone-otp-entry",
+  "target": "https://promota.click/",
+  "date": "2026-12-15",
+  "mode": "read-only",
+  "verdicts": {
+    "visitor_can_request_otp": "FAIL",
+    "visitor_can_complete_sign_in": "FAIL"
+  },
+  "cases": [
+    {
+      "id": "OTP-01",
+      "title": "Visitor can request an OTP from the live landing page",
+      "verdict": "FAIL",
+      "observed": "Login modal opens (#modal hidden=false, display flex). After entering +2348000000000 in #auth-phone (checkValidity true) and clicking #auth-submit 'Send code', the modal stays on the phone step, #auth-otp-step remains hidden/display:none, console logs 'An invalid form control with name=otp is not focusable.', and zero /api/* requests are issued.",
+      "expected": "Clicking Send code submits #auth-form, issues POST /api/auth/otp/request, and transitions to the OTP step (or shows an error).",
+      "failure_layer": "client-side blocker in form validation; provider-side rejection also observed for the probe number on the direct API contract probe",
+      "evidence": [
+        "evidence/10-landing-solo.png",
+        "evidence/11-modal-open-dom.json",
+        "evidence/12-phone-entered.png",
+        "evidence/13-after-send-code.png",
+        "evidence/13-after-submit-dom.json",
+        "evidence/13-console-errors-after-submit.txt",
+        "evidence/13-network-after-submit.txt",
+        "evidence/13-network-api-after-submit.txt",
+        "evidence/static-landing-js-excerpt.txt"
+      ]
+    },
+    {
+      "id": "OTP-02",
+      "title": "Visitor can complete phone-OTP sign-in",
+      "verdict": "FAIL",
+      "observed": "Flow cannot advance past the phone step because clicking Send code is blocked by native validation of hidden required #auth-otp; OTP input/step never becomes visible and no OTP request is sent.",
+      "expected": "OTP step appears, code entry is accepted, POST /api/auth/otp/verify returns a session token, and the user reaches the dashboard.",
+      "failure_layer": "client-side blocker (OTP delivery/verification not exercised)",
+      "evidence": [
+        "evidence/13-after-send-code.png",
+        "evidence/13-after-submit-dom.json",
+        "evidence/13-console-errors-after-submit.txt",
+        "evidence/13-network-api-after-submit.txt"
+      ]
+    }
+  ],
+  "dom_facts": {
+    "modal_after_login_click": {"hidden_attr": false, "display": "flex"},
+    "form": {"id": "auth-form", "same_form_for_phone_and_otp": true, "controls": ["auth-phone", "auth-otp", "auth-submit", "auth-back"]},
+    "auth_phone": {"tag": "input", "type": "tel", "name": "phone", "required_attr": true, "required_prop": true, "placeholder": "0803 000 0000"},
+    "auth_otp": {"tag": "input", "type": "text", "name": "otp", "required_attr": true, "required_prop": true, "placeholder": "4-digit code", "autocomplete": "one-time-code", "inputmode": "numeric", "maxlength": "8"},
+    "auth_otp_step_at_phone_step": {"tag": "div", "id": "auth-otp-step", "hidden_attr": true, "hidden_prop": true, "display": "none", "rect": "0x0"},
+    "form_after_phone_entry": {"phone_checkValidity": true, "otp_checkValidity": false, "form_checkValidity": false, "invalid_controls": ["auth-otp"], "otp_validation_message": "Please fill out this field."},
+    "secondary": {"auth_back_hidden_attr": true, "auth_back_display": "inline-block", "auth_back_rect": "318x39"}
+  },
+  "console_errors": {
+    "before_click": "0 errors, 0 warnings",
+    "after_send_code_click": ["An invalid form control with name='otp' is not focusable. @ https://promota.click/:1"]
+  },
+  "network": {
+    "api_requests_after_submit": [],
+    "api_filter_file": "evidence/13-network-api-after-submit.txt",
+    "non_static_after_submit": ["GET https://promota.click/ => 403", "POST https://promota.click/hcdn-cgi/jschallenge-validate => 200"]
+  },
+  "api_probe": {
+    "method": "POST",
+    "url": "https://promota.click/api/auth/otp/request",
+    "request_body": {"phone": "+2348000000000"},
+    "modality": "same-origin in-browser fetch from cleared solo isolated landing context (not the UI form)",
+    "http_status": 502,
+    "status_text": "",
+    "content_type": "application/json; charset=utf-8",
+    "body": "{\"error\":\"could not send the code: termii sms/otp/send: Country Inactive. Contact Administrator to activate country\"}",
+    "elapsed_ms": 1797,
+    "evidence": "evidence/api-probe-inbrowser-solo.json"
+  },
+  "other_login_paths": {
+    "password": false,
+    "magic_link": false,
+    "oauth": false,
+    "observation": "Modal contains only Close, phone, one-time code, Send code, Change number; text says 'No password. We send a one-time code by SMS.' Landing DOM has no auth links besides modal triggers; auth.js exposes only requestOtp/verifyOtp for passwordless phone auth.",
+    "evidence": ["evidence/01-landing-snapshot.txt", "evidence/11-modal-open-dom.json", "evidence/static-auth-js-excerpt.txt"]
+  },
+  "failure_layer_summary": "Request OTP: client-side blocker (hidden required OTP in same form) plus provider-side HTTP 502 (Termii Country Inactive) for the probe number. Sign-in completion: unreachable client-side; OTP verify not tested.",
+  "probe_artifacts": [
+    "Shared Playwright MCP concurrent lanes: first in-browser API fetch (evidence/api-probe-inbrowser.json) ran after MCP switched current tab to auditor-nova-hci-20261215; repeated once in solo context (inner 1440x773, solo marker) with identical HTTP 502; 2 actual API requests total.",
+    "Direct shell curl failed DNS resolution (HTTP 000, no request reached target); recorded in evidence/api-probe-direct-curl.txt.",
+    "Initial Cloudflare 403 / hcdn-cgi/js challenge preceded working page; not counted as an application defect.",
+    "Default shared tab showed a mobile resize/console error from overlapping lane activity; not used as authoritative UI evidence."
+  ],
+  "production_side_effects": "none"
+}

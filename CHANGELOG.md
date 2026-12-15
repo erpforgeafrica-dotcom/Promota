@@ -21,11 +21,41 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Hostinger (`promota.click`) builds every push to `main` automatically — verified, not assumed: three completed builds for `ceeb6dc`, `cfc9cce` and `f500c32`, the newest carrying the full commit hash. `/healthz` therefore reports the deployed artifact's own provider row (`"sms":true,"smsProvider":"termii"`): the switch code is live, the provider is still Termii because no BulkSMS credential exists yet.
 - The provider switch is now universal, not just the sign-in path: `api/worker.mjs` sent its four notification SMS through `providers/termii.mjs` directly, so switching to BulkSMS would have moved OTP while leaving the outbox billing Termii. All four call sites now go through `providers/sms.mjs`. `providers/sms.test.mjs` gained a static gate that fails when any module in `api/`, `providers/`, `scripts/` or the repo root imports a vendor SMS adapter directly (the facade, the two adapters, the per-vendor smoke/proof scripts and the `*.test.mjs` files are exempt by design). This gap was found by that same scan, not by review.
 - `GET /healthz` reports `providers.sms` and `providers.smsProvider` next to `termii`, and `GET /api/admin/plugins` labels the balance row with the live provider (`smsProvider`) while keeping the historical `termiiBalance` response key the admin page already reads. The route table reads Termii's credential presence through `sms.vendors()` instead of importing the adapter, so the switch stays one env change.
+- **Hostinger-only release path (2026-12-15):** removed the retired third-party
+  hosting configuration from the active tree (the old deploy config at the repo
+  root and its config directory, the dependency, permissions, skills, agents,
+  CI and docs) and rewrote `promota-release`, the DevOps agent, `AGENTS.md`,
+  `DEPLOYED_STATE.md`, `STATUS.md` and `docs/ADMIN-GUIDE.md` around
+  `scripts/deploy-hostinger.mjs` (`promota.click`, account `u515553672`,
+  Node 22, entry `server.mjs`, git source `erpforgeafrica-dotcom/Promota@main`).
+- **CI (2026-12-15):** `verify-live` now defaults to `https://promota.click`
+  (not a retired host URL), `verifyLive.mjs` reads process env before an optional
+  local `.env`, and the workflow runs the fail-closed `predeploy-check.js` gate.
+  GitHub is currently not starting jobs because the account is billing-locked.
+- **Security/crawler hygiene (2026-12-15):** `server.mjs` now sends HSTS and
+  serves `.xml` with the right MIME type; added `apps/web/robots.txt` and
+  `apps/web/sitemap.xml` for the public pages, with `checkSite` regression guards.
+- **Docs (2026-12-15):** README now distinguishes configured providers from
+  proven live paths; the outdated "Termii key missing" and pre-launch `noindex`
+  claims are replaced with the observed 2026-12-15 state.
 
 ### Fixed
 - A Hostinger deploy would have silently dropped the new provider: `scripts/deploy-hostinger.mjs` pushed a fixed `CORE` env list that named only `TERMII_*`. It now pushes `BULKSMS_API_TOKEN`, `BULKSMS_API_KEY`, `BULKSMS_BASE_URL`, `BULKSMS_SENDER_ID`, `BULKSMS_SANDBOX`, `BULKSMS_OTP_GATEWAY`, `OTP_SECRET` and `SMS_PROVIDER` alongside the Termii keys.
 - The OTP challenge signature did not cover the expiry: the MAC was taken over the nonce, recipient and pin, so an edited payload kept a valid signature and a client could have extended its own token (caught by `providers/bulksms.test.mjs`). The MAC now covers the encoded payload.
 - `apps/web/landing.js` returned early whenever the auth modal was absent, silently disabling the mobile menu, the mobile theme toggle, the FAQ accordion and `FB.ready()` on `about.html` and `contact.html`. The modal wiring is now gated by a flag; the rest of the page always wires.
+- **2026-12-15 go-live remediation:** the landing sign-in form no longer fails
+  native validation before its submit handler runs (`novalidate`, OTP starts
+  `disabled`, per-step toggling). The modal has dialog semantics, a Tab focus
+  trap, Escape close and focus restore; the mobile menu closes on Escape. A
+  global `[hidden]` rule, legal-page layout CSS, hidden signed-out sign-out
+  controls and a malformed `.btn`/`.theme-btn`/`.q`/`.tab` font shorthand were
+  fixed, and all marketing/legal/test/docs mojibake was re-encoded to UTF-8.
+  Verified locally: real Edge run issued `POST /api/auth/otp/request`; `npm test`
+  EXIT 0; `npm run site` 227 PASS / 0 FAIL; `checkImage` 7/0.
+- **2026-12-15:** `verifyLive.mjs` no longer requires a local `.env` (CI and
+  hosted runners use process env), skips its write probe when no admin key is
+  present, and checks HSTS/robots/sitemap. `predeploy-check.js` now fails closed
+  when the database cannot be reached or the migration ledger is unreadable.
 
 ## [0.2.0] - 2026-10-07
 
@@ -61,7 +91,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Lead capture with `submit_lead` RPC and referral engine
 - Double-entry ledger, escrow, campaigns, tasks, payouts, disputes, RBAC (7 migrations)
 - WCAG 2.2 AA brand palette, zero-dependency typography, theme toggle
-- Railway deployment with Docker (node:22-alpine)
+- Container deployment with Docker (node:22-alpine)
 - Supabase integration with RLS policies
 - Test suites: phone (17), lead client (17), ledger (56), leads DB (37)
 - Live proof: `db/live.proof.mjs` 14/0/0, `verifyLive.mjs` 19/0

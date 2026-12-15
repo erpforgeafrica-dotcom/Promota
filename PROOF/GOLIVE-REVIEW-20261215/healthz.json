@@ -1,0 +1,1 @@
+{"ok":true,"config":true,"auth":true,"providers":{"supabase":true,"sms":true,"smsProvider":"termii","termii":true,"flutterwave":true,"sessions":true,"data":{"ready":true,"provider":"twenty5","detail":[{"provider":"twenty5","ready":true,"reason":null},{"provider":"vtung","ready":true,"reason":null}],"unknown":[]}}}

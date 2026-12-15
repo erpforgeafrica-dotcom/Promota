@@ -22,7 +22,6 @@
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.2.17",
-    "railway": "^3.16.0",
     "sharp": "^0.34.3"
   }
 }

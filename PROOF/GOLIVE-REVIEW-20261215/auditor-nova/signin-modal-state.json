@@ -1,0 +1,167 @@
+{
+  "theme": "light",
+  "bodyBg": "rgb(244, 247, 242)",
+  "scrollY": 511,
+  "modal": {
+    "hiddenAttr": false,
+    "display": "flex",
+    "position": "fixed",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 844
+    },
+    "bg": "rgba(4, 18, 11, 0.72)"
+  },
+  "card": {
+    "rect": {
+      "x": 22,
+      "y": 154,
+      "w": 346,
+      "h": 536
+    },
+    "bg": "rgb(233, 240, 227)",
+    "color": "rgb(16, 25, 21)",
+    "fontSize": "16px",
+    "borderColor": "rgb(213, 221, 210)",
+    "role": "dialog",
+    "ariaModal": "true",
+    "ariaLabelledby": "modal-title",
+    "labelledbyText": "Sign in"
+  },
+  "title": "Sign in",
+  "subtitle": "Enter your phone number to continue",
+  "formBox": {
+    "rect": {
+      "x": 51,
+      "y": 302,
+      "w": 288,
+      "h": 359
+    },
+    "bg": "rgb(255, 255, 255)",
+    "border": "1px solid rgb(213, 221, 210)",
+    "padding": "26px"
+  },
+  "phone": {
+    "valueLength": 0,
+    "required": true,
+    "labels": [
+      "Phone number"
+    ],
+    "placeholder": "0803 000 0000",
+    "autocomplete": "tel",
+    "inputMode": "tel",
+    "rect": {
+      "x": 78,
+      "y": 378,
+      "w": 234,
+      "h": 50
+    },
+    "fontSize": "16px",
+    "color": "rgb(16, 25, 21)",
+    "bg": "rgb(244, 247, 242)",
+    "borderColor": "rgb(77, 109, 88)",
+    "ariaInvalid": null,
+    "ariaDescribedby": null
+  },
+  "otpStep": {
+    "hiddenAttr": true,
+    "display": "none",
+    "otpRequired": true,
+    "otpWillValidate": true,
+    "otpVisible": false
+  },
+  "backBtn": {
+    "hiddenAttr": true,
+    "display": "inline-block",
+    "visible": true,
+    "rect": {
+      "x": 78,
+      "y": 595,
+      "w": 234,
+      "h": 39
+    },
+    "text": "Change number",
+    "fontSize": "13.3333px",
+    "color": "rgb(16, 25, 21)",
+    "bg": "rgba(0, 0, 0, 0)"
+  },
+  "status": {
+    "text": "",
+    "cls": "form-status",
+    "role": "status",
+    "ariaLive": null,
+    "rect": {
+      "x": 78,
+      "y": 500,
+      "w": 234,
+      "h": 20
+    }
+  },
+  "buttons": [
+    {
+      "id": "close-modal",
+      "text": "Close",
+      "ariaLabel": "Close dialog",
+      "hiddenAttr": false,
+      "display": "inline-block",
+      "visible": true,
+      "rect": {
+        "x": 51,
+        "y": 183,
+        "w": 76,
+        "h": 39
+      },
+      "fontSize": "13.3333px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "id": "auth-submit",
+      "text": "Send code",
+      "ariaLabel": null,
+      "hiddenAttr": false,
+      "display": "inline-block",
+      "visible": true,
+      "rect": {
+        "x": 78,
+        "y": 538,
+        "w": 234,
+        "h": 39
+      },
+      "fontSize": "13.3333px",
+      "color": "rgb(22, 16, 3)",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "id": "auth-back",
+      "text": "Change number",
+      "ariaLabel": null,
+      "hiddenAttr": true,
+      "display": "inline-block",
+      "visible": true,
+      "rect": {
+        "x": 78,
+        "y": 595,
+        "w": 234,
+        "h": 39
+      },
+      "fontSize": "13.3333px",
+      "color": "rgb(16, 25, 21)",
+      "bg": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "activeEl": {
+    "tag": "INPUT",
+    "id": "auth-phone"
+  },
+  "background": {
+    "mainInert": false,
+    "mainAriaHidden": null,
+    "ariaHiddenOutside": 0
+  },
+  "menuStillOpen": true,
+  "menuExpanded": "true",
+  "autofillPresentBeforeClear": false
+}

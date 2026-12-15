@@ -1,0 +1,91 @@
+{
+  "theme": "light",
+  "bodyBg": "rgb(244, 247, 242)",
+  "bg": "rgba(0, 0, 0, 0)",
+  "btnAriaExpanded": "true",
+  "activeEl": "menu-btn",
+  "menu": {
+    "display": "flex",
+    "rect": {
+      "x": 0,
+      "y": 63,
+      "w": 390,
+      "h": 485
+    }
+  },
+  "linkColor": "rgb(16, 25, 21)",
+  "links": [
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Features",
+      "w": 346,
+      "h": 51,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "How It Works",
+      "w": 346,
+      "h": 51,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Pricing",
+      "w": 346,
+      "h": 51,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "FAQ",
+      "w": 346,
+      "h": 51,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Business console",
+      "w": 346,
+      "h": 51,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Blog",
+      "w": 346,
+      "h": 51,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "themeBtnMenu",
+      "text": "Theme",
+      "w": 346,
+      "h": 35,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "login-m",
+      "text": "Login",
+      "w": 346,
+      "h": 39,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "signup-m",
+      "text": "Signup",
+      "w": 346,
+      "h": 39,
+      "fontSize": "13.3333px"
+    }
+  ]
+}

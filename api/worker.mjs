@@ -2,8 +2,8 @@
  * worker.mjs — background loop: outbox dispatch + stale-task auto-approve.
  *
  * WHY IN THE WEB PROCESS
- * The Railway service budget is tight and the Hobby plan caps services per
- * workspace, so a separate worker service is not free. The outbox pattern
+ * The Hostinger deployment runs a single managed Node.js app, so a separate
+ * worker service is not provisioned. The outbox pattern
  * exists precisely so that any process can claim work with SKIP LOCKED: if a
  * second replica appears later, the same loop is safe to run twice because
  * claiming is atomic.

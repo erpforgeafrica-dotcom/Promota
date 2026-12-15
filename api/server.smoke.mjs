@@ -67,6 +67,17 @@ try {
     check('GET / sends a CSP', /default-src 'self'/.test(home.headers.get('content-security-policy') || ''));
     check('GET / sends nosniff', home.headers.get('x-content-type-options') === 'nosniff');
     check('GET / sends frame-deny', home.headers.get('x-frame-options') === 'DENY');
+    check('GET / sends HSTS', /max-age=31536000/.test(home.headers.get('strict-transport-security') || ''));
+
+    const robots = await get('/robots.txt');
+    check('/robots.txt is served and names the sitemap',
+      robots.status === 200 && /text\/plain/.test(robots.headers.get('content-type') || '')
+      && robots.text.includes('Sitemap: https://promota.click/sitemap.xml'));
+
+    const sitemap = await get('/sitemap.xml');
+    check('/sitemap.xml is served as XML',
+      sitemap.status === 200 && /xml/.test(sitemap.headers.get('content-type') || '')
+      && sitemap.text.includes('<urlset'));
 
     const legal = await get('/privacy.html');
     check('legal pages are served', legal.status === 200 && /Privacy Policy/.test(legal.text));

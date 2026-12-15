@@ -1,0 +1,16 @@
+{
+  "theme": "light",
+  "bodyBg": "rgb(244, 247, 242)",
+  "btn": {
+    "ariaExpanded": "false",
+    "ariaControls": "mobile-menu",
+    "fontSize": "13.3333px",
+    "rect": {
+      "x": 304.6,
+      "y": 14,
+      "w": 63.4,
+      "h": 35
+    }
+  },
+  "menuDisplay": "none"
+}

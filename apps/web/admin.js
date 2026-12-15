@@ -80,6 +80,8 @@
     if (p) p.textContent = copy;
     if (gate) gate.hidden = false;
     if (app) app.hidden = true;
+    var so = document.getElementById('signout');
+    if (so) so.hidden = true;
     FB && FB.ready();
   }
 
@@ -880,6 +882,7 @@
         var p = r.body.profile || {};
         if (whoami) { whoami.hidden = false; whoami.textContent = (p.role || '') + (p.phone ? ' · ' + p.phone : ''); }
         if (dashLink) dashLink.hidden = false;
+        if (signoutBtn) signoutBtn.hidden = false;
       }
     });
   }, function () { FB && FB.ready(); });

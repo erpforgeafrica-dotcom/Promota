@@ -1,0 +1,248 @@
+- link "Skip to content":
+  - /url: "#main"
+- navigation "Primary":
+  - link "Promota home":
+    - /url: /
+    - text: Promota
+  - button "Menu"
+- main:
+  - paragraph: Promota blog
+  - heading "Blog" [level=1]
+  - paragraph: Practical insight on content promotion, the creator economy and digital marketing in Nigeria â€” verification guides for promoters, reward explainers, and campaign playbooks for brands running work in Lagos, Abuja and beyond.
+  - region "Latest articles":
+    - heading "Latest articles" [level=2]
+    - link "Guides Getting Started with Promota in 5 Minutes From phone number to first verified task â€” the full onboarding path, step by step. 15 October 2026 Â· 3 min read":
+      - /url: "#post-getting-started"
+      - paragraph: Guides
+      - heading "Getting Started with Promota in 5 Minutes" [level=3]
+      - paragraph: From phone number to first verified task â€” the full onboarding path, step by step.
+      - paragraph: 15 October 2026 Â· 3 min read
+    - 'link "Product How Promota Keeps Your Work Safe: Verification, Disputes, and Fair Play What happens after you submit proof, how disputes are reviewed, and where every decision is recorded. 13 October 2026 Â· 4 min read"':
+      - /url: "#post-security-and-disputes"
+      - paragraph: Product
+      - 'heading "How Promota Keeps Your Work Safe: Verification, Disputes, and Fair Play" [level=3]'
+      - paragraph: What happens after you submit proof, how disputes are reviewed, and where every decision is recorded.
+      - paragraph: 13 October 2026 Â· 4 min read
+    - 'link "For Businesses For Businesses: Fund a Campaign, Pay Only for Verified Results How escrow-funded campaigns protect your budget and keep promoters paid on approved work. 11 October 2026 Â· 4 min read"':
+      - /url: "#post-for-businesses"
+      - paragraph: For Businesses
+      - 'heading "For Businesses: Fund a Campaign, Pay Only for Verified Results" [level=3]'
+      - paragraph: How escrow-funded campaigns protect your budget and keep promoters paid on approved work.
+      - paragraph: 11 October 2026 Â· 4 min read
+    - 'link "Guides Referral Levels Explained: How Your Network Grows Your Earnings Qualified referrals, the level ladder, and why Promota rewards task work â€” not recruitment. 9 October 2026 Â· 3 min read"':
+      - /url: "#post-referral-levels-explained"
+      - paragraph: Guides
+      - 'heading "Referral Levels Explained: How Your Network Grows Your Earnings" [level=3]'
+      - paragraph: Qualified referrals, the level ladder, and why Promota rewards task work â€” not recruitment.
+      - paragraph: 9 October 2026 Â· 3 min read
+    - 'link "Earnings Why We Pay in Data Bundles: Rewards That Actually Matter in Nigeria MTN, Glo and Airtel data as a payout that works today â€” and how data fuels more earning. 7 October 2026 Â· 3 min read"':
+      - /url: "#post-data-bundles-rewards"
+      - paragraph: Earnings
+      - 'heading "Why We Pay in Data Bundles: Rewards That Actually Matter in Nigeria" [level=3]'
+      - paragraph: MTN, Glo and Airtel data as a payout that works today â€” and how data fuels more earning.
+      - paragraph: 7 October 2026 Â· 3 min read
+    - 'link "Guides How Promota Works: Your Guide to Earning from Brand Promotion The task marketplace, the verification step, and how rewards reach your wallet. 5 October 2026 Â· 4 min read"':
+      - /url: "#post-how-promota-works"
+      - paragraph: Guides
+      - 'heading "How Promota Works: Your Guide to Earning from Brand Promotion" [level=3]'
+      - paragraph: The task marketplace, the verification step, and how rewards reach your wallet.
+      - paragraph: 5 October 2026 Â· 4 min read
+  - article "Getting Started with Promota in 5 Minutes":
+    - paragraph: Guides
+    - heading "Getting Started with Promota in 5 Minutes" [level=2]
+    - paragraph:
+      - time: 15 October 2026
+      - text: Â· 3 min read
+    - paragraph: You do not need a laptop, a bank balance or a large following to start. If you have a Nigerian phone number and about five spare minutes, you can create an account, verify it, and take your first brand-promotion task. This is the exact path from signup to your first reward.
+    - list:
+      - listitem:
+        - heading "Create your account" [level=3]
+        - paragraph: Sign up with your Nigerian mobile number â€” no password needed. The number is your identity on Promota; brands and the verification system key everything to it.
+      - listitem:
+        - heading "Verify by OTP" [level=3]
+        - paragraph: We send a one-time code by SMS. Entering it confirms the line is yours and unlocks the task board, your wallet, and your invite code.
+      - listitem:
+        - heading "Browse live tasks" [level=3]
+        - paragraph: Filter the board by reward type â€” data or cash â€” network, and brand. Each task shows its proof rules and reward before you take it, so nothing is a surprise later.
+      - listitem:
+        - heading "Do the task and submit proof" [level=3]
+        - paragraph: Complete the promotion exactly as briefed, then upload the screenshot or public link the task demands. Read the proof rules twice; they define what gets approved.
+      - listitem:
+        - heading "Earn when it is verified" [level=3]
+        - paragraph: Approved tasks credit your wallet. Redeem MTN, Glo or Airtel data whenever you like, or cash out to your bank from Level 2 after KYC.
+    - heading "Three habits that get first-time tasks approved" [level=3]
+    - list:
+      - listitem:
+        - strong: Pick tasks that fit your real audience
+        - text: A WhatsApp status task only works if your contacts actually see your status. Match the task to the platform you genuinely use.
+      - listitem:
+        - strong: Keep your screenshot clean
+        - text: Capture the full post â€” handle, timestamp and engagement visible. Cropped or edited images fail automated checks.
+      - listitem:
+        - strong: Read rejection reasons
+        - text: Every rejection comes with a reason in your dashboard. Fix that one thing and the resubmission usually clears.
+    - paragraph: "That is the whole loop: verify, take a task, submit proof, get paid on approval. Everything else â€” referral levels, analytics, higher-paying campaigns â€” builds on a verified account."
+  - 'article "How Promota Keeps Your Work Safe: Verification, Disputes, and Fair Play"':
+    - paragraph: Product
+    - 'heading "How Promota Keeps Your Work Safe: Verification, Disputes, and Fair Play" [level=2]'
+    - paragraph:
+      - time: 13 October 2026
+      - text: Â· 4 min read
+    - paragraph: The fairest system on a promotion platform is one where proof matters more than volume. Promota is built so that every paid result traces back to evidence a human can check, and every disagreement has a written path to resolution. Here is how that works in practice â€” for promoters and for the brands funding the work.
+    - 'heading "Proof submission: what we ask for and why" [level=3]'
+    - paragraph: "Each task publishes its proof rules before anyone takes it: the exact screenshot, the public link, or the WhatsApp status capture it requires. When you submit, automated checks flag recycled images, stale timestamps and duplicate links before a budget is spent. That first pass protects you as much as the brand â€” a genuinely completed task should never lose to a lazy one."
+    - heading "The dispute lifecycle" [level=3]
+    - paragraph: If your task is rejected and you believe the work was completed as briefed, open a dispute from your dashboard. A human reviewer â€” not the same automated pass â€” re-reads the task rules against your evidence. The reviewer can overturn the rejection, uphold it with a written explanation, or ask for one additional piece of evidence. Disputes are time-boxed; you are never left waiting without a status.
+    - list:
+      - listitem:
+        - strong: "Step one: open the dispute"
+        - text: State what you completed and attach anything the original submission missed. There is no fee to dispute.
+      - listitem:
+        - strong: "Step two: independent review"
+        - text: A reviewer who did not run the first check compares your proof to the brand's published rules.
+      - listitem:
+        - strong: "Step three: decision on the audit trail"
+        - text: The outcome â€” overturned or upheld â€” is written to your audit trail with its reasoning, visible to you and recorded for the campaign.
+    - heading "Fair play cuts both ways" [level=3]
+    - paragraph: "Brands get the same protection: recycled screenshots, multi-account submissions and off-brief work are flagged before they drain an escrow. Promoters get predictable rules, a real reviewer, and a record they can point to. Nobody pays for work that cannot be checked, and nobody loses paid work without a hearing."
+  - 'article "For Businesses: Fund a Campaign, Pay Only for Verified Results"':
+    - paragraph: For Businesses
+    - 'heading "For Businesses: Fund a Campaign, Pay Only for Verified Results" [level=2]'
+    - paragraph:
+      - time: 11 October 2026
+      - text: Â· 4 min read
+    - paragraph: "Most brand-promotion budgets fail in the gap between paying for posts and proving they happened. Promota closes that gap with an escrow model: you fund the campaign first, promoters do the work against published rules, and money moves only when a result passes verification. Here is how a campaign runs from setup to settlement."
+    - heading "Fund escrow, then publish tasks" [level=3]
+    - paragraph: Every campaign starts with a funded escrow in Naira. Tasks only go live against money already deposited, which means approved work never waits on an invoice and your budget cannot drift mid-campaign. You set the reward per task, the number of slots, and the cities or nationwide reach â€” Lagos, Abuja, Port Harcourt or everywhere.
+    - heading "Write proof rules promoters can actually follow" [level=3]
+    - paragraph: "The strength of a campaign is the clarity of its proof rules. Specify the exact evidence before promoters start: a screenshot showing your handle and timestamp, a public link that stays live for a set period, or a WhatsApp status captured within the task window. Vague rules produce disputes; precise rules produce approvals."
+    - list:
+      - listitem:
+        - strong: Per-task budgets stay ring-fenced
+        - text: Each task draws only from its campaign escrow, so one oversubscribed task cannot eat another's reward pool.
+      - listitem:
+        - strong: Live submission tracking
+        - text: Your dashboard shows approvals, rejections and dispute outcomes as they happen â€” per task and per promoter.
+      - listitem:
+        - strong: Fraud checks before payment
+        - text: Duplicate screenshots, recycled posts and multi-account patterns are flagged before they spend your budget.
+      - listitem:
+        - strong: Unspent escrow returns
+        - text: Slots that never fill, or work that never verifies, revert to you when the campaign closes.
+    - heading "Track performance, settle cleanly" [level=3]
+    - paragraph: During the campaign you can see completion rates and approval times per promoter, which makes repeat bookings straightforward. Disputes are reviewed against your published rules by an independent reviewer, and every outcome lands in the campaign's audit trail. When the campaign ends, you have paid for verified distribution â€” not for promises â€” and a clear record of exactly what ran, where, and to whom.
+  - 'article "Referral Levels Explained: How Your Network Grows Your Earnings"':
+    - paragraph: Guides
+    - 'heading "Referral Levels Explained: How Your Network Grows Your Earnings" [level=2]'
+    - paragraph:
+      - time: 9 October 2026
+      - text: Â· 3 min read
+    - paragraph: "Every Promota account carries an invite code. Used well, that code does two things: it brings people you trust onto the platform, and it raises your referral level, which unlocks better-paying tasks and better reward rates. This post explains exactly how levels work â€” and just as importantly, how they do not."
+    - heading "What counts as a qualified referral" [level=3]
+    - paragraph: "A signup alone does not count. A referral becomes qualified when two things happen: the person verifies their phone number with the OTP, and they complete their first verified task. That bar exists for a reason â€” it means your level reflects people who actually do brand-promotion work, not dormant signups."
+    - heading "The level ladder" [level=3]
+    - list:
+      - listitem:
+        - strong: Verified referrals move you up
+        - text: Each qualified referral moves you toward the next referral level. Levels are cumulative and permanent â€” one quiet month does not reset your standing.
+      - listitem:
+        - strong: Higher levels unlock better tasks
+        - text: Some campaigns and higher reward rates open up as your level climbs, because brands prefer networks with a track record of approved work.
+      - listitem:
+        - strong: Your referrals level too
+        - text: The people you invite climb the same ladder on their own referrals. You are not capped by your own network size.
+    - heading "Why this is not a pyramid scheme" [level=3]
+    - paragraph: "The distinction matters, so here it is plainly: nobody pays to join Promota, and nobody earns money simply for recruiting. There is no joining fee, no buy-in, and no payout that depends on downline payments â€” every naira and every data bundle on the platform traces back to a verified, brand-funded task. Recruitment without task work earns nothing, by design. The referral system rewards you for bringing in people who do real promotion for real brands; it is a growth mechanic attached to a task marketplace, not an income-opportunity scheme."
+    - paragraph: "Grow it the honest way: share your code with people who already post on WhatsApp, X or Instagram â€” classmates in Abuja, colleagues in Lagos, creators whose work you rate. Qualified referrals follow."
+  - 'article "Why We Pay in Data Bundles: Rewards That Actually Matter in Nigeria"':
+    - paragraph: Earnings
+    - 'heading "Why We Pay in Data Bundles: Rewards That Actually Matter in Nigeria" [level=2]'
+    - paragraph:
+      - time: 7 October 2026
+      - text: Â· 3 min read
+    - paragraph: "Ask a creator in Surulere or a campus promoter in Ibadan what they need to keep working, and the honest answer is rarely complicated: data. Airtime and data bundles are the working capital of online promotion in Nigeria. That is why Promota settles verified tasks in MTN, Glo and Airtel data by default â€” with naira cash available from Level 2."
+    - heading "Data is a reward people can use today" [level=3]
+    - paragraph: A data bundle lands on the line you already use. There is no bank account requirement, no transfer delay, and no waiting for a batch window â€” redemptions are usually fulfilled within minutes of approval. For promoters who have not completed KYC or who simply do not want cash routed to a bank, data removes the friction that stops other platforms' rewards from ever being real.
+    - heading "Data funds the next task" [level=3]
+    - paragraph: "Here is the part that matters most: promotion costs data. Posting the content a brand briefs, uploading proof screenshots, checking the task board â€” all of it runs on the same bundles the platform pays out with. When your reward is data, your earnings and your working costs net out in one place, and a light week on tasks never leaves you unable to work the next one."
+    - list:
+      - listitem:
+        - strong: Choose your network
+        - text: Redeem on MTN, Glo or Airtel â€” match the bundle to the line you actually post from.
+      - listitem:
+        - strong: Cash unlocks as you level up
+        - text: From Level 2, after KYC, you can request bank payouts in Naira instead. Same verified tasks, different settlement.
+      - listitem:
+        - strong: Every redemption shows its status
+        - text: Your wallet lists each request and where it stands, so nothing disappears into a queue you cannot see.
+    - paragraph: "Both reward types sit in the same wallet, earned the same way: complete a task, pass verification. Data simply reflects how promotion actually works in Nigeria â€” on phones, on bundles, day to day."
+  - 'article "How Promota Works: Your Guide to Earning from Brand Promotion"':
+    - paragraph: Guides
+    - 'heading "How Promota Works: Your Guide to Earning from Brand Promotion" [level=2]'
+    - paragraph:
+      - time: 5 October 2026
+      - text: Â· 4 min read
+    - paragraph: "Promota is a task marketplace built for one job: connecting Nigerian brands that need genuine distribution with creators and promoters who can deliver it â€” and settling the exchange only when the work is verified. If you have ever promoted a brand for exposure alone, or paid a creator and hoped the screenshots were real, this is the system designed around both problems."
+    - heading "The task marketplace" [level=3]
+    - paragraph: "Brands fund a campaign in escrow, then publish tasks with explicit proof rules: a WhatsApp status that stays up for a set period, a public post carrying the brand handle, a share with a screenshot attached. Each task states its reward, its network or city focus, and exactly what evidence it demands. Promoters filter the live board â€” by reward type, brand, or difficulty â€” take what fits their audience, and complete the work on their own platforms."
+    - heading "Verification before payment" [level=3]
+    - paragraph: Proof submission is where most promotion platforms hand-wave. Here it is the centre of the system. Automated checks flag duplicates and stale submissions first; then a human reviewer confirms the evidence matches the task's published rules. Approved tasks credit the promoter's wallet. Rejected tasks come with a written reason â€” and a dispute window if the promoter believes the work was completed as briefed.
+    - list:
+      - listitem:
+        - strong: Brands fund first
+        - text: Budgets sit in escrow before a single task goes live, so approved work is always already paid for.
+      - listitem:
+        - strong: Promoters prove, then earn
+        - text: Rewards â€” MTN, Glo or Airtel data bundles, or Naira from Level 2 â€” release only after verification.
+      - listitem:
+        - strong: Referral levels reward good networks
+        - text: Verified referrals unlock better tasks and rates, on top of earnings that come purely from task work.
+    - heading "Who it is for" [level=3]
+    - paragraph: "For creators and part-time promoters in Lagos, Abuja and everywhere else with a phone: a free, transparent board where clear proof rules mean your finished work gets paid. For businesses: a way to buy verified distribution instead of impressions you cannot audit. The marketplace runs Nigeria-only for now â€” Naira settlements, local networks â€” and every campaign, dispute and redemption leaves a trail both sides can read."
+  - heading "Put the guides into practice" [level=2]
+  - paragraph: Create a free account, verify your number, and take your first verified task â€” or plan an escrow campaign for your brand.
+  - button "Get started free"
+  - link "Plan a campaign":
+    - /url: /contact.html
+- contentinfo:
+  - link "Promota home":
+    - /url: /
+    - text: Promota
+  - paragraph: Verified brand promotion for Nigerian creators and businesses. Paid in data and cash.
+  - heading "Product" [level=2]
+  - list:
+    - listitem:
+      - link "Features":
+        - /url: /
+    - listitem:
+      - link "How It Works":
+        - /url: /
+    - listitem:
+      - link "Pricing":
+        - /url: /
+    - listitem:
+      - link "FAQ":
+        - /url: /
+  - heading "Company" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about.html
+    - listitem:
+      - link "Blog":
+        - /url: /blog.html
+    - listitem:
+      - link "Contact":
+        - /url: /contact.html
+  - heading "Legal" [level=2]
+  - list:
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy.html
+    - listitem:
+      - link "Terms":
+        - /url: /terms.html
+    - listitem:
+      - link "Refund":
+        - /url: /refund.html
+  - paragraph: Â© 2026 Promota. All rights reserved. Earnings depend on verified task outcomes and are not guaranteed.

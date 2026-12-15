@@ -1,0 +1,1161 @@
+{
+  "url": "https://promota.click/blog.html",
+  "theme": "light",
+  "lang": "en-NG",
+  "title": "Promota Blog â€” Guides for Promoters and Nigerian Brands",
+  "charset": "UTF-8",
+  "viewport": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "dpr": 2,
+    "clientW": 390,
+    "scrollW": 390,
+    "bodyScrollW": 390,
+    "scrollH": 14216,
+    "overflow": false,
+    "overflowPx": 0
+  },
+  "meta": {
+    "robots": null,
+    "ogTitle": "Promota Blog â€” Guides for Promoters and Nigerian Brands",
+    "ogDescription": "Verification guides, reward explainers and campaign playbooks from the Promota team.",
+    "description": "Practical guides for Promota promoters and Nigerian brands: verification, data-bundle rewards, referral levels, escrow campaigns and fair disputes.",
+    "viewport": "width=device-width, initial-scale=1.0"
+  },
+  "headings": [
+    {
+      "tag": "H1",
+      "id": "",
+      "text": "Blog"
+    },
+    {
+      "tag": "H2",
+      "id": "latest-heading",
+      "text": "Latest articles"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Getting Started with Promota in 5 Minutes"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "How Promota Keeps Your Work Safe: Verification, Disputes, and Fair Play"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "For Businesses: Fund a Campaign, Pay Only for Verified Results"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Referral Levels Explained: How Your Network Grows Your Earnings"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Why We Pay in Data Bundles: Rewards That Actually Matter in Nigeria"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "How Promota Works: Your Guide to Earning from Brand Promotion"
+    },
+    {
+      "tag": "H2",
+      "id": "post-getting-started-title",
+      "text": "Getting Started with Promota in 5 Minutes"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Create your account"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Verify by OTP"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Browse live tasks"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Do the task and submit proof"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Earn when it is verified"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Three habits that get first-time tasks approved"
+    },
+    {
+      "tag": "H2",
+      "id": "post-security-and-disputes-title",
+      "text": "How Promota Keeps Your Work Safe: Verification, Disputes, and Fair Play"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Proof submission: what we ask for and why"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "The dispute lifecycle"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Fair play cuts both ways"
+    },
+    {
+      "tag": "H2",
+      "id": "post-for-businesses-title",
+      "text": "For Businesses: Fund a Campaign, Pay Only for Verified Results"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Fund escrow, then publish tasks"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Write proof rules promoters can actually follow"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Track performance, settle cleanly"
+    },
+    {
+      "tag": "H2",
+      "id": "post-referral-levels-explained-title",
+      "text": "Referral Levels Explained: How Your Network Grows Your Earnings"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "What counts as a qualified referral"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "The level ladder"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Why this is not a pyramid scheme"
+    },
+    {
+      "tag": "H2",
+      "id": "post-data-bundles-rewards-title",
+      "text": "Why We Pay in Data Bundles: Rewards That Actually Matter in Nigeria"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Data is a reward people can use today"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Data funds the next task"
+    },
+    {
+      "tag": "H2",
+      "id": "post-how-promota-works-title",
+      "text": "How Promota Works: Your Guide to Earning from Brand Promotion"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "The task marketplace"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Verification before payment"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Who it is for"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "Put the guides into practice"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "PRODUCT"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "COMPANY"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "LEGAL"
+    },
+    {
+      "tag": "H3",
+      "id": "modal-title",
+      "text": "Sign in"
+    }
+  ],
+  "h1Count": 1,
+  "bodyTextLength": 14226,
+  "bodyTextStart": "Skip to content\nPromota\nMenu\n\nPROMOTA BLOG\n\nBlog\n\nPractical insight on content promotion, the creator economy and digital marketing in Nigeria â€” verification guides for promoters, reward explainers, and campaign playbooks for brands running work in Lagos, Abuja and beyond.\n\nLatest articles\n\nGUIDES",
+  "titleMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 13,
+      "context": "Promota Blog â€” Guides for Promoters and Nigerian Brands"
+    }
+  ],
+  "ogTitleMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 13,
+      "context": "Promota Blog â€” Guides for Promoters and Nigerian Brands"
+    }
+  ],
+  "metaDescriptionMojibake": [],
+  "bodyMojibakeCount": 52,
+  "bodyMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 143,
+      "context": "tor economy and digital marketing in Nigeria â€” verification guides for promoters, reward explainers, and campaign"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 386,
+      "context": "es From phone number to first verified task â€” the full onboarding path, step by step. 15 October 2026 Â· 3 min "
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 447,
+      "context": "oarding path, step by step. 15 October 2026 Â· 3 min read PRODUCT How Promota Keeps Your Work Safe: Verification"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 663,
+      "context": "every decision is recorded. 13 October 2026 Â· 4 min read FOR BUSINESSES For Businesses: Fund a Campaign, Pay On"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 865,
+      "context": "ters paid on approved work. 11 October 2026 Â· 4 min read GUIDES Referral Levels Explained: How Your Network Gro"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 1026,
+      "context": "el ladder, and why Promota rewards task work â€” not recruitment. 9 October 2026 Â· 3 min read EARNINGS Why We P"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 1063,
+      "context": "sk work â€” not recruitment. 9 October 2026 Â· 3 min read EARNINGS Why We Pay in Data Bundles: Rewards That Actu"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 1211,
+      "context": "and Airtel data as a payout that works today â€” and how data fuels more earning. 7 October 2026 Â· 3 min read GU"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 1264,
+      "context": "how data fuels more earning. 7 October 2026 Â· 3 min read GUIDES How Promota Works: Your Guide to Earning from B"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 1446,
+      "context": "w rewards reach your wallet. 5 October 2026 Â· 4 min read GUIDES Getting Started with Promota in 5 Minutes 15 O"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 1528,
+      "context": "d with Promota in 5 Minutes 15 October 2026 Â· 3 min read You do not need a laptop, a bank balance or a large fol"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 1881,
+      "context": "nt Sign up with your Nigerian mobile number â€” no password needed. The number is your identity on Promota; brands"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 2204,
+      "context": " live tasks Filter the board by reward type â€” data or cash â€” network, and brand. Each task shows its proof rul"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 2221,
+      "context": "er the board by reward type â€” data or cash â€” network, and brand. Each task shows its proof rules and reward bef"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 2959,
+      "context": " your screenshot clean Capture the full post â€” handle, timestamp and engagement visible. Cropped or edited images"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 3285,
+      "context": "proof, get paid on approval. Everything else â€” referral levels, analytics, higher-paying campaigns â€” builds on "
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 3341,
+      "context": "l levels, analytics, higher-paying campaigns â€” builds on a verified account. PRODUCT How Promota Keeps Your Wor"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 3474,
+      "context": "on, Disputes, and Fair Play 13 October 2026 Â· 4 min read The fairest system on a promotion platform is one where"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 3755,
+      "context": "solution. Here is how that works in practice â€” for promoters and for the brands funding the work. Proof submissi"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 4166,
+      "context": "first pass protects you as much as the brand â€” a genuinely completed task should never lose to a lazy one. The d"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 4383,
+      "context": "ispute from your dashboard. A human reviewer â€” not the same automated pass â€” re-reads the task rules against yo"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 4415,
+      "context": "man reviewer â€” not the same automated pass â€” re-reads the task rules against your evidence. The reviewer can ov"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 4969,
+      "context": "ree: decision on the audit trail The outcome â€” overturned or upheld â€” is written to your audit trail with its r"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 4994,
+      "context": "t trail The outcome â€” overturned or upheld â€” is written to your audit trail with its reasoning, visible to you "
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 5531,
+      "context": "y Only for Verified Results 11 October 2026 Â· 4 min read Most brand-promotion budgets fail in the gap between pa"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 6194,
+      "context": "of slots, and the cities or nationwide reach â€” Lagos, Abuja, Port Harcourt or everywhere. Write proof rules prom"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 6864,
+      "context": "jections and dispute outcomes as they happen â€” per task and per promoter. Fraud checks before payment Duplicate s"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 7506,
+      "context": "nds, you have paid for verified distribution â€” not for promises â€” and a clear record of exactly what ran, where"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 7527,
+      "context": "r verified distribution â€” not for promises â€” and a clear record of exactly what ran, where, and to whom. GUIDE"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 7680,
+      "context": " Network Grows Your Earnings 9 October 2026 Â· 3 min read Every Promota account carries an invite code. Used well"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 7962,
+      "context": ". This post explains exactly how levels work â€” and just as importantly, how they do not. What counts as a qualif"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 8257,
+      "context": " verified task. That bar exists for a reason â€” it means your level reflects people who actually do brand-promotio"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 8507,
+      "context": "l level. Levels are cumulative and permanent â€” one quiet month does not reset your standing. Higher levels unlock"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 9108,
+      "context": " no payout that depends on downline payments â€” every naira and every data bundle on the platform traces back to a"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 9546,
+      "context": "who already post on WhatsApp, X or Instagram â€” classmates in Abuja, colleagues in Lagos, creators whose work you "
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 9745,
+      "context": "t Actually Matter in Nigeria 7 October 2026 Â· 3 min read Ask a creator in Surulere or a campus promoter in Ibada"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 10063,
+      "context": "tasks in MTN, Glo and Airtel data by default â€” with naira cash available from Level 2. Data is a reward people c"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 10287,
+      "context": "fer delay, and no waiting for a batch window â€” redemptions are usually fulfilled within minutes of approval. For "
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 10701,
+      "context": "g proof screenshots, checking the task board â€” all of it runs on the same bundles the platform pays out with. Whe"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 10975,
+      "context": "se your network Redeem on MTN, Glo or Airtel â€” match the bundle to the line you actually post from. Cash unlocks "
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 11474,
+      "context": "ects how promotion actually works in Nigeria â€” on phones, on bundles, day to day. GUIDES How Promota Works: You"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 11600,
+      "context": "Earning from Brand Promotion 5 October 2026 Â· 4 min read Promota is a task marketplace built for one job: connec"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 11769,
+      "context": "th creators and promoters who can deliver it â€” and settling the exchange only when the work is verified. If you h"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 12346,
+      "context": " it demands. Promoters filter the live board â€” by reward type, brand, or difficulty â€” take what fits their audi"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 12387,
+      "context": "ard â€” by reward type, brand, or difficulty â€” take what fits their audience, and complete the work on their own "
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 12826,
+      "context": "t. Rejected tasks come with a written reason â€” and a dispute window if the promoter believes the work was complet"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 13064,
+      "context": "paid for. Promoters prove, then earn Rewards â€” MTN, Glo or Airtel data bundles, or Naira from Level 2 â€” release"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 13123,
+      "context": "r Airtel data bundles, or Naira from Level 2 â€” release only after verification. Referral levels reward good netwo"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 13620,
+      "context": "t. The marketplace runs Nigeria-only for now â€” Naira settlements, local networks â€” and every campaign, dispute "
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 13658,
+      "context": "or now â€” Naira settlements, local networks â€” and every campaign, dispute and redemption leaves a trail both sid"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 13849,
+      "context": "ur number, and take your first verified task â€” or plan an escrow campaign for your brand. Get started free Plan "
+    },
+    {
+      "match": "Â©",
+      "codePoints": "U+00C2 U+00A9",
+      "index": 14123,
+      "context": "out Blog Contact LEGAL Privacy Terms Refund Â© 2026 Promota. All rights reserved. Earnings depend on verified task"
+    }
+  ],
+  "headMojibakeCount": 2,
+  "bodyHtmlMojibakeCount": 53,
+  "interactiveCount": 22,
+  "unnamedDomControls": [],
+  "smallTapCount": 13,
+  "tinyTapCount": 10,
+  "smallTapTargets": [
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Promota home",
+      "w": 105.7,
+      "h": 30,
+      "x": 22,
+      "y": 17,
+      "inViewport": true,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "menu-btn",
+      "type": "button",
+      "role": "",
+      "name": "Menu",
+      "w": 63.4,
+      "h": 35,
+      "x": 305,
+      "y": 14,
+      "inViewport": true,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Promota home",
+      "w": 346,
+      "h": 30,
+      "x": 22,
+      "y": 13512,
+      "inViewport": false,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Features",
+      "w": 54.8,
+      "h": 20,
+      "x": 22,
+      "y": 13679,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "How It Works",
+      "w": 87.2,
+      "h": 20,
+      "x": 22,
+      "y": 13713,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Pricing",
+      "w": 44.3,
+      "h": 20,
+      "x": 22,
+      "y": 13747,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "FAQ",
+      "w": 26.9,
+      "h": 20,
+      "x": 22,
+      "y": 13782,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "About",
+      "w": 40.1,
+      "h": 20,
+      "x": 22,
+      "y": 13864,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Blog",
+      "w": 29.3,
+      "h": 20,
+      "x": 22,
+      "y": 13898,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Contact",
+      "w": 50.3,
+      "h": 20,
+      "x": 22,
+      "y": 13933,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Privacy",
+      "w": 45.4,
+      "h": 20,
+      "x": 22,
+      "y": 14014,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Terms",
+      "w": 38,
+      "h": 20,
+      "x": 22,
+      "y": 14049,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Refund",
+      "w": 46,
+      "h": 20,
+      "x": 22,
+      "y": 14083,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "id": "auth-phone",
+      "type": "tel",
+      "name": "phone",
+      "visible": false,
+      "labels": [
+        "Phone number"
+      ],
+      "ariaLabel": null,
+      "ariaLabelledby": null,
+      "placeholder": "0803 000 0000",
+      "required": true,
+      "autocomplete": "tel",
+      "inputmode": "tel",
+      "hasValue": false,
+      "valueLength": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "tag": "input",
+      "id": "auth-otp",
+      "type": "text",
+      "name": "otp",
+      "visible": false,
+      "labels": [
+        "One-time code"
+      ],
+      "ariaLabel": null,
+      "ariaLabelledby": null,
+      "placeholder": "4-digit code",
+      "required": true,
+      "autocomplete": "one-time-code",
+      "inputmode": "numeric",
+      "hasValue": false,
+      "valueLength": 0,
+      "w": 0,
+      "h": 0
+    }
+  ],
+  "inputsUnlabelledCount": 0,
+  "inputsUnlabelled": [],
+  "images": {
+    "total": 2,
+    "badAltCount": 2,
+    "badAlt": [
+      {
+        "src": "/assets/identity/mark.svg",
+        "alt": "",
+        "missingAltAttr": false
+      },
+      {
+        "src": "/assets/identity/mark.svg",
+        "alt": "",
+        "missingAltAttr": false
+      }
+    ]
+  },
+  "overflowElements": [],
+  "contrast": {
+    "sampledTextElements": 162,
+    "solidBackgroundFailuresCount": 0,
+    "solidBackgroundFailures": [],
+    "gradientUncertainCount": 0,
+    "gradientUncertain": [],
+    "lowestRatios": [
+      {
+        "el": "p.t-meta",
+        "text": "Â· 3 min read",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "time",
+        "text": "15 October 2026",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p.t-meta",
+        "text": "Â· 4 min read",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "time",
+        "text": "13 October 2026",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p.t-meta",
+        "text": "Â· 4 min read",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "time",
+        "text": "11 October 2026",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p.t-meta",
+        "text": "Â· 3 min read",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "time",
+        "text": "9 October 2026",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p.t-meta",
+        "text": "Â· 3 min read",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "time",
+        "text": "7 October 2026",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p.t-meta",
+        "text": "Â· 4 min read",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "time",
+        "text": "5 October 2026",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p.copy",
+        "text": "Â© 2026 Promota. All rights reserved. Earnings depend o",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "span.works",
+        "text": "mota",
+        "ratio": 6.18,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 600,
+        "color": "rgb(4, 106, 65)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "span.works",
+        "text": "mota",
+        "ratio": 6.18,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 600,
+        "color": "rgb(4, 106, 65)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      }
+    ]
+  },
+  "focusableSample": [
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Skip to content",
+      "y": 0,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Promota home",
+      "y": 17,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "menu-btn",
+      "text": "Menu",
+      "y": 14,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "GUIDES Getting Started with Promota in 5 Minutes F",
+      "y": 614,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "PRODUCT How Promota Keeps Your Work Safe: Verifica",
+      "y": 833,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "FOR BUSINESSES For Businesses: Fund a Campaign, Pa",
+      "y": 1074,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "GUIDES Referral Levels Explained: How Your Network",
+      "y": 1314,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "EARNINGS Why We Pay in Data Bundles: Rewards That ",
+      "y": 1554,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "GUIDES How Promota Works: Your Guide to Earning fr",
+      "y": 1795,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "blog-cta",
+      "text": "Get started free",
+      "y": 13241,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Plan a campaign",
+      "y": 13303,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Promota home",
+      "y": 13512,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Features",
+      "y": 13679,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "How It Works",
+      "y": 13713,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Pricing",
+      "y": 13747,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "FAQ",
+      "y": 13782,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "About",
+      "y": 13864,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Blog",
+      "y": 13898,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Contact",
+      "y": 13933,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Privacy",
+      "y": 14014,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Terms",
+      "y": 14049,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Refund",
+      "y": 14083,
+      "fontSize": "14.72px"
+    }
+  ],
+  "landmarks": {
+    "main": true,
+    "navCount": 1,
+    "footer": true,
+    "skipLink": true
+  },
+  "httpStatus": 200,
+  "requestedRoute": "/blog.html",
+  "loadedTitle": "Promota Blog â€” Guides for Promoters and Nigerian Brands",
+  "ax": {
+    "totalAXNodes": 830,
+    "roleCounts": {
+      "RootWebArea": 1,
+      "link": 20,
+      "navigation": 1,
+      "main": 1,
+      "contentinfo": 1,
+      "StaticText": 167,
+      "button": 2,
+      "generic": 7,
+      "region": 1,
+      "article": 6,
+      "paragraph": 62,
+      "heading": 38,
+      "list": 10,
+      "InlineTextBox": 425,
+      "sectionheader": 6,
+      "listitem": 34,
+      "time": 6,
+      "strong": 19
+    },
+    "emptyNamedInteractiveCount": 0,
+    "emptyNamedInteractive": [],
+    "dialogNodes": [],
+    "statusNodes": []
+  }
+}

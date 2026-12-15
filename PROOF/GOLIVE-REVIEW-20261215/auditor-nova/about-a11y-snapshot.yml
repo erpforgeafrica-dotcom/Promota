@@ -1,0 +1,47 @@
+- link "Skip to content":
+  - /url: "#main"
+- navigation "Primary":
+  - link "Promota home":
+    - /url: /
+    - text: Promota
+  - button "Menu"
+- main:
+  - heading "About Promota" [level=1]
+  - paragraph: Promota connects Nigerian creators and businesses through verified brand-promotion work â€” paid in mobile data and cash.
+  - heading "Why we exist" [level=2]
+  - paragraph: "Brands need real people sharing real posts, not bot reach. Creators already promote products they like â€” usually for nothing. Promota sits in the middle: brands fund escrow-backed campaigns with explicit proof rules, promoters complete tasks, and only verified results get paid."
+  - heading "How we operate" [level=2]
+  - paragraph: Every paid post carries a disclosure tag. We never buy fake likes, follows or views. Referral levels reward genuine promotion; they are not a pay-to-join scheme. Cash payouts follow Nigerian KYC requirements, and data rewards settle through licensed aggregators on MTN, Glo and Airtel.
+  - heading "Current status" [level=3]
+  - paragraph:
+    - text: Promota runs as a Nigeria-only pilot. Promoters join free; businesses fund campaigns in Naira. Product updates land on
+    - link "the blog":
+      - /url: /blog.html
+    - text: ", and policy details are published in full under Legal."
+  - paragraph:
+    - link "Back to Promota":
+      - /url: /
+- contentinfo:
+  - heading "Promota" [level=2]
+  - paragraph: Verified brand promotion for Nigerian creators and businesses. Paid in data and cash.
+  - heading "Product" [level=2]
+  - paragraph:
+    - link "Home":
+      - /url: /
+    - text: Â·
+    - link "Blog":
+      - /url: /blog.html
+    - text: Â·
+    - link "Contact":
+      - /url: /contact.html
+  - heading "Legal" [level=2]
+  - paragraph:
+    - link "Privacy":
+      - /url: /privacy.html
+    - text: Â·
+    - link "Terms":
+      - /url: /terms.html
+    - text: Â·
+    - link "Refund":
+      - /url: /refund.html
+  - paragraph: Â© 2026 Promota. All rights reserved.

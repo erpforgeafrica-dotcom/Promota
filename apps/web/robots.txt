@@ -1,0 +1,10 @@
+# Promota — public marketing pages are indexable. Consoles and APIs are not.
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /dashboard.html
+Disallow: /admin.html
+Disallow: /business.html
+Disallow: /approval-queue.html
+
+Sitemap: https://promota.click/sitemap.xml

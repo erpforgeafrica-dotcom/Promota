@@ -1,0 +1,18 @@
+Transfer-Encoding: chunked
+Connection: keep-alive
+Vary: Accept-Encoding
+x-content-type-options: nosniff
+referrer-policy: no-referrer
+x-frame-options: DENY
+content-security-policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none',upgrade-insecure-requests
+permissions-policy: geolocation=(), camera=(), microphone=()
+platform: hostinger
+panel: hpanel
+alt-svc: h3=":443"; ma=86400
+x-hcdn-request-id: 28e1ca0d561696f670d47192df067ef3-int-edge7
+x-hcdn-cache-status: DYNAMIC
+x-hcdn-upstream-rt: 0.243
+Cache-Control: no-cache
+Content-Type: text/html; charset=utf-8
+Date: Tue, 15 Dec 2026 15:31:54 GMT
+Server: hcdn

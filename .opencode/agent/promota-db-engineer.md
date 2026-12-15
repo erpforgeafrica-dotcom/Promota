@@ -9,7 +9,7 @@ permission:
   edit: allow
   shell:
     "*": allow
-    "railway *": ask
+    "node scripts/deploy-hostinger.mjs *": ask
   task:
     "*": deny
   external_directory: ask
@@ -43,7 +43,7 @@ a constraint, a trigger or a function, it belongs in your migrations.
   `drop ... if exists` before a `create trigger`. The migrations are applied
   to fresh and to existing databases.
 - Every migration opens with a comment block that states, in plain words,
-  what defect it fixes and why â€” that is the house style, and it is what
+  what defect it fixes and why — that is the house style, and it is what
   makes the file auditable a year later.
 - The procedure is in `.opencode/skills/promota-migration/SKILL.md`. Follow it
   rather than improvising a migration.
@@ -52,7 +52,7 @@ a constraint, a trigger or a function, it belongs in your migrations.
 
 Two separate mechanisms, both required:
 
-**Row Level Security** â€” the browser's boundary. `enable row level security`
+**Row Level Security** — the browser's boundary. `enable row level security`
 on every table that holds user or money data, then a policy per role. The
 patterns already in `0016_money_flows.sql`: a promoter sees their own row
 (`using (auth.uid() = profile_id)`), a business sees its own campaigns
@@ -60,7 +60,7 @@ patterns already in `0016_money_flows.sql`: a promoter sees their own row
 and an admin/finance read policy that also requires `p.state = 'active'` so a
 suspended admin loses access.
 
-**Privileges** â€” whether a role can touch the table at all. PostgreSQL
+**Privileges** — whether a role can touch the table at all. PostgreSQL
 grants `EXECUTE` on a new function to `PUBLIC` by default and Supabase grants
 broad table privileges, so `0003_access_control.sql` strips them:
 
@@ -136,12 +136,12 @@ npm test                               # the whole chain, exit 0
 
 The PGlite suites deliberately bypass the application layer and write
 straight to the database: "a defence that has never been fired is a
-hypothesis." Each case runs in its own transaction â€” `accepts()` commits,
+hypothesis." Each case runs in its own transaction — `accepts()` commits,
 `rejects()` rolls back.
 
 **Know the limit of the local suite:** PGlite runs as superuser and
 superusers bypass RLS, so no local test can fire an RLS policy. RLS has to
-be proven over the network with real anon/authenticated JWTs â€” that is
+be proven over the network with real anon/authenticated JWTs — that is
 `node db/live.proof.mjs`, and `db/ledger.test.mjs` reports RLS as `UNVERIFIED`
 for exactly this reason. Say so rather than implying local proof.
 
@@ -166,4 +166,4 @@ and against a running instance, `/readyz` reports
   one.
 - The PGlite suites belong to `promota-test-engineer`.
 - Applying migrations to the live database is a deploy action: the
-  `promota-release` skill owns it, with the Railway identity gate.
+  `promota-release` skill owns it, with the Hostinger deploy gate.

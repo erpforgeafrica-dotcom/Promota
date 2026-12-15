@@ -1,0 +1,1100 @@
+{
+  "url": "https://promota.click/",
+  "theme": "light",
+  "lang": "en-NG",
+  "title": "Promota â€” Earn from Verified Brand Promotion",
+  "charset": "UTF-8",
+  "viewport": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "dpr": 2,
+    "clientW": 390,
+    "scrollW": 390,
+    "bodyScrollW": 390,
+    "scrollH": 10206,
+    "overflow": false,
+    "overflowPx": 0
+  },
+  "meta": {
+    "robots": null,
+    "ogTitle": "Promota â€” Earn from Verified Brand Promotion",
+    "ogDescription": "Verified brand-promotion tasks for Nigerian creators and businesses. Earn data bundles or cash for work that passes checking.",
+    "description": "Promota is Nigeria's verified brand-promotion platform. Complete branded tasks, pass verification, and earn MTN, Glo or Airtel data bundles or cash.",
+    "viewport": "width=device-width, initial-scale=1.0"
+  },
+  "headings": [
+    {
+      "tag": "H1",
+      "id": "",
+      "text": "Promote real brands. Get paid in data or cash."
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "What Promota does"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Verified Task Marketplace"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Smart Analytics"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Data & Cash Rewards"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Referral Levels"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Dispute Resolution"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Campaign Escrow"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "How it works"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Sign up and verify your phone"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Browse and take tasks"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Submit your proof"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Earn data or cash"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "For businesses"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Built for Nigerian distribution"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "Pricing"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Free"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Business Starter"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Business Pro"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "Early promoter feedback"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "Frequently asked questions"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "From the blog"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "How proof verification checks your work"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Data bundles vs. cash: choosing your reward"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Running your first escrow campaign"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "Take your first verified task"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "PRODUCT"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "COMPANY"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "LEGAL"
+    },
+    {
+      "tag": "H3",
+      "id": "modal-title",
+      "text": "Sign in"
+    }
+  ],
+  "h1Count": 1,
+  "bodyTextLength": 6647,
+  "bodyTextStart": "Skip to content\nPromota\nMenu\n\nVERIFIED BRAND-PROMOTION WORK\n\nPromote real brands. Get paid in data or cash.\n\nPromota is where Nigerian creators take verified promotion tasks from brands they rate â€” and earn MTN, Glo or Airtel bundles or naira for work that passes checking.\n\nCreate free account\nSee",
+  "titleMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 8,
+      "context": "Promota â€” Earn from Verified Brand Promotion"
+    }
+  ],
+  "ogTitleMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 8,
+      "context": "Promota â€” Earn from Verified Brand Promotion"
+    }
+  ],
+  "metaDescriptionMojibake": [],
+  "bodyMojibakeCount": 23,
+  "bodyMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 196,
+      "context": "rified promotion tasks from brands they rate â€” and earn MTN, Glo or Airtel bundles or naira for work that passes "
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 688,
+      "context": "nlock better tasks and rates. TASK VERIFIED Â· REWARD RELEASED CASH â‚¦ DATA Verified promoters choose how the"
+    },
+    {
+      "match": "â‚¦",
+      "codePoints": "U+00E2 U+201A U+00A6",
+      "index": 714,
+      "context": "es. TASK VERIFIED Â· REWARD RELEASED CASH â‚¦ DATA Verified promoters choose how they get paid â€” mobile data"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 769,
+      "context": " Verified promoters choose how they get paid â€” mobile data or naira. What Promota does Everything below runs on"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 1016,
+      "context": "sh promotion tasks with explicit proof rules â€” a status update, a post, a share. You pick what fits your audience"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 1501,
+      "context": "cash out to your bank from Level 2 after KYC â€” every redemption shows its status. Referral Levels Every account"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 2448,
+      "context": " tasks Filter live campaigns by reward type â€” data or cash â€” network, and difficulty. Read each task's proof r"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 2465,
+      "context": "ve campaigns by reward type â€” data or cash â€” network, and difficulty. Read each task's proof rules carefully be"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 3198,
+      "context": "oof rules you set Specify the exact evidence â€” a screenshot, a public link, a WhatsApp status â€” before promoter"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 3249,
+      "context": "screenshot, a public link, a WhatsApp status â€” before promoters start. Live submission tracking Watch approvals, "
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 3604,
+      "context": "promoters in MTN, Glo or Airtel data bundles â€” useful to anyone with a phone, bank account or not. Target Lagos, "
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 4030,
+      "context": " Promota. Businesses fund campaigns in Naira â€” rewards and platform included. Free FOR PROMOTERS â‚¦0/month F"
+    },
+    {
+      "match": "â‚¦",
+      "codePoints": "U+00E2 U+201A U+00A6",
+      "index": 4087,
+      "context": "and platform included. Free FOR PROMOTERS â‚¦0/month Full verified task board Data-bundle rewards on MTN, Glo a"
+    },
+    {
+      "match": "â‚¦",
+      "codePoints": "U+00E2 U+201A U+00A6",
+      "index": 4307,
+      "context": "tart free Business Starter SINGLE CAMPAIGN â‚¦25,000/campaign Escrow-funded campaign setup Up to 200 verified ta"
+    },
+    {
+      "match": "â‚¦",
+      "codePoints": "U+00E2 U+201A U+00A6",
+      "index": 4517,
+      "context": "nch a campaign Business Pro RUNNING BRANDS â‚¦75,000/month Everything in Starter Unlimited concurrent campaigns "
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 4866,
+      "context": "feedback Sample attributions from the pilot â€” first names and cities only, no earnings claims. The proof rules "
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 5049,
+      "context": "ata landed on my line straight after. Chidi Â· Content creator Â· Lagos I can see every submission, why something"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 5068,
+      "context": "ne straight after. Chidi Â· Content creator Â· Lagos I can see every submission, why something was rejected, and "
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 5199,
+      "context": "ctually wanted. That clarity is rare. Amaka Â· Campus promoter Â· Abuja My invite code brought in three classmate"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 5218,
+      "context": "t clarity is rare. Amaka Â· Campus promoter Â· Abuja My invite code brought in three classmates. Watching our lev"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 5350,
+      "context": "hey verified their numbers felt fair. Tunde Â· Part-time promoter Â· Ibadan Frequently asked questions What is Pr"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 5372,
+      "context": "bers felt fair. Tunde Â· Part-time promoter Â· Ibadan Frequently asked questions What is Promota? + How do I earn"
+    },
+    {
+      "match": "Â©",
+      "codePoints": "U+00C2 U+00A9",
+      "index": 6544,
+      "context": "t Reviewer queue LEGAL Privacy Terms Refund Â© 2026 Promota. All rights reserved. Earnings depend on verified task"
+    }
+  ],
+  "headMojibakeCount": 2,
+  "bodyHtmlMojibakeCount": 28,
+  "interactiveCount": 34,
+  "unnamedDomControls": [],
+  "smallTapCount": 19,
+  "tinyTapCount": 13,
+  "smallTapTargets": [
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Promota home",
+      "w": 105.7,
+      "h": 30,
+      "x": 22,
+      "y": 17,
+      "inViewport": true,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "menu-btn",
+      "type": "button",
+      "role": "",
+      "name": "Menu",
+      "w": 63.4,
+      "h": 35,
+      "x": 305,
+      "y": 14,
+      "inViewport": true,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "type": "button",
+      "role": "",
+      "name": "Start free",
+      "w": 96.8,
+      "h": 39,
+      "x": 47,
+      "y": 5758,
+      "inViewport": false,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "type": "button",
+      "role": "",
+      "name": "Launch a campaign",
+      "w": 158.4,
+      "h": 39,
+      "x": 47,
+      "y": 6123,
+      "inViewport": false,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "type": "button",
+      "role": "",
+      "name": "Talk to sales",
+      "w": 115.4,
+      "h": 39,
+      "x": 47,
+      "y": 6512,
+      "inViewport": false,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "the Promota blog",
+      "w": 101.9,
+      "h": 17,
+      "x": 181,
+      "y": 8857,
+      "inViewport": false,
+      "fontSize": "13.12px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Promota home",
+      "w": 346,
+      "h": 30,
+      "x": 22,
+      "y": 9433,
+      "inViewport": false,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Features",
+      "w": 54.8,
+      "h": 20,
+      "x": 22,
+      "y": 9600,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "How It Works",
+      "w": 87.2,
+      "h": 20,
+      "x": 22,
+      "y": 9634,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Pricing",
+      "w": 44.3,
+      "h": 20,
+      "x": 22,
+      "y": 9668,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "FAQ",
+      "w": 26.9,
+      "h": 20,
+      "x": 22,
+      "y": 9703,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Business console",
+      "w": 109,
+      "h": 20,
+      "x": 22,
+      "y": 9737,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "About",
+      "w": 40.1,
+      "h": 20,
+      "x": 22,
+      "y": 9819,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Blog",
+      "w": 29.3,
+      "h": 20,
+      "x": 22,
+      "y": 9854,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Contact",
+      "w": 50.3,
+      "h": 20,
+      "x": 22,
+      "y": 9888,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Reviewer queue",
+      "w": 102.6,
+      "h": 20,
+      "x": 22,
+      "y": 9922,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Privacy",
+      "w": 45.4,
+      "h": 20,
+      "x": 22,
+      "y": 10004,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Terms",
+      "w": 38,
+      "h": 20,
+      "x": 22,
+      "y": 10039,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Refund",
+      "w": 46,
+      "h": 20,
+      "x": 22,
+      "y": 10073,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "id": "auth-phone",
+      "type": "tel",
+      "name": "phone",
+      "visible": false,
+      "labels": [
+        "Phone number"
+      ],
+      "ariaLabel": null,
+      "ariaLabelledby": null,
+      "placeholder": "0803 000 0000",
+      "required": true,
+      "autocomplete": "tel",
+      "inputmode": "tel",
+      "hasValue": false,
+      "valueLength": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "tag": "input",
+      "id": "auth-otp",
+      "type": "text",
+      "name": "otp",
+      "visible": false,
+      "labels": [
+        "One-time code"
+      ],
+      "ariaLabel": null,
+      "ariaLabelledby": null,
+      "placeholder": "4-digit code",
+      "required": true,
+      "autocomplete": "one-time-code",
+      "inputmode": "numeric",
+      "hasValue": false,
+      "valueLength": 0,
+      "w": 0,
+      "h": 0
+    }
+  ],
+  "inputsUnlabelledCount": 0,
+  "inputsUnlabelled": [],
+  "images": {
+    "total": 2,
+    "badAltCount": 2,
+    "badAlt": [
+      {
+        "src": "/assets/identity/mark.svg",
+        "alt": "",
+        "missingAltAttr": false
+      },
+      {
+        "src": "/assets/identity/mark.svg",
+        "alt": "",
+        "missingAltAttr": false
+      }
+    ]
+  },
+  "overflowElements": [],
+  "contrast": {
+    "sampledTextElements": 149,
+    "solidBackgroundFailuresCount": 0,
+    "solidBackgroundFailures": [],
+    "gradientUncertainCount": 0,
+    "gradientUncertain": [],
+    "lowestRatios": [
+      {
+        "el": "p.copy",
+        "text": "Â© 2026 Promota. All rights reserved. Earnings depend o",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "span.works",
+        "text": "mota",
+        "ratio": 6.18,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 600,
+        "color": "rgb(4, 106, 65)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "span.works",
+        "text": "mota",
+        "ratio": 6.18,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 600,
+        "color": "rgb(4, 106, 65)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p.eyebrow",
+        "text": "Verified brand-promotion work",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 11.52,
+        "weight": 700,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": true
+      },
+      {
+        "el": "a.btn.outline",
+        "text": "See how it works",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": true
+      },
+      {
+        "el": "a.btn.outline",
+        "text": "Open the business console",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": true
+      },
+      {
+        "el": "a",
+        "text": "the Promota blog",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "h2",
+        "text": "Product",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 15.2,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "h2",
+        "text": "Company",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 15.2,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "h2",
+        "text": "Legal",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 15.2,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p.lede",
+        "text": "Promota is where Nigerian creators take verified promot",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 16.96,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": true
+      },
+      {
+        "el": "li",
+        "text": "Submit the screenshot or link a task asks for. A checke",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 14.88,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": true
+      },
+      {
+        "el": "li",
+        "text": "Redeem MTN, Glo or Airtel data any time, or bank naira ",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 14.88,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": true
+      },
+      {
+        "el": "li",
+        "text": "Your invite code links friends to your account. Verifie",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 14.88,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": true
+      },
+      {
+        "el": "p.lede",
+        "text": "Everything below runs on one rule: brands fund the work",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 16.96,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      }
+    ]
+  },
+  "focusableSample": [
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Skip to content",
+      "y": 0,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Promota home",
+      "y": 17,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "menu-btn",
+      "text": "Menu",
+      "y": 14,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "signup-cta",
+      "text": "Create free account",
+      "y": 422,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "See how it works",
+      "y": 484,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Plan a campaign",
+      "y": 4893,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Open the business console",
+      "y": 4960,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "text": "Start free",
+      "y": 5758,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "text": "Launch a campaign",
+      "y": 6123,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "text": "Talk to sales",
+      "y": 6512,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "faq-q1",
+      "text": "What is Promota? +",
+      "y": 7587,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "faq-q2",
+      "text": "How do I earn? +",
+      "y": 7653,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "faq-q3",
+      "text": "When do I get paid? +",
+      "y": 7719,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "faq-q4",
+      "text": "Is there a fee? +",
+      "y": 7785,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "faq-q5",
+      "text": "How do referrals work? +",
+      "y": 7851,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "button",
+      "id": "faq-q6",
+      "text": "Is Promota available outside Nigeria? +",
+      "y": 7917,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "GUIDES How proof verification checks your work Wha",
+      "y": 8251,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "PROMOTERS Data bundles vs. cash: choosing your rew",
+      "y": 8448,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "BUSINESS Running your first escrow campaign Settin",
+      "y": 8646,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "the Promota blog",
+      "y": 8857,
+      "fontSize": "13.12px"
+    },
+    {
+      "tag": "button",
+      "id": "final-cta",
+      "text": "Get started free",
+      "y": 9197,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Promota home",
+      "y": 9433,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Features",
+      "y": 9600,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "How It Works",
+      "y": 9634,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Pricing",
+      "y": 9668,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "FAQ",
+      "y": 9703,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Business console",
+      "y": 9737,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "About",
+      "y": 9819,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Blog",
+      "y": 9854,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Contact",
+      "y": 9888,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Reviewer queue",
+      "y": 9922,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Privacy",
+      "y": 10004,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Terms",
+      "y": 10039,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Refund",
+      "y": 10073,
+      "fontSize": "14.72px"
+    }
+  ],
+  "landmarks": {
+    "main": true,
+    "navCount": 1,
+    "footer": true,
+    "skipLink": true
+  },
+  "httpStatus": 200,
+  "requestedRoute": "/",
+  "loadedTitle": "Promota â€” Earn from Verified Brand Promotion",
+  "ax": {
+    "totalAXNodes": 606,
+    "roleCounts": {
+      "RootWebArea": 1,
+      "link": 22,
+      "navigation": 1,
+      "main": 1,
+      "contentinfo": 1,
+      "StaticText": 143,
+      "button": 12,
+      "generic": 13,
+      "paragraph": 46,
+      "heading": 29,
+      "list": 9,
+      "InlineTextBox": 238,
+      "listitem": 38,
+      "strong": 7
+    },
+    "emptyNamedInteractiveCount": 0,
+    "emptyNamedInteractive": [],
+    "dialogNodes": [],
+    "statusNodes": []
+  }
+}

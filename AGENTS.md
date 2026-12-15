@@ -2,7 +2,7 @@
 
 Read this file before touching anything in this repository. It is the contract
 for every agent and every human working here. It is deliberately short: the
-procedures live in `.opencode/skill/`, the remits live in `.opencode/agent/`,
+procedures live in `.opencode/skills/`, the remits live in `.opencode/agent/`,
 and this file states only what is true of the whole product.
 
 ## What Promota is
@@ -26,7 +26,7 @@ work and pays in mobile data first and cash as the promoter levels up.
 | Data | PostgreSQL on Supabase, reached over PostgREST by `api/supabase.mjs` with the service-role key |
 | Security | Row Level Security in Postgres; the browser holds the publishable key and is stopped by RLS |
 | Frontend | `apps/web/` — vanilla JS/HTML/CSS, no build step, no framework, no bundler |
-| Deploy | `Dockerfile` (`node:22-alpine`, no `npm install`) + `railway.json`, healthcheck `/healthz` |
+| Deploy | Hostinger managed Node.js at `https://promota.click` (`scripts/deploy-hostinger.mjs`; procedure `docs/DEPLOY-HOSTINGER.md`). `Dockerfile` (`node:22-alpine`, no `npm install`) remains the local image contract checked by `scripts/checkImage.mjs` |
 | Tests | Plain `node` scripts with a hand-rolled harness. No test framework. |
 
 ## The five invariants
@@ -148,13 +148,13 @@ db/*.test.mjs      PGlite suites (ledger, leads, points, policy, redemption-inte
                    views-evidence, mutual-promotion)
 scripts/           migrateUp.mjs, migrateRemote.mjs, migrations.mjs, checkImage.mjs,
                    checkSite.mjs, serve.mjs, verifyLive.mjs, predeploy-check.js,
-                   audit-live.mjs, audit-ui-wiring.mjs, checkDomContract.mjs
+                   deploy-hostinger.mjs, audit-live.mjs, audit-ui-wiring.mjs,
+                   checkDomContract.mjs
 audit/             the house review format: SPRINT22-CURRENT-REVIEW.md is canonical
-docs/              BRAND.md, USER-GUIDE.md, ADMIN-GUIDE.md, REWARDS.md, LOTTERY.md
+docs/              BRAND.md, USER-GUIDE.md, ADMIN-GUIDE.md, DEPLOY-HOSTINGER.md, REWARDS.md, LOTTERY.md
 server.mjs         HTTP server: static site, /api, rate limiting, CSP headers
 Dockerfile         node:22-alpine, copies apps/web + server.mjs + api + providers
                    + db/migrations, runs as USER node, EXPOSE 8080
-railway.json       DOCKERFILE builder, healthcheck /healthz, ON_FAILURE x5
 ```
 
 ## Tables that carry money and points
@@ -207,17 +207,17 @@ Everything in `.opencode/` is project-scoped and belongs to this repo.
 | `promota-money-path-auditor` | Highest priority: false success and points-mint paths | `.opencode/agent/promota-money-path-auditor.md` |
 | `promota-security-reviewer` | RLS holes, grants, filter injection, secret hygiene | `.opencode/agent/promota-security-reviewer.md` |
 | `promota-test-engineer` | The repo's own harness; new behaviour ships with a test | `.opencode/agent/promota-test-engineer.md` |
-| `promota-devops-engineer` | Docker image, Railway, CI, healthz/readyz, deploy checks | `.opencode/agent/promota-devops-engineer.md` |
+| `promota-devops-engineer` | Docker image, Hostinger deploy, CI, healthz/readyz, deploy checks | `.opencode/agent/promota-devops-engineer.md` |
 | `promota-release-gate` | The "done" authority; two independent passes must agree | `.opencode/agent/promota-release-gate.md` |
 | `promota-docs-keeper` | Keeps README/STATUS/docs/audit true to the code | `.opencode/agent/promota-docs-keeper.md` |
 
 | Skill | Use it when | Loaded from |
 |---|---|---|
-| `promota-release` | Shipping: verify → commit → push → deploy → live check → docs | `.opencode/skill/promota-release/SKILL.md` |
-| `promota-migration` | Adding a forward-only DB migration safely | `.opencode/skill/promota-migration/SKILL.md` |
-| `promota-money-flow` | Touching points, redemption or payout | `.opencode/skill/promota-money-flow/SKILL.md` |
-| `promota-audit` | Running a review in the house format | `.opencode/skill/promota-audit/SKILL.md` |
-| `promota-ui-verify` | Verifying the live deployed UI, not just HTTP 200 | `.opencode/skill/promota-ui-verify/SKILL.md` |
+| `promota-release` | Shipping: verify → commit → push → Hostinger deploy → live check → docs | `.opencode/skills/promota-release/SKILL.md` |
+| `promota-migration` | Adding a forward-only DB migration safely | `.opencode/skills/promota-migration/SKILL.md` |
+| `promota-money-flow` | Touching points, redemption or payout | `.opencode/skills/promota-money-flow/SKILL.md` |
+| `promota-audit` | Running a review in the house format | `.opencode/skills/promota-audit/SKILL.md` |
+| `promota-ui-verify` | Verifying the live deployed UI, not just HTTP 200 | `.opencode/skills/promota-ui-verify/SKILL.md` |
 
 | Command | What the owner runs | Loaded from |
 |---|---|---|

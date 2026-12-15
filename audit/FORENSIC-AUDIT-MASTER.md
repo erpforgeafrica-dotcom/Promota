@@ -4,7 +4,7 @@
 **Repo:** `C:\Users\pc\owoworks` → `https://github.com/erpforgeafrica-dotcom/Promota.git`
 **Branch:** `main`, HEAD `195d019`
 **Deployed:** `https://promota.click` (Hostinger managed Node.js, Node 22, entry `server.mjs`)
-**Fallback:** Railway `web-production-045b1.up.railway.app`
+**Fallback:** the former host `<retired-host>`
 **Audit date:** 2026-10-25
 **Auditor:** promota-forensic-auditor (Verified-Evidence-First paradigm)
 **Evidence standard:** Every claim backed by a command actually run, cited by file:line + output.
@@ -86,12 +86,12 @@
 | `scripts/verifyLive.mjs` | Script | End-to-end live verification (19 checks) |
 | `scripts/serve.mjs`, `scripts/migrateUp.mjs`, etc. | Script | Local dev utilities |
 | `Dockerfile` | Config | node:22-alpine, zero `npm install`, COPYs apps/web + server.mjs + api + providers + db/migrations |
-| `railway.json` | Config | DOCKERFILE builder, `/healthz` healthcheck, ON_FAILURE x5 |
+| `legacy deploy config` | Config | DOCKERFILE builder, `/healthz` healthcheck, ON_FAILURE x5 |
 | `.github/workflows/test.yml` | Config | CI: runs `npm test` on push |
 | `.env` | Secret | Runtime keys (gitignored, values never printed) |
 | `.gitignore` | Config | Excludes `.env`, `config.js`, `*.key`, `*.pem`, `node_modules` |
 | `AGENTS.md` | Contract | Five invariants + house rules + agent/skill/command catalogue |
-| `DEPLOYED_STATE.md` | State | Deployment identity + Hostinger + Railway tables |
+| `DEPLOYED_STATE.md` | State | Deployment identity + Hostinger + former host tables |
 | `docs/DEPLOY-HOSTINGER.md` | Runbook | Hostinger deploy procedure |
 | `.opencode/agent/promota-forensic-auditor.md` | Agent | This audit agent |
 | `audit/FORENSIC-AUDIT-REPORT.md` | Report | Prior forensic audit report |
@@ -376,7 +376,7 @@ End-to-end real flow verified:
 **Skill application:** `promota-security-reviewer`, `promota-backend-engineer`
 
 ### Pattern P-8: "Zero runtime dependencies"
-**Where:** `Dockerfile` (no `npm install`), `package.json` (devDeps only: pglite, railway, sharp), `server.mjs` (Node built-ins only)
+**Where:** `Dockerfile` (no `npm install`), `package.json` (devDeps only: pglite, former host, sharp), `server.mjs` (Node built-ins only)
 **Evidence:** Build completes in seconds (zero installs); `checkImage.mjs` proves all imports shipped
 **When to reuse:** Any containerized Node service where supply-chain risk matters
 **Skill application:** `promota-devops-engineer`

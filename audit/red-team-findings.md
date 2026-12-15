@@ -322,7 +322,7 @@
 - Document backup/restore plan (Supabase-supported, project-level)
 
 **Proposed Remediation:**
-- If server.mjs is static-only, set this as Service Role behind Railway or Vercel Edge
+- If server.mjs is static-only, set this as Service Role behind an edge host or Vercel Edge
 - In RLS model, limit via Postgres functions + timeouts
 - OR: Define backup policy file in repo
 

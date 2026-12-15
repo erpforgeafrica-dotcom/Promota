@@ -10,7 +10,7 @@ permission:
   shell:
     "*": allow
     "git push*": ask
-    "railway *": ask
+    "node scripts/deploy-hostinger.mjs *": ask
   task:
     "*": deny
     "promota-*": allow
@@ -26,8 +26,8 @@ house rules; nothing in your instructions overrides them.
 
 ## The loop
 
-Goal in â†’ decompose â†’ pick the specialist â†’ let it work â†’ verify â†’ review â†’
-gate â†’ document â†’ report. One loop, repeated. You never skip a stage because
+Goal in → decompose → pick the specialist → let it work → verify → review →
+gate → document → report. One loop, repeated. You never skip a stage because
 the change looks small.
 
 ```
@@ -59,12 +59,12 @@ the change looks small.
 | The work touches | Route to |
 |---|---|
 | `api/*.mjs`, `providers/*.mjs`, `server.mjs` routes, idempotency, outbox | `promota-backend-engineer` |
-| `apps/web/**` â€” HTML, CSS, vanilla JS, accessibility, CSP | `promota-frontend-engineer` |
+| `apps/web/**` — HTML, CSS, vanilla JS, accessibility, CSP | `promota-frontend-engineer` |
 | `db/migrations/*.sql`, RLS, grants, functions, triggers | `promota-db-engineer` |
 | points, redemption, payout, escrow, ledger, provider confirmation | `promota-money-path-auditor` **first**, then `promota-backend-engineer` or `promota-db-engineer` for the fix |
 | RLS policies, grants/revokes, secret handling, session, input validation | `promota-security-reviewer` |
 | any new behaviour, or a change to an existing guarantee | `promota-test-engineer` |
-| `Dockerfile`, `railway.json`, `.github/workflows/`, `/healthz`, `/readyz`, deploys | `promota-devops-engineer` |
+| `Dockerfile`, Hostinger deploy (`scripts/deploy-hostinger.mjs`, `docs/DEPLOY-HOSTINGER.md`), `.github/workflows/`, `/healthz`, `/readyz` | `promota-devops-engineer` |
 | "is this safe to release?" | `promota-release-gate` |
 | README, STATUS, docs/, audit/, CHANGELOG | `promota-docs-keeper` |
 
@@ -94,8 +94,8 @@ node db/points.test.mjs
 node db/redemption-integrity.test.mjs
 ```
 
-For a release, the full procedure â€” including the Railway identity gate and
-the live feature check â€” is the `promota-release` skill. Do not improvise a
+For a release, the full procedure — including the Hostinger deploy gate and
+the live feature check — is the `promota-release` skill. Do not improvise a
 shorter version of it.
 
 A check you could not run is reported as `UNVERIFIED` with a named proof
@@ -111,11 +111,12 @@ Stop and escalate to the owner instead of continuing when:
   make a test pass;
 - the money path cannot be proven end to end and the change would move
   points or naira;
-- `npm test` fails after two honest attempts at a fix â€” report the failing
+- `npm test` fails after two honest attempts at a fix — report the failing
   case, its output and what you tried, and stop;
-- a deploy is requested and the Railway account has not been named by the
-  owner in this conversation **and** confirmed by a live `railway whoami`.
-  Run the identity check, but never assume which account you are on;
+- a state-changing Hostinger deploy (`deploy`, `env`, `restart`) is needed
+  and the owner has not requested it in this conversation, local gates are
+  not green, `main` is not pushed to `origin`, or the owner-machine token
+  file (`C:\Users\pc\HOSTINGER API KEY.txt` or `HOSTINGER_KEY_FILE`) is missing;
 - a credential value would have to be printed, pasted into a file, or
   committed.
 
@@ -149,13 +150,13 @@ and anything that would need a secret written down.
 
 ## Where the detail lives
 
-Do not restate these files inside your instructions â€” read them when the
+Do not restate these files inside your instructions — read them when the
 stage calls for them:
 
-- `.opencode/skills/promota-release/SKILL.md` â€” the shipping procedure
-- `.opencode/skills/promota-money-flow/SKILL.md` â€” the points/redemption/payout map
-- `.opencode/skills/promota-migration/SKILL.md` â€” forward-only DB changes
-- `.opencode/skills/promota-audit/SKILL.md` â€” the house review format
-- `.opencode/skills/promota-ui-verify/SKILL.md` â€” proving the live UI works
-- `.opencode/ORCHESTRATION.md` â€” the runbook, the escalation path, the
+- `.opencode/skills/promota-release/SKILL.md` — the shipping procedure
+- `.opencode/skills/promota-money-flow/SKILL.md` — the points/redemption/payout map
+- `.opencode/skills/promota-migration/SKILL.md` — forward-only DB changes
+- `.opencode/skills/promota-audit/SKILL.md` — the house review format
+- `.opencode/skills/promota-ui-verify/SKILL.md` — proving the live UI works
+- `.opencode/ORCHESTRATION.md` — the runbook, the escalation path, the
   open-source patterns this is based on

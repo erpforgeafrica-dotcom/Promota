@@ -1,0 +1,224 @@
+{
+  "schema": "nova-hci-audit-v1",
+  "auditor": "auditor-nova",
+  "lane": "HCI and usability (READ-ONLY)",
+  "target": "https://promota.click/",
+  "auditedAt": "2026-12-15",
+  "viewport": { "width": 390, "height": 844, "dpr": 2, "isMobile": true, "hasTouch": true, "colorScheme": "light", "locale": "en-NG" },
+  "environment": {
+    "browser": "System Google Chrome driven by playwright-core 1.66.0-alpha-2026-11-18",
+    "profile": "Fresh temporary profile per run",
+    "method": "Isolated Node playwright-core scripts; shared MCP playwright server avoided for lane isolation; MCP server playwright-nova was not exposed",
+    "readOnly": true,
+    "apiRequestsObserved": 0,
+    "safeguard": "During non-empty-phone submit probes, /api/** requests were aborted in-browser",
+    "fullPageArtifact": "Playwright fullPage screenshots corrupted emulated colors in this environment (body rgb(0,0,0), links rgb(255,255,0)); see diagnostic-fullpage-color-artifact.json. Affected captures were deleted; all retained screenshots are clean viewport captures."
+  },
+  "piiScrub": "Legacy shared-profile screenshot signin-modal-390x844-open.png (contained a real phone number) was deleted. Evidence scan found only placeholder test strings 0803 000 0000 and 08030000000.",
+  "verdictSummary": {
+    "laneVerdict": "FAIL",
+    "pass": ["C1", "C8"],
+    "fail": ["C2", "C3", "C4", "C5", "C6", "C7"],
+    "advisory": ["C9", "C10"],
+    "blockedOrNotTested": ["C11"]
+  },
+  "cases": [
+    {
+      "id": "C1",
+      "area": "mobile-layout",
+      "verdict": "PASS",
+      "type": "pass",
+      "title": "No horizontal overflow at 390x844 on public routes",
+      "observation": "Every public route returned HTTP 200 with document scrollWidth equal to clientWidth (390), zero overflowing elements, and body scrollWidth 390.",
+      "measurements": {
+        "landing": { "http": 200, "clientW": 390, "scrollW": 390, "bodyScrollW": 390, "scrollH": 10206, "overflow": false },
+        "blog": { "http": 200, "clientW": 390, "scrollW": 390, "scrollH": 14216, "overflow": false },
+        "terms": { "http": 200, "clientW": 390, "scrollW": 390, "scrollH": 4666, "overflow": false },
+        "about": { "http": 200, "clientW": 390, "scrollW": 390, "scrollH": 1625, "overflow": false },
+        "privacy": { "http": 200, "clientW": 390, "scrollW": 390, "scrollH": 4200, "overflow": false },
+        "refund": { "http": 200, "clientW": 390, "scrollW": 390, "scrollH": 2800, "overflow": false },
+        "dashboardUnauthenticated": { "http": 200, "clientW": 390, "scrollW": 390, "scrollH": 844, "overflow": false },
+        "overflowElements": 0
+      },
+      "evidence": ["browser-audit-run.json", "landing-metrics.json", "blog-metrics.json", "terms-metrics.json", "about-metrics.json", "privacy-metrics.json", "refund-metrics.json", "unauth-dashboard-probe.json", "landing-390x844-top.png", "blog-390x844-top.png", "about-390x844-top.png", "dashboard-unauth-390x844.png"]
+    },
+    {
+      "id": "C2",
+      "area": "auth-form",
+      "verdict": "FAIL",
+      "type": "functional",
+      "severity": "critical",
+      "title": "Sign-in / sign-up phone step cannot submit and gives no feedback",
+      "observation": "Hidden #auth-otp (inside hidden #auth-otp-step) has required=true, so Chrome blocks the form for any phone value. With phone 080, phone 08030000000, or empty phone, clicking Send code logs 'An invalid form control with name='otp' is not focusable.'; for non-empty values form.checkValidity() is false, otp.validity.valueMissing is true, focus stays on #auth-submit, #auth-status stays empty (no toast, no inline error, aria-invalid null) and no /api request is made. The designed message 'Use a Nigerian number, for example 0803 000 0000 or +234 803 000 0000.' never renders. Empty phone only reports validationMessage 'Please fill out this field.' and focuses #auth-phone.",
+      "measurements": {
+        "emptySend": { "phoneValueLength": 0, "validationMessage": "Please fill out this field.", "valid": false, "focusedId": "auth-phone", "statusText": "", "ariaInvalid": null, "apiRequests": 0, "consoleError": "An invalid form control with name='otp' is not focusable." },
+        "invalidShort": { "phoneValueLength": 3, "phoneValid": true, "otpRequired": true, "otpValidityValueMissing": true, "formCheckValidity": false, "focusedId": "auth-submit", "statusText": "", "ariaInvalid": null, "apiRequests": 0, "consoleError": "An invalid form control with name='otp' is not focusable." },
+        "validFormatBlocked": { "phoneValueLength": 11, "phoneValid": true, "otpValidityValueMissing": true, "formCheckValidity": false, "focusedId": "auth-submit", "statusText": "", "submitBtnDisabled": false, "apiRequests": 0, "consoleError": "An invalid form control with name='otp' is not focusable." },
+        "screenshotsResetScrollY": 0,
+        "expectedJsMessageFromSource": "Use a Nigerian number, for example 0803 000 0000 or +234 803 000 0000."
+      },
+      "evidence": ["signin-send-empty.json", "signin-send-invalid.json", "signin-send-blocked-validformat.json", "retake-empty-send.json", "retake-invalid-blocked.json", "signin-modal-empty-send.png", "signin-modal-invalid-send.png", "signin-modal-blocked-validformat.png", "clean-interactions.json", "raw/landing.html", "raw/landing.js"]
+    },
+    {
+      "id": "C3",
+      "area": "auth-modal",
+      "verdict": "FAIL",
+      "type": "functional",
+      "severity": "high",
+      "title": "Hidden 'Change number' button is rendered and tabbable on the phone step",
+      "observation": "#auth-back has the hidden attribute (true) but computes to display inline-block and is visible (234x39 at x=78, y=595) on both Sign in and Sign up phone steps. styles.css has no global [hidden] display:none rule and .btn { display:inline-block } overrides the attribute. The button is included in the Tab order between Send code and BODY.",
+      "measurements": {
+        "signIn": { "hiddenAttr": true, "display": "inline-block", "visible": true, "rect": { "x": 78, "y": 595, "w": 234, "h": 39 }, "fontSize": "13.3333px", "text": "Change number" },
+        "signUp": { "hiddenAttr": true, "backBtnVisible": true, "submitText": "Create free account" }
+      },
+      "evidence": ["signin-modal-state.json", "signup-cta-flow.json", "signin-modal-focus.json", "signin-modal-390x844.png", "signup-modal-390x844.png", "signin-modal-a11y-snapshot.yml", "raw/landing.html", "raw/styles.css"]
+    },
+    {
+      "id": "C4",
+      "area": "content-encoding",
+      "verdict": "FAIL",
+      "type": "functional",
+      "severity": "high",
+      "title": "Mojibake in titles, social metadata and body text on all public pages",
+      "observation": "UTF-8 text is double-encoded in source and renders as mojibake: titles/og:title show 'â€”'; body copy shows 'â€”', 'Â·', 'â‚¦' (naira), 'Â©', 'â€“'. Counts below are rendered-DOM matches per page. Static raw HTML confirms the same strings (e.g. landing title 'Promota â€” Earn from Verified Brand Promotion', pricing 'â‚¦25,000/campaign', terms 'minimum â‚¦1,000 balance', blog '15 October 2026 Â· 3 min read').",
+      "measurements": {
+        "landing": { "title": "Promota â€” Earn from Verified Brand Promotion", "titleMoji": 1, "ogMoji": 1, "bodyMoji": 23, "bodyHtmlMoji": 28, "headMoji": 2, "examples": ["brands they rate â€” and earn", "TASK VERIFIED Â· REWARD RELEASED", "CASH â‚¦", "â‚¦25,000/campaign", "Â© 2026 Promota."] },
+        "blog": { "title": "Promota Blog â€” Guides for Promoters and Nigerian Brands", "bodyMoji": 52, "examples": ["Nigeria â€” verification guides", "15 October 2026 Â· 3 min read"] },
+        "terms": { "title": "Terms of Service â€” Promota", "bodyMoji": 7, "examples": ["minimum â‚¦1,000 balance", "Levels 1â€“3"] },
+        "about": { "title": "About â€” Promota", "bodyMoji": 7 },
+        "privacy": { "title": "Privacy Policy â€” Promota", "bodyMoji": 5, "examples": ["NDPA ss. 34â€“38"] },
+        "refund": { "title": "Refund Policy â€” Promota", "bodyMoji": 5, "examples": ["â€” points are only awarded"] }
+      },
+      "evidence": ["landing-metrics.json", "blog-metrics.json", "terms-metrics.json", "about-metrics.json", "privacy-metrics.json", "refund-metrics.json", "static-encoding-report.json", "landing-390x844-pricing.png", "landing-390x844-footer.png", "blog-390x844-top.png", "terms-390x844-cash.png", "about-390x844-top.png", "raw/landing.html", "raw/blog.html", "raw/terms.html"]
+    },    {
+      "id": "C5",
+      "area": "legal-pages-layout",
+      "verdict": "FAIL",
+      "type": "functional",
+      "severity": "high",
+      "title": "Terms, Privacy and Refund pages render with no content layout",
+      "observation": "The legal pages wrap content in main.legal-page > .container, but styles.css contains no rules for .legal-page, .container, .legal-meta or .legal-links (zero matching selectors across loaded stylesheets). Computed main/container padding is 0px and max-width none, so the h1 and every paragraph sit flush at the viewport edge with default UA spacing. The About page uses main padding 76px 22px with h1 at x=22 for comparison. Typography (Segoe UI body, Georgia headings) and footer still inherit from global rules, and no request failed.",
+      "measurements": {
+        "terms": { "mainPad": "0px", "containerPad": "0px", "containerMaxW": "none", "h1Rect": { "x": 0, "y": 69, "w": 390, "h": 38 }, "legalRuleSelectors": 0 },
+        "privacy": { "mainPad": "0px", "containerPad": "0px", "h1Rect": { "x": 0, "y": 69, "w": 390, "h": 38 }, "legalRuleSelectors": 0 },
+        "refund": { "mainPad": "0px", "containerPad": "0px", "h1Rect": { "x": 0, "y": 69, "w": 390, "h": 38 }, "legalRuleSelectors": 0 },
+        "aboutReference": { "mainPad": "76px 22px", "h1Rect": { "x": 22, "y": 140, "w": 346, "h": 38 }, "legalRuleSelectors": 0 },
+        "consoleErrorsPerLegalPage": 1
+      },
+      "evidence": ["legal-style-probe.json", "terms-390x844-top.png", "privacy-390x844-top.png", "refund-390x844-top.png", "about-390x844-top.png", "raw/styles.css", "raw/terms.html", "raw/privacy.html", "raw/refund.html"]
+    },
+    {
+      "id": "C6",
+      "area": "mobile-menu",
+      "verdict": "FAIL",
+      "type": "functional",
+      "severity": "medium",
+      "title": "Escape does not close the mobile menu on landing and about pages",
+      "observation": "On / and /about.html, clicking Menu opens the menu (aria-expanded=true, display flex) but pressing Escape leaves it open (aria-expanded=true, display flex; focus stays on menu-btn). On /terms.html the app.js menu closes on Escape (aria-expanded=false, display none, focus #menuBtn). Behaviour is inconsistent across modules.",
+      "measurements": {
+        "landing": { "openRect": { "x": 0, "y": 63, "w": 390, "h": 485 }, "afterEscape": { "ariaExpanded": "true", "display": "flex", "activeEl": "menu-btn" } },
+        "about": { "openRect": { "x": 0, "y": 63, "w": 390, "h": 229 }, "afterEscape": { "ariaExpanded": "true", "display": "flex" } },
+        "terms": { "openRect": { "x": 0, "y": 68, "w": 390, "h": 229 }, "afterEscape": { "ariaExpanded": "false", "display": "none", "activeEl": "menuBtn" } }
+      },
+      "evidence": ["clean-interactions.json", "menu-before.json", "menu-after.json", "menu-keyboard.json", "about-menu.json", "terms-menu.json", "landing-390x844-menu-open.png", "about-390x844-menu-open.png", "terms-390x844-menu-open.png", "raw/app.js", "raw/landing.js"]
+    },
+    {
+      "id": "C7",
+      "area": "modal-accessibility",
+      "verdict": "FAIL",
+      "type": "functional",
+      "severity": "medium",
+      "title": "Modal dialog does not contain focus or make the background inert",
+      "observation": "The opened #modal-content is role=dialog aria-modal=true but Tab is not trapped: after phone, Send code and (hidden) Change number, focus reaches BODY, then skip link, brand, Menu and background menu links. Shift+Tab from phone goes to Close, then to background 'Refund'. mainInert=false and zero elements outside the dialog are aria-hidden. Closing with the Close button or Escape hides the modal, moves focus to BODY (not the opener), and leaves the mobile menu open/expanded (aria-expanded=true) behind the overlay.",
+      "measurements": {
+        "dialog": { "role": "dialog", "ariaModal": "true", "ariaLabelledby": "modal-title", "initialFocus": "auth-phone" },
+        "tabSequence": ["auth-phone", "auth-submit", "auth-back", "BODY", "skip-link", "Promota home", "menu-btn", "Features(menu)"],
+        "shiftTabFromPhone": ["close-modal", "Refund(background)"],
+        "background": { "mainInert": false, "mainAriaHidden": null, "ariaHiddenOutsideCount": 0 },
+        "closedByButton": { "modalDisplay": "none", "activeEl": "BODY", "menuStillOpen": true, "menuExpanded": "true" },
+        "closedByEscape": { "modalDisplay": "none", "activeEl": "BODY", "menuStillOpen": true }
+      },
+      "evidence": ["signin-modal-focus.json", "clean-interactions.json", "signin-modal-state.json", "signin-modal-390x844.png", "signin-modal-a11y-snapshot.yml"]
+    },
+    {
+      "id": "C8",
+      "area": "accessibility-basics",
+      "verdict": "PASS",
+      "type": "pass",
+      "title": "Accessible names, labels, landmarks and text contrast baseline",
+      "observation": "Across the six public routes: zero contrast failures among solid-background text samples (lowest ratio 5.67:1 on 13.12px footer copy), zero gradient-uncertain samples, zero empty-named interactive AX nodes, zero unlabelled inputs, one h1 per page, and main/nav/footer/skip-link landmarks present. Mobile menu opens with aria-expanded toggle on every page; modal phone input has a real label, autofocus and 16px text; modal overlay/card use readable dark text on light card rgb(233,240,227). No failed requests or pageErrors were recorded.",
+      "measurements": {
+        "contrast": { "landing": { "fails": 0, "sampled": 149 }, "blog": { "fails": 0, "sampled": 162 }, "terms": { "fails": 0, "sampled": 85 }, "about": { "fails": 0, "sampled": 27 }, "privacy": { "fails": 0, "sampled": 109 }, "refund": { "fails": 0, "sampled": 55 }, "totalSampled": 587, "lowestRatio": 5.67, "gradientUncertain": 0 },
+        "axEmptyNamed": 0,
+        "inputsUnlabelled": 0,
+        "h1CountPerPage": 1,
+        "landmarks": { "main": true, "nav": true, "footer": true, "skipLink": true },
+        "menuLinks": { "landing": "346x51 link rows; Theme 346x35; Login/Signup 346x39" },
+        "phoneInput": { "label": "Phone number", "required": true, "placeholder": "0803 000 0000", "rect": { "x": 78, "y": 378, "w": 234, "h": 50 }, "fontSize": "16px" },
+        "failedRequests": 0,
+        "pageErrors": 0
+      },
+      "evidence": ["landing-metrics.json", "blog-metrics.json", "terms-metrics.json", "about-metrics.json", "privacy-metrics.json", "refund-metrics.json", "landing-a11y-snapshot.yml", "blog-a11y-snapshot.yml", "terms-a11y-snapshot.yml", "about-a11y-snapshot.yml", "privacy-a11y-snapshot.yml", "refund-a11y-snapshot.yml", "signin-modal-state.json", "browser-audit-run.json"]
+    },    {
+      "id": "C9",
+      "area": "touch-targets-and-typography",
+      "verdict": "ADVISORY",
+      "type": "advisory",
+      "severity": "low",
+      "title": "Tap targets below 44px and 13.33px button typography",
+      "observation": "60 interactive elements measure under 44px in either dimension (43 under 24px) across public pages; typography of <button class='btn'> falls back to user-agent 13.3333px because styles.css uses the invalid shorthand '.btn { font: 600 .92rem/1.2 inherit; }'. Close button is placed above the 'Sign in' heading, and primary modal actions use 13.33px text. Advisory only: targets remain operable and none overlap or clip.",
+      "measurements": {
+        "under44": { "landing": 19, "blog": 13, "about": 9, "privacy": 7, "refund": 7, "terms": 5, "total": 60 },
+        "under24": { "landing": 13, "blog": 10, "about": 7, "privacy": 5, "refund": 5, "terms": 3, "total": 43 },
+        "examples": [
+          { "el": "footer link 'the Promota blog'", "w": 101.9, "h": 17 },
+          { "el": "header Menu button", "w": 63.4, "h": 35 },
+          { "el": "menu Theme button", "w": 346, "h": 35 },
+          { "el": "modal Close", "w": 76, "h": 39, "fontSize": "13.3333px" },
+          { "el": "modal Send code / Create free account", "w": 234, "h": 39, "fontSize": "13.3333px" }
+        ],
+        "btnFontShorthand": "font: 600 .92rem/1.2 inherit (invalid; inherit cannot be a font-family in shorthand) -> UA 13.3333px on buttons"
+      },
+      "evidence": ["landing-metrics.json", "blog-metrics.json", "about-metrics.json", "terms-metrics.json", "privacy-metrics.json", "refund-metrics.json", "signin-modal-state.json", "signup-cta-flow.json", "landing-390x844-menu-open.png", "signin-modal-390x844.png", "raw/styles.css"]
+    },
+    {
+      "id": "C10",
+      "area": "legal-pages-seo-csp-consistency",
+      "verdict": "ADVISORY",
+      "type": "advisory",
+      "severity": "low",
+      "title": "Legal pages noindex,nofollow; CSP console error; differing menu contents",
+      "observation": "terms.html, privacy.html and refund.html each include meta robots 'noindex,nofollow' while being linked from every footer; landing, blog and about have no robots meta. Each legal page logs one CSP console error: 'Applying inline style violates the following Content Security Policy directive style-src self' caused by the skip-link inline style attribute (no visual effect because the .skip class still positions it off-screen; zero failed requests). The legal-page mobile menu contains only Home, Privacy Policy and Refund Policy plus Light theme, whereas landing/about menus include section links, theme and Login/Signup.",
+      "measurements": {
+        "robots": { "terms": "noindex,nofollow", "privacy": "noindex,nofollow", "refund": "noindex,nofollow", "landing": null, "blog": null, "about": null },
+        "cspErrorHash": "sha256-D+7dnuFDr5coEinrvgULSLZidEVxuF0uQaGLi7Fkxwc=",
+        "termsMenuLinks": ["Home", "Privacy Policy", "Refund Policy"],
+        "termsMenuRect": { "x": 0, "y": 68, "w": 390, "h": 229 }
+      },
+      "evidence": ["static-encoding-report.json", "clean-interactions.json", "terms-menu.json", "terms-390x844-top.png", "privacy-390x844-top.png", "refund-390x844-top.png", "raw/terms.html", "raw/privacy.html", "raw/refund.html", "raw/app.js"]
+    },
+    {
+      "id": "C11",
+      "area": "authenticated-screens",
+      "verdict": "BLOCKED",
+      "type": "blocked",
+      "severity": "n/a",
+      "title": "Authenticated dashboard, list, form and report screens not tested",
+      "observation": "No auditor credentials were supplied for this READ-ONLY lane, sign-in cannot submit (C2), and SMS/OTP must not be triggered. Only the unauthenticated /dashboard.html gate was observed: HTTP 200, light theme, 390/390 width, gate text 'Sign in to open your dashboard' / 'Your session is missing. Sign in with your phone number to continue.' with link 'Sign in or sign up'. Mobile usability of authenticated dashboard/list/form/report pages therefore remains NOT TESTED.",
+      "measurements": {
+        "url": "https://promota.click/dashboard.html",
+        "http": 200,
+        "title": "Dashboard — Promota Promoters",
+        "scrollW": 390,
+        "clientW": 390,
+        "gateHeading": "Sign in to open your dashboard",
+        "apiResponses": []
+      },
+      "evidence": ["dashboard-unauth-390x844.png", "unauth-dashboard-probe.json"]
+    }
+  ],
+  "evidenceNotes": {
+    "cleanRun": "clean-interactions.json contains the clean-light captures for menu, modal, focus, submit probes, signup CTA, terms menu and about menu; all colors in retained screenshots were verified RGB(244,247,242) body / RGB(233,240,227) modal card or equivalent light surfaces.",
+    "manifest": "manifest.sha256 lists SHA-256 for every file in the evidence folder except itself."
+  }
+}

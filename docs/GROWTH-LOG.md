@@ -69,7 +69,7 @@ claiming a migration is safe.
 
 ## 1. A test file referenced by `package.json` but never committed breaks the build, not the test
 
-**Symptom.** `npm test` passed locally for weeks. A Railway build sourced from
+**Symptom.** `npm test` passed locally for weeks. A deployment build sourced from
 GitHub failed. Nine files — including the entire multi-provider reward
 manager — existed only in the working tree, and `package.json` already
 referenced `providers/dataManager.test.mjs`, so the CI chain asked for a file
@@ -215,23 +215,25 @@ names the exact mismatch is the gate working, not the gate failing.
 
 ---
 
-## 9. The Railway CLI session is shared global state — always re-read it immediately before acting
+## 9. A shared deployment CLI session is global mutable state — always re-read it immediately before acting
 
-**Symptom.** `railway whoami` confirmed the Promota account at the start of
-the session. Half an hour later the same command returned a *different*
+**Symptom.** A deploy CLI identity check confirmed the Promota account at the
+start of the session. Half an hour later the same command returned a *different*
 account: a concurrent session working on another project had re-linked the
-shared `~/.railway/config.json` (it had even added its own project entry).
-The Promota project became unreachable and the CLI ended up unauthorised.
+shared CLI config file (it had even added its own project entry). The Promota
+target became unreachable and the CLI ended up unauthorised.
 
 **Pattern.** *A login is a global mutable resource on a machine with several
 agents.* The standing order already demands a live identity check before any
 state-changing command; this is the reason that rule exists, seen in the
 wild.
 
-**Rule adopted.** Re-run `railway whoami` **immediately** before every
-state-changing Railway command, and treat the account named by the owner in
-the current conversation as the only authority. If the identity has changed,
-stop and restore the session rather than acting on the new account.
+**Rule adopted.** Re-run the read-only identity/target check
+(`node scripts/deploy-hostinger.mjs status` for Promota's Hostinger target)
+**immediately** before every state-changing deploy command, and treat the
+target named by the owner in the current conversation as the only authority.
+If the target or credential has changed, stop and ask rather than acting on
+the new one.
 
 ---
 

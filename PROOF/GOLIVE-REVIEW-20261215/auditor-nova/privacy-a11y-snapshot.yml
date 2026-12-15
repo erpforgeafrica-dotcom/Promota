@@ -1,0 +1,151 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "Promota home":
+    - /url: /
+    - text: Promota Nigeria pilot
+  - button "Menu"
+- main:
+  - heading "Privacy Policy" [level=1]
+  - paragraph: "Effective date: 2026-10-08 | Last updated: 2026-10-08"
+  - heading "1. Data Controller" [level=2]
+  - paragraph:
+    - text: "Promota is the data controller. Contact:"
+    - link "privacy@promota.ng":
+      - /url: mailto:privacy@promota.ng
+  - heading "2. Data We Collect" [level=2]
+  - heading "From Promoters (Registration)" [level=3]
+  - list:
+    - listitem: Full name
+    - listitem: Phone number (Nigerian MSISDN, normalized to 080xxxxxxxx format)
+    - listitem: Optional note (city, preferences)
+    - listitem: Referral code (if invited)
+    - listitem: UTM parameters (source, medium, campaign, content, term)
+    - listitem: Consent timestamp (client-side + server-side)
+    - listitem: Honeypot field (bot detection, discarded)
+  - heading "From Verified Promoters" [level=3]
+  - list:
+    - listitem: Verified phone status (OTP verification via Termii)
+    - listitem: Network detection (MTN/Glo/Airtel/9mobile)
+    - listitem: Task submissions, completion status, verification outcomes
+    - listitem: Points balance, level, referral count
+    - listitem: KYC Tier (T0/T1/T2) and age verification status (for cash unlock)
+    - listitem: Identity reference (provider token or HMAC of NIN/BVN â€” never raw ID)
+    - listitem: Wallet balance, redemption history (data/cash)
+  - heading "From Referrals" [level=3]
+  - list:
+    - listitem: Referrer's invite code (masked name only)
+    - listitem: Referee's phone + referral points earned
+  - heading "3. Legal Basis (NDPA)" [level=2]
+  - list:
+    - listitem:
+      - strong: "Consent (s.27):"
+      - text: Registration requires explicit, timestamped consent. Honeypot and 30-minute freshness window enforced.
+    - listitem:
+      - strong: "Contract (s.28):"
+      - text: Verified promoter data processed to assign tasks, verify completions, award points, process redemptions.
+    - listitem:
+      - strong: "Legal Obligation (s.29):"
+      - text: KYC/AML records retained per CBN/SEC requirements for cash payouts.
+    - listitem:
+      - strong: "Legitimate Interest (s.30):"
+      - text: Fraud prevention, trust scoring, abuse controls, referral tracking.
+  - heading "4. How We Use Your Data" [level=2]
+  - list:
+    - listitem: Operate the promoter queue and referral system
+    - listitem: Assign and verify tasks, award points
+    - listitem: Calculate level progression and referral requirements
+    - listitem: Process data bundle redemptions (via licensed aggregator)
+    - listitem: Process cash redemptions (KYC Tier 2+, batched payouts via Flutterwave)
+    - listitem: Prevent fraud (honeypot, consent freshness, unique phone, trust score, human review)
+    - listitem: Resolve disputes and enforce anti-MLM rules
+    - listitem: Comply with NDPA, SEC, and financial regulations
+  - heading "5. Data Sharing" [level=2]
+  - list:
+    - listitem:
+      - strong: "Termii (SMS/WhatsApp OTP):"
+      - text: Phone number only, for verification.
+    - listitem:
+      - strong: "Data Aggregator (MTN/Glo/Airtel bundles):"
+      - text: Phone + network only, for fulfillment.
+    - listitem:
+      - strong: "Flutterwave (Cash payouts):"
+      - text: Bank details only, for cash redemption.
+    - listitem:
+      - strong: "KYC Provider (Smile Identity/VerifyMe):"
+      - text: Identity documents, for cash unlock verification.
+    - listitem:
+      - strong: "Legal/Regulatory:"
+      - text: When required by Nigerian law or court order.
+  - paragraph: We never sell personal data. Referral codes show masked inviter name only (First Last-initial).
+  - heading "6. Data Retention" [level=2]
+  - list:
+    - listitem: "Registration data: 2 years from last activity, or until deletion request."
+    - listitem: "Verified promoter data: 7 years (financial records) or until deletion request."
+    - listitem: "KYC/AML data: 7 years per CBN regulations."
+    - listitem: "Dispute records: 3 years after resolution."
+    - listitem: "Audit logs: 7 years (append-only, immutable)."
+  - heading "7. Your Rights (NDPA ss. 34â€“38)" [level=2]
+  - list:
+    - listitem:
+      - strong: "Access:"
+      - text: Request a copy of your data.
+    - listitem:
+      - strong: "Rectification:"
+      - text: Correct inaccurate data.
+    - listitem:
+      - strong: "Erasure:"
+      - text: Request deletion (subject to legal retention requirements).
+    - listitem:
+      - strong: "Restriction:"
+      - text: Limit processing in certain cases.
+    - listitem:
+      - strong: "Portability:"
+      - text: Receive your data in a structured format.
+    - listitem:
+      - strong: "Objection:"
+      - text: Object to processing based on legitimate interest.
+    - listitem:
+      - strong: "Withdraw Consent:"
+      - text: Withdraw consent at any time (does not affect prior processing).
+  - paragraph:
+    - text: To exercise rights, email
+    - link "privacy@promota.ng":
+      - /url: mailto:privacy@promota.ng
+    - text: with "Data Rights Request" in subject.
+  - heading "8. Security" [level=2]
+  - list:
+    - listitem: Supabase Row Level Security (RLS) on all tables â€” anon cannot read private data.
+    - listitem: Double-entry ledger with deferred balance constraints.
+    - listitem: Immutable audit log for all sensitive operations.
+    - listitem: "Strict CSP, nosniff, frame-deny, referrer-policy: no-referrer."
+    - listitem: Publishable key only in client; service role never exposed.
+    - listitem: Rate limiting on public endpoints.
+  - heading "9. International Transfers" [level=2]
+  - paragraph: Data is processed in Nigeria and on Supabase (US/EU). We rely on NDPA s.42 adequacy decisions and standard contractual clauses where applicable.
+  - heading "10. Children" [level=2]
+  - paragraph: Promota is not directed to persons under 18. We do not knowingly collect data from minors. Age verification is required for cash payouts.
+  - heading "11. Changes" [level=2]
+  - paragraph: We will notify registered users of material changes via email and update the effective date above.
+  - heading "12. Contact" [level=2]
+  - paragraph:
+    - text: "Data Protection Officer:"
+    - link "privacy@promota.ng":
+      - /url: mailto:privacy@promota.ng
+- contentinfo:
+  - heading "Promota" [level=2]
+  - paragraph: Naija promotes the world. Money that works as hard as you do.
+  - heading "Status" [level=2]
+  - paragraph: Pilot build. Not yet open. No payment is processed on this site.
+  - heading "Policy" [level=2]
+  - paragraph: Every paid post carries a disclosure tag. No fake likes, follows or views are bought or sold.
+  - paragraph: Promota is a pilot project. Earnings depend on checked outcomes and are not guaranteed.
+  - navigation:
+    - link "Terms of Service":
+      - /url: terms.html
+    - text: Â·
+    - link "Privacy Policy":
+      - /url: privacy.html
+    - text: Â·
+    - link "Refund Policy":
+      - /url: refund.html

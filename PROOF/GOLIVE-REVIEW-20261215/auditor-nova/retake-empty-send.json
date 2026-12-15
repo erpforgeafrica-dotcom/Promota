@@ -1,0 +1,20 @@
+{
+  "scrollY": 0,
+  "phoneValueLength": 0,
+  "validationMessage": "Please fill out this field.",
+  "focusedId": "auth-phone",
+  "statusText": "",
+  "modalHidden": false,
+  "cardRect": {
+    "x": 22,
+    "y": 154,
+    "w": 346,
+    "h": 536
+  },
+  "bodyBg": "rgb(244, 247, 242)",
+  "cardBg": "rgb(233, 240, 227)",
+  "errors": [
+    "An invalid form control with name='otp' is not focusable."
+  ],
+  "api": []
+}

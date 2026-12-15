@@ -1,0 +1,870 @@
+{
+  "landing.html": {
+    "bytes": 21546,
+    "charsetMeta": "UTF-8",
+    "title": "Promota â€” Earn from Verified Brand Promotion",
+    "titleMojibake": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 1,
+        "context": "Promota â€” Earn from Verified Brand Promotion"
+      }
+    ],
+    "ogTitle": "Promota â€” Earn from Verified Brand Promotion",
+    "ogTitleMojibake": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 1,
+        "context": "Promota â€” Earn from Verified Brand Promotion"
+      }
+    ],
+    "robotsTags": [],
+    "robotsContent": [],
+    "noindexPresent": false,
+    "h1Count": 1,
+    "h1s": [
+      "Promote real brands. Get paid in data or cash."
+    ],
+    "h2s": [
+      "What Promota does",
+      "How it works",
+      "For businesses",
+      "Pricing",
+      "Early promoter feedback",
+      "Frequently asked questions",
+      "From the blog",
+      "Take your first verified task",
+      "Product",
+      "Company",
+      "Legal"
+    ],
+    "bodyTextLength": 8379,
+    "bodyTextStart": "Skip to content Pro mota Features How It Works Pricing FAQ Business console Blog Theme Login Signup Menu Features How It Works Pricing FAQ Business console Blog Theme Login Signup Verified brand-promotion work Promote real brands. Get paid in data or cash. Promota is where Nigerian creators take verified promotion tasks from brands they rate â€” and earn MTN, Glo or Airtel bundles or naira for wor",
+    "headMojibakeCount": 2,
+    "bodyHtmlMojibakeCount": 28,
+    "totalMojibakeCountIncludingHead": 30,
+    "matches": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 9,
+        "context": "ge\"> <meta property=\"og:title\" content=\"Promota â€” Earn from Verified Brand Promotion\"> <meta property=\"og:descript"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 14,
+        "context": "\"/assets/identity/og-image.png\"> <title>Promota â€” Earn from Verified Brand Promotion</title> <script type=\"applica"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 75,
+        "context": "ke verified promotion tasks from brands they rate â€” and earn MTN, Glo or Airtel bundles or naira for work that passes "
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 87,
+        "context": " <p class=\"stage-caption\">Task verified Â· reward released</p> <div class=\"lane lane-coin\"> "
+      },
+      {
+        "match": "â‚¦",
+        "codePoints": "U+00E2 U+201A U+00A6",
+        "line": 93,
+        "context": "face\"> <span class=\"coin-glyph\">â‚¦</span> <span class=\"coin-rim\"></span> "
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 109,
+        "context": "note\">Verified promoters choose how they get paid â€” mobile data or naira.</p> </div> </div> </sectio"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 121,
+        "context": "publish promotion tasks with explicit proof rules â€” a status update, a post, a share. You pick what fits your audience"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 129,
+        "context": ", or cash out to your bank from Level 2 after KYC â€” every redemption shows its status.</p> </div> <div"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 157,
+        "context": " <p>Filter live campaigns by reward type â€” data or cash â€” network, and difficulty. Read each task's proof r"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 157,
+        "context": "er live campaigns by reward type â€” data or cash â€” network, and difficulty. Read each task's proof rules carefully be"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 178,
+        "context": " rules you set</strong>Specify the exact evidence â€” a screenshot, a public link, a WhatsApp status â€” before promoter"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 178,
+        "context": "€” a screenshot, a public link, a WhatsApp status â€” before promoters start.</li> <li><strong>Live submissi"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 185,
+        "context": "ward promoters in MTN, Glo or Airtel data bundles â€” useful to anyone with a phone, bank account or not. Target Lagos, "
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 196,
+        "context": "o use Promota. Businesses fund campaigns in Naira â€” rewards and platform included.</p> <div class=\"cards3\"> "
+      },
+      {
+        "match": "â‚¦",
+        "codePoints": "U+00E2 U+201A U+00A6",
+        "line": 201,
+        "context": "For promoters</p> <p class=\"tier-price\">â‚¦0<span>/month</span></p> <ul class=\"tier-features\"> "
+      },
+      {
+        "match": "â‚¦",
+        "codePoints": "U+00E2 U+201A U+00A6",
+        "line": 214,
+        "context": "ngle campaign</p> <p class=\"tier-price\">â‚¦25,000<span>/campaign</span></p> <ul class=\"tier-features"
+      },
+      {
+        "match": "â‚¦",
+        "codePoints": "U+00E2 U+201A U+00A6",
+        "line": 227,
+        "context": "unning brands</p> <p class=\"tier-price\">â‚¦75,000<span>/month</span></p> <ul class=\"tier-features\"> "
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 244,
+        "context": "p class=\"fine\">Sample attributions from the pilot â€” first names and cities only, no earnings claims.</p> <div cl"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 248,
+        "context": "ight after.</p> <p class=\"t-meta\">Chidi Â· Content creator Â· Lagos</p> </div> <div class=\"car"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 248,
+        "context": " <p class=\"t-meta\">Chidi Â· Content creator Â· Lagos</p> </div> <div class=\"card testimonial\"> "
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 252,
+        "context": "ty is rare.</p> <p class=\"t-meta\">Amaka Â· Campus promoter Â· Abuja</p> </div> <div class=\"car"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 252,
+        "context": " <p class=\"t-meta\">Amaka Â· Campus promoter Â· Abuja</p> </div> <div class=\"card testimonial\"> "
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 256,
+        "context": " felt fair.</p> <p class=\"t-meta\">Tunde Â· Part-time promoter Â· Ibadan</p> </div> </div> </"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 256,
+        "context": " <p class=\"t-meta\">Tunde Â· Part-time promoter Â· Ibadan</p> </div> </div> </section> <!-- FAQ"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 267,
+        "context": "ied promotion campaigns; promoters complete tasks â€” posts, statuses, shares â€” and get paid in mobile data or cash on"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 267,
+        "context": "moters complete tasks â€” posts, statuses, shares â€” and get paid in mobile data or cash once the work is checked.</p> "
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 282,
+        "context": "\"faq-a4\"> <p>Promoters use Promota free â€” no subscription, and no hidden cut beyond the published redemption"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 287,
+        "context": "is task-based promotion, not a pay-to-join scheme â€” nobody pays to join your downline.</p> </div> <bu"
+      },
+      {
+        "match": "Â©",
+        "codePoints": "U+00C2 U+00A9",
+        "line": 372,
+        "context": "</ul> </div> </div> <p class=\"copy\">Â© 2026 Promota. All rights reserved. Earnings depend on verified task"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 375,
+        "context": ".</p> </footer> <!-- Sign in / Sign up modal â€” passwordless phone OTP --> <div id=\"modal\" class=\"modal\" hidden>"
+      }
+    ]
+  },
+  "blog.html": {
+    "bytes": 27377,
+    "charsetMeta": "UTF-8",
+    "title": "Promota Blog â€” Guides for Promoters and Nigerian Brands",
+    "titleMojibake": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 1,
+        "context": "Promota Blog â€” Guides for Promoters and Nigerian Brands"
+      }
+    ],
+    "ogTitle": "Promota Blog â€” Guides for Promoters and Nigerian Brands",
+    "ogTitleMojibake": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 1,
+        "context": "Promota Blog â€” Guides for Promoters and Nigerian Brands"
+      }
+    ],
+    "robotsTags": [],
+    "robotsContent": [],
+    "noindexPresent": false,
+    "h1Count": 1,
+    "h1s": [
+      "Blog"
+    ],
+    "h2s": [
+      "Latest articles",
+      "Getting Started with Promota in 5 Minutes",
+      "How Promota Keeps Your Work Safe: Verification, Disputes, and Fair Play",
+      "For Businesses: Fund a Campaign, Pay Only for Verified Results",
+      "Referral Levels Explained: How Your Network Grows Your Earnings",
+      "Why We Pay in Data Bundles: Rewards That Actually Matter in Nigeria",
+      "How Promota Works: Your Guide to Earning from Brand Promotion",
+      "Put the guides into practice",
+      "Product",
+      "Company",
+      "Legal"
+    ],
+    "bodyTextLength": 14416,
+    "bodyTextStart": "Skip to content Pro mota Features How It Works Pricing FAQ Blog Theme Login Signup Menu Features How It Works Pricing FAQ Blog Theme Login Signup Promota blog Blog Practical insight on content promotion, the creator economy and digital marketing in Nigeria â€” verification guides for promoters, reward explainers, and campaign playbooks for brands running work in Lagos, Abuja and beyond. Latest art",
+    "headMojibakeCount": 2,
+    "bodyHtmlMojibakeCount": 53,
+    "totalMojibakeCountIncludingHead": 55,
+    "matches": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 9,
+        "context": " <meta property=\"og:title\" content=\"Promota Blog â€” Guides for Promoters and Nigerian Brands\"> <meta property=\"og:de"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 14,
+        "context": "ets/identity/og-image.png\"> <title>Promota Blog â€” Guides for Promoters and Nigerian Brands</title> <script type=\"a"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 119,
+        "context": " creator economy and digital marketing in Nigeria â€” verification guides for promoters, reward explainers, and campaign"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 129,
+        "context": " <p>From phone number to first verified task â€” the full onboarding path, step by step.</p> <p class=\"t-"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 130,
+        "context": ".</p> <p class=\"t-meta\">15 October 2026 Â· 3 min read</p> </a> <a class=\"card blog-card\" href="
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 136,
+        "context": ".</p> <p class=\"t-meta\">13 October 2026 Â· 4 min read</p> </a> <a class=\"card blog-card\" href="
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 142,
+        "context": ".</p> <p class=\"t-meta\">11 October 2026 Â· 4 min read</p> </a> <a class=\"card blog-card\" href="
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 147,
+        "context": "e level ladder, and why Promota rewards task work â€” not recruitment.</p> <p class=\"t-meta\">9 October 2026 Â·"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 148,
+        "context": "t.</p> <p class=\"t-meta\">9 October 2026 Â· 3 min read</p> </a> <a class=\"card blog-card\" href="
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 153,
+        "context": " Glo and Airtel data as a payout that works today â€” and how data fuels more earning.</p> <p class=\"t-meta\">7"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 154,
+        "context": "g.</p> <p class=\"t-meta\">7 October 2026 Â· 3 min read</p> </a> <a class=\"card blog-card\" href="
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 160,
+        "context": "t.</p> <p class=\"t-meta\">5 October 2026 Â· 4 min read</p> </a> </div> </section> <!-- P"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 170,
+        "context": "time datetime=\"2026-10-15\">15 October 2026</time> Â· 3 min read</p> </header> <p>You do not need a laptop, a"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 176,
+        "context": " <p>Sign up with your Nigerian mobile number â€” no password needed. The number is your identity on Promota; brands"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 184,
+        "context": "/h3> <p>Filter the board by reward type â€” data or cash â€” network, and brand. Each task shows its proof rul"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 184,
+        "context": ">Filter the board by reward type â€” data or cash â€” network, and brand. Each task shows its proof rules and reward bef"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 198,
+        "context": "ur screenshot clean</strong>Capture the full post â€” handle, timestamp and engagement visible. Cropped or edited images"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 201,
+        "context": "bmit proof, get paid on approval. Everything else â€” referral levels, analytics, higher-paying campaigns â€” builds on "
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 201,
+        "context": "ferral levels, analytics, higher-paying campaigns â€” builds on a verified account.</p> </article> <!-- Post 2 "
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 209,
+        "context": "time datetime=\"2026-10-13\">13 October 2026</time> Â· 4 min read</p> </header> <p>The fairest system on a pro"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 211,
+        "context": "to resolution. Here is how that works in practice â€” for promoters and for the brands funding the work.</p> <h3>P"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 213,
+        "context": "That first pass protects you as much as the brand â€” a genuinely completed task should never lose to a lazy one.</p> "
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 215,
+        "context": "n a dispute from your dashboard. A human reviewer â€” not the same automated pass â€” re-reads the task rules against yo"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 215,
+        "context": " A human reviewer â€” not the same automated pass â€” re-reads the task rules against your evidence. The reviewer can ov"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 219,
+        "context": ": decision on the audit trail</strong>The outcome â€” overturned or upheld â€” is written to your audit trail with its r"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 219,
+        "context": "rail</strong>The outcome â€” overturned or upheld â€” is written to your audit trail with its reasoning, visible to you "
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 230,
+        "context": "time datetime=\"2026-10-11\">11 October 2026</time> Â· 4 min read</p> </header> <p>Most brand-promotion budget"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 234,
+        "context": "mber of slots, and the cities or nationwide reach â€” Lagos, Abuja, Port Harcourt or everywhere.</p> <h3>Write pro"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 239,
+        "context": "s, rejections and dispute outcomes as they happen â€” per task and per promoter.</li> <li><strong>Fraud checks b"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 244,
+        "context": "ign ends, you have paid for verified distribution â€” not for promises â€” and a clear record of exactly what ran, where"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 244,
+        "context": "id for verified distribution â€” not for promises â€” and a clear record of exactly what ran, where, and to whom.</p> "
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 252,
+        "context": "<time datetime=\"2026-10-09\">9 October 2026</time> Â· 3 min read</p> </header> <p>Every Promota account carri"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 254,
+        "context": "rates. This post explains exactly how levels work â€” and just as importantly, how they do not.</p> <h3>What count"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 256,
+        "context": "first verified task. That bar exists for a reason â€” it means your level reflects people who actually do brand-promotio"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 259,
+        "context": "ferral level. Levels are cumulative and permanent â€” one quiet month does not reset your standing.</li> <li><st"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 264,
+        "context": ", and no payout that depends on downline payments â€” every naira and every data bundle on the platform traces back to a"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 265,
+        "context": "ople who already post on WhatsApp, X or Instagram â€” classmates in Abuja, colleagues in Lagos, creators whose work you "
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 273,
+        "context": "<time datetime=\"2026-10-07\">7 October 2026</time> Â· 3 min read</p> </header> <p>Ask a creator in Surulere o"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 275,
+        "context": "fied tasks in MTN, Glo and Airtel data by default â€” with naira cash available from Level 2.</p> <h3>Data is a re"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 277,
+        "context": "transfer delay, and no waiting for a batch window â€” redemptions are usually fulfilled within minutes of approval. For "
+      }
+    ]
+  },
+  "terms.html": {
+    "bytes": 9586,
+    "charsetMeta": "UTF-8",
+    "title": "Terms of Service â€” Promota",
+    "titleMojibake": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 1,
+        "context": "Terms of Service â€” Promota"
+      }
+    ],
+    "ogTitle": null,
+    "ogTitleMojibake": [],
+    "robotsTags": [
+      "<meta name=\"robots\" content=\"noindex,nofollow\">"
+    ],
+    "robotsContent": [
+      "noindex,nofollow"
+    ],
+    "noindexPresent": true,
+    "h1Count": 1,
+    "h1s": [
+      "Terms of Service"
+    ],
+    "h2s": [
+      "1. Overview",
+      "2. Definitions",
+      "3. Eligibility",
+      "4. How Promoters Earn",
+      "5. Level Progression & Referrals",
+      "6. Anti-MLM / Anti-Pyramid Commitment",
+      "7. Data Rewards",
+      "8. Cash Rewards",
+      "9. Disputes",
+      "10. Intellectual Property",
+      "11. Limitation of Liability",
+      "12. Termination"
+    ],
+    "bodyTextLength": 5043,
+    "bodyTextStart": "Skip to content Promota Nigeria pilot Home Privacy Policy Refund Policy Light Back to Promota Menu Light theme Home Privacy Policy Refund Policy Terms of Service Effective date: 2026-10-08 | Last updated: 2026-10-08 1. Overview Promota (\"we\", \"us\", \"our\") operates a task-based rewards platform for Nigerians. Users complete verifiable tasks, earn points, and redeem points for mobile data bundles an",
+    "headMojibakeCount": 2,
+    "bodyHtmlMojibakeCount": 7,
+    "totalMojibakeCountIncludingHead": 9,
+    "matches": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 7,
+        "context": " Service. Honest task-based rewards for Nigerians â€” points for completed tasks, data and cash redemption. No pyramid s"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 10,
+        "context": "/identity/favicon.svg\"> <title>Terms of Service â€” Promota</title> <script src=\"theme-boot.js\"></script> <link re"
+      },
+      {
+        "match": "â‚¦",
+        "codePoints": "U+00E2 U+201A U+00A6",
+        "line": 87,
+        "context": "el 4+ with KYC Tier 2 + age verification, minimum â‚¦1,000 balance, batched payouts.</li> </ol> </section>"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 94,
+        "context": "Referrals</h2> <ul> <li>Levels 1â€“3: Progress by earning points through tasks.</li> <li>Lev"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 97,
+        "context": " <li>Referral points boost level progression â€” especially critical after Level 3.</li> <li>Referrals ne"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 116,
+        "context": " <li>Instant delivery after task verification (48â€“72 hour hold).</li> </ul> </section> <section>"
+      },
+      {
+        "match": "â‚¦",
+        "codePoints": "U+00E2 U+201A U+00A6",
+        "line": 125,
+        "context": " 2 + age verification.</li> <li>Minimum â‚¦1,000 balance for payout.</li> <li>Batched payouts via Fl"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 195,
+        "context": "> <a href=\"terms.html\">Terms of Service</a> Â· <a href=\"privacy.html\">Privacy Policy</a> Â· <a href=\"refund.html\">"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 195,
+        "context": "</a> Â· <a href=\"privacy.html\">Privacy Policy</a> Â· <a href=\"refund.html\">Refund Policy</a> </nav> </footer> <"
+      }
+    ]
+  },
+  "about.html": {
+    "bytes": 3880,
+    "charsetMeta": "UTF-8",
+    "title": "About â€” Promota",
+    "titleMojibake": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 1,
+        "context": "About â€” Promota"
+      }
+    ],
+    "ogTitle": null,
+    "ogTitleMojibake": [],
+    "robotsTags": [],
+    "robotsContent": [],
+    "noindexPresent": false,
+    "h1Count": 1,
+    "h1s": [
+      "About Promota"
+    ],
+    "h2s": [
+      "Why we exist",
+      "How we operate",
+      "Promota",
+      "Product",
+      "Legal"
+    ],
+    "bodyTextLength": 1231,
+    "bodyTextStart": "Skip to content Pro mota Home About Blog Contact Theme Home Menu Home Blog Contact Theme About Promota Promota connects Nigerian creators and businesses through verified brand-promotion work â€” paid in mobile data and cash. Why we exist Brands need real people sharing real posts, not bot reach. Creators already promote products they like â€” usually for nothing. Promota sits in the middle: brands",
+    "headMojibakeCount": 1,
+    "bodyHtmlMojibakeCount": 7,
+    "totalMojibakeCountIncludingHead": 8,
+    "matches": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 8,
+        "context": "id=\"themeColor\" content=\"#04120b\"> <title>About â€” Promota</title> <script src=\"/theme-boot.js\"></script> <link r"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 44,
+        "context": " businesses through verified brand-promotion work â€” paid in mobile data and cash.</p> <div class=\"cols2\"> <d"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 48,
+        "context": "each. Creators already promote products they like â€” usually for nothing. Promota sits in the middle: brands fund escro"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 68,
+        "context": " <h2>Product</h2> <p><a href=\"/\">Home</a> Â· <a href=\"/blog.html\">Blog</a> Â· <a href=\"/contact.html\">Contact</a"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 68,
+        "context": "ref=\"/\">Home</a> Â· <a href=\"/blog.html\">Blog</a> Â· <a href=\"/contact.html\">Contact</a></p> </div> <div> "
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 72,
+        "context": "2> <p><a href=\"/privacy.html\">Privacy</a> Â· <a href=\"/terms.html\">Terms</a> Â· <a href=\"/refund.html\">Refund</a"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 72,
+        "context": "l\">Privacy</a> Â· <a href=\"/terms.html\">Terms</a> Â· <a href=\"/refund.html\">Refund</a></p> </div> </div> <"
+      },
+      {
+        "match": "Â©",
+        "codePoints": "U+00C2 U+00A9",
+        "line": 75,
+        "context": "></p> </div> </div> <p class=\"copy\">Â© 2026 Promota. All rights reserved.</p> </footer> <script src=\""
+      }
+    ]
+  },
+  "privacy.html": {
+    "bytes": 9423,
+    "charsetMeta": "UTF-8",
+    "title": "Privacy Policy â€” Promota",
+    "titleMojibake": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 1,
+        "context": "Privacy Policy â€” Promota"
+      }
+    ],
+    "ogTitle": null,
+    "ogTitleMojibake": [],
+    "robotsTags": [
+      "<meta name=\"robots\" content=\"noindex,nofollow\">"
+    ],
+    "robotsContent": [
+      "noindex,nofollow"
+    ],
+    "noindexPresent": true,
+    "h1Count": 1,
+    "h1s": [
+      "Privacy Policy"
+    ],
+    "h2s": [
+      "1. Data Controller",
+      "2. Data We Collect",
+      "3. Legal Basis (NDPA)",
+      "4. How We Use Your Data",
+      "5. Data Sharing",
+      "6. Data Retention",
+      "7. Your Rights (NDPA ss. 34â€“38)",
+      "8. Security",
+      "9. International Transfers",
+      "10. Children",
+      "11. Changes",
+      "12. Contact"
+    ],
+    "bodyTextLength": 4573,
+    "bodyTextStart": "Skip to content Promota Nigeria pilot Home Terms of Service Refund Policy Light Back to Promota Menu Light theme Home Terms of Service Refund Policy Privacy Policy Effective date: 2026-10-08 | Last updated: 2026-10-08 1. Data Controller Promota is the data controller. Contact: privacy@promota.ng 2. Data We Collect From Promoters (Registration) Full name Phone number (Nigerian MSISDN, normalized to",
+    "headMojibakeCount": 1,
+    "bodyHtmlMojibakeCount": 5,
+    "totalMojibakeCountIncludingHead": 6,
+    "matches": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 10,
+        "context": "ts/identity/favicon.svg\"> <title>Privacy Policy â€” Promota</title> <script src=\"theme-boot.js\"></script> <link re"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 70,
+        "context": "tity reference (provider token or HMAC of NIN/BVN â€” never raw ID)</li> <li>Wallet balance, redemption histor"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 128,
+        "context": " <section> <h2>7. Your Rights (NDPA ss. 34â€“38)</h2> <ul> <li><strong>Access:</strong> Reques"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 144,
+        "context": "i>Supabase Row Level Security (RLS) on all tables â€” anon cannot read private data.</li> <li>Double-entry led"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 192,
+        "context": "> <a href=\"terms.html\">Terms of Service</a> Â· <a href=\"privacy.html\">Privacy Policy</a> Â· <a href=\"refund.html\">"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 192,
+        "context": "</a> Â· <a href=\"privacy.html\">Privacy Policy</a> Â· <a href=\"refund.html\">Refund Policy</a> </nav> </footer> <"
+      }
+    ]
+  },
+  "refund.html": {
+    "bytes": 6751,
+    "charsetMeta": "UTF-8",
+    "title": "Refund Policy â€” Promota",
+    "titleMojibake": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 1,
+        "context": "Refund Policy â€” Promota"
+      }
+    ],
+    "ogTitle": null,
+    "ogTitleMojibake": [],
+    "robotsTags": [
+      "<meta name=\"robots\" content=\"noindex,nofollow\">"
+    ],
+    "robotsContent": [
+      "noindex,nofollow"
+    ],
+    "noindexPresent": true,
+    "h1Count": 1,
+    "h1s": [
+      "Refund Policy"
+    ],
+    "h2s": [
+      "1. Task Verification Disputes",
+      "2. Data Bundle Fulfillment Issues",
+      "3. Cash Redemption Issues",
+      "4. Non-Refundable Items",
+      "5. Points Balance",
+      "6. Refund Request Process",
+      "7. Regulatory Compliance",
+      "8. Contact",
+      "Promota",
+      "Status",
+      "Policy"
+    ],
+    "bodyTextLength": 3038,
+    "bodyTextStart": "Skip to content Promota Nigeria pilot Home Terms of Service Privacy Policy Light Back to Promota Menu Light theme Home Terms of Service Privacy Policy Refund Policy Effective date: 2026-10-08 | Last updated: 2026-10-08 1. Task Verification Disputes Promoters may raise disputes on task verification outcomes within 7 days of the verification decision. Disputes follow the lifecycle: open â†’ under re",
+    "headMojibakeCount": 1,
+    "bodyHtmlMojibakeCount": 5,
+    "totalMojibakeCountIncludingHead": 6,
+    "matches": [
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 10,
+        "context": "ets/identity/favicon.svg\"> <title>Refund Policy â€” Promota</title> <script src=\"theme-boot.js\"></script> <link re"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 52,
+        "context": "l verification stands. No refund of \"lost\" points â€” points are only awarded for checked results.</li> <li>Fr"
+      },
+      {
+        "match": "â‚¦",
+        "codePoints": "U+00E2 U+201A U+00A6",
+        "line": 70,
+        "context": "n requires KYC Tier 2 + age verification, minimum â‚¦1,000 balance.</li> <li>Redemptions are batched per sched"
+      },
+      {
+        "match": "â€",
+        "codePoints": "U+00E2 U+20AC",
+        "line": 83,
+        "context": "erified account.</li> <li>Fraud reserve â€” not applicable to promoter points balance.</li> </ul> "
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 136,
+        "context": "> <a href=\"terms.html\">Terms of Service</a> Â· <a href=\"privacy.html\">Privacy Policy</a> Â· <a href=\"refund.html\">"
+      },
+      {
+        "match": "Â·",
+        "codePoints": "U+00C2 U+00B7",
+        "line": 136,
+        "context": "</a> Â· <a href=\"privacy.html\">Privacy Policy</a> Â· <a href=\"refund.html\">Refund Policy</a> </nav> </footer> <"
+      }
+    ]
+  }
+}

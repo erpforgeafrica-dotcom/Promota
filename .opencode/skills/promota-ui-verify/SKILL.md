@@ -27,23 +27,22 @@ Invoke-WebRequest -Uri "<base>/healthz" -UseBasicParsing | Select-Object -Expand
 Invoke-WebRequest -Uri "<base>/readyz"  -UseBasicParsing | Select-Object -ExpandProperty Content
 ```
 
-`/healthz` has a frozen shape â€” `{ ok, config, auth, providers }` â€” because
-`railway.json` uses it as the healthcheck path and `api/server.smoke.mjs`
-asserts it. If the shape differs, the deployed artifact is not the code you
-think it is. The body must contain booleans and counts, never a variable
-value.
+`/healthz` has a frozen shape — `{ ok, config, auth, providers }` — because
+`scripts/verifyLive.mjs` and `api/server.smoke.mjs` assert it. If the shape
+differs, the deployed artifact is not the code you think it is. The body must
+contain booleans and counts, never a variable value.
 
 `/readyz` is the stricter one: `checks.migrations.ok` is true only when the
 maximum applied migration version equals the number of migration files the
 repo ships. `reason: "database is at migration N, repo ships M"` means the
-deploy is ahead of the database â€” fix that before calling it ready.
+deploy is ahead of the database — fix that before calling it ready.
 
-## Level 3 â€” the live feature check
+## Level 3 — the live feature check
 
 ### The tool
 
-Use the `playwright` MCP server (configured in `.opencode/opencode.json`) to
-drive a real browser against the deployed URL. It gives an accessibility
+Use Playwright (the MCP server or a local browser session) to drive a real
+browser against the deployed URL. It gives an accessibility
 snapshot of the page rather than a screenshot, which is what you want for
 checking roles, labels and focus order.
 
@@ -51,13 +50,16 @@ The repo's own script covers the lead-capture surface end to end and is the
 canonical proof:
 
 ```powershell
-node scripts/verifyLive.mjs https://web-production-045b1.up.railway.app
+node scripts/verifyLive.mjs https://promota.click
 ```
 
-It loads the deployed site, reads the runtime `/config.js` the container
-actually serves (not the local `.env`), compares it with the Supabase
-project, submits a real visitor sign-up, confirms the row and its outbox
-event exist, and cleans both up.
+It loads the deployed site, checks the security headers and runtime assets,
+reads the runtime `/config.js` the server actually serves (not the local
+`.env`), and compares it with the Supabase project. When
+`SUPABASE_SECRET_KEY` or `SUPABASE_SERVICE_ROLE_KEY` is present it also
+submits a real visitor sign-up, confirms the lead row via the admin API and
+deletes it; without an admin key it prints `SKIP` and writes nothing, so
+the write probe is `UNVERIFIED`, never reported as passed.
 
 ### The manual path, when the script does not cover your change
 
@@ -69,7 +71,7 @@ describe intent; record what the page did.
    feature. A blank page with a 200 is a failure.
 2. **The runtime config is present.** In the page context, `window.PROMOTA`
    must exist and carry `SUPABASE_URL` and `SUPABASE_ANON_KEY`. It must
-   carry the **publishable** key and nothing else â€” if a secret key is
+   carry the **publishable** key and nothing else — if a secret key is
    visible in the page source or the network tab, that is a CRITICAL
    finding, stop and report it.
 3. **The theme and layout hold.** The theme switch works, the page is
@@ -78,15 +80,15 @@ describe intent; record what the page did.
 4. **A session can be established.** Sign in through the OTP flow
    (`POST /api/auth/otp/request` then `POST /api/auth/otp/verify`). Confirm
    the token is issued, the profile loads, and that the profile's `state` is
-   honoured â€” a suspended account must be refused immediately.
+   honoured — a suspended account must be refused immediately.
 5. **One real feature path completes.** Pick the path the change touched:
    - **Task board**: the list loads, a task can be claimed, and a
      submission with a proof URL is accepted. The response must show the
-     proof verdict, and the points must NOT have been awarded yet â€” points
+     proof verdict, and the points must NOT have been awarded yet — points
      follow approval, never submission.
    - **Redemption**: the balance shown matches what the server reports (not
      a client-side number), a data redemption is accepted, and the response
-     says `state: 'requested'` â€” not `fulfilled`. Fulfilment is the
+     says `state: 'requested'` — not `fulfilled`. Fulfilment is the
      worker's job and requires a provider confirmation.
    - **Admin queue**: a submitted task appears, and approving it moves the
      state once, with the points moving through the SQL function.
@@ -106,7 +108,7 @@ verify.
 - A redemption that shows "success" while the response said `state:
   'requested'`.
 - A page that only works when the API is reachable from the laptop and not
-  from the deployed origin â€” the `connect-src 'self' https://*.supabase.co`
+  from the deployed origin — the `connect-src 'self' https://*.supabase.co`
   rule in `server.mjs` is the thing to check.
 
 ## Accessibility spot checks on the live page
@@ -126,11 +128,11 @@ still break things a static check misses:
 ## What you report
 
 ```
-LIVE UI VERIFICATION â€” <surface> â€” <date> â€” <base url>
+LIVE UI VERIFICATION — <surface> — <date> — <base url>
 
 | # | Step | Action | Observed result | Evidence |
 |---|---|---|---|---|
-| 1 | Page loads | GET / | 200, title "â€¦", main heading present | screenshot |
+| 1 | Page loads | GET / | 200, title "…", main heading present | screenshot |
 | 2 | Runtime config | read window.PROMOTA | SUPABASE_URL + publishable key present, no secret | console output |
 | 3 | Session | OTP request + verify | token issued, profile loaded, state honoured | response body |
 | 4 | <feature path> | <action> | <observed> | <screenshot / body> |
@@ -144,8 +146,8 @@ verify the session. If you did not redeem, you did not verify redemption.
 
 ## Related
 
-- `.opencode/skills/promota-release/SKILL.md` â€” step 7, the live check in the
+- `.opencode/skills/promota-release/SKILL.md` — step 7, the live check in the
   release sequence
-- `.opencode/agent/promota-frontend-engineer.md` â€” the CSP and accessibility
+- `.opencode/agent/promota-frontend-engineer.md` — the CSP and accessibility
   constraints this verifies
-- `.opencode/agent/promota-devops-engineer.md` â€” `/healthz` and `/readyz`
+- `.opencode/agent/promota-devops-engineer.md` — `/healthz` and `/readyz`

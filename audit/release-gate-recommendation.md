@@ -123,7 +123,7 @@ This repository satisfies the lead-capture-only pilot conditions insufficiently:
 
 ### Long-term (per feature demand)
 1. Decide whether "full marketplace" is required. If YES, implement 0001_core schema + backend routes. If NO, update documentation to clearly state scope limits.
-2. Add rate limiting (Railway Edge Functions or Supabase Edge Functions).
+2. Add rate limiting (an edge function or Supabase Edge Functions).
 3. Add observability/metrics.
 
 ---
@@ -144,6 +144,6 @@ Unless you authorize setting this as CONDITIONAL GO for a lead-capture-only pilo
 
 **Report Author:** TEAM C — Adversarial Red Team
 **Methodology:** File tree scan, git backtracing, client-side test execution, code inspection
-**Limitations:** Cannot execute live database, Railway, or Supabase CLI; DB tests TIMEOUT in PGlite environment; BANNED commands enforced per Protocol.
+**Limitations:** Cannot execute live database, former host, or Supabase CLI; DB tests TIMEOUT in PGlite environment; BANNED commands enforced per Protocol.
 
 **Next Deliverable:** If owner confirms, Team D will provide independent verification signs following this gate recommendation.

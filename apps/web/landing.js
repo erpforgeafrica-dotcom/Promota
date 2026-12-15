@@ -54,6 +54,7 @@
   var pendingPhone = '';
   var pendingPinId = '';
   var busy = false;
+  var lastFocus = null;
 
   /* Capture a same-origin return destination so signing in from a gated page
      (admin, business, dashboard) sends the user back there instead of always
@@ -81,10 +82,14 @@
     if (otpStep) otpStep.hidden = true;
     if (backBtn) backBtn.hidden = true;
     if (submitBtn) submitBtn.textContent = mode === 'login' ? 'Send code' : 'Create free account';
-    if (otpInput) otpInput.value = '';
+    /* A hidden required input inside an active form blocks submit with
+       "An invalid form control is not focusable". Disable the step that is
+       not on screen so constraint validation only ever sees the visible one. */
+    if (phoneInput) phoneInput.disabled = false;
+    if (otpInput) { otpInput.disabled = true; otpInput.value = ''; }
     pendingPinId = '';
     say('');
-    if (phoneInput) phoneInput.focus();
+    if (phoneInput && modal && !modal.hidden) phoneInput.focus();
   }
 
   function showOtpStep(network) {
@@ -92,6 +97,8 @@
     if (otpStep) otpStep.hidden = false;
     if (backBtn) backBtn.hidden = false;
     if (submitBtn) submitBtn.textContent = 'Verify code';
+    if (phoneInput) phoneInput.disabled = true;
+    if (otpInput) otpInput.disabled = false;
     if (otpHint) otpHint.textContent = 'Code sent to ' + pendingPhone +
       (network ? ' (' + network + ')' : '') + '. It expires quickly.';
     say('');
@@ -100,23 +107,53 @@
 
   function openModal(requestedMode) {
     if (!authModal) return;
+    lastFocus = document.activeElement;
     mode = requestedMode === 'signup' ? 'signup' : 'login';
     if (modalTitle) modalTitle.textContent = mode === 'signup' ? 'Sign up' : 'Sign in';
     if (modalSubtitle) modalSubtitle.textContent = mode === 'signup'
       ? 'Create your account with your phone number'
       : 'Enter your phone number to continue';
     authForm.reset();
-    showPhoneStep();
+    busy = false;
+    if (submitBtn) submitBtn.disabled = false;
     modal.hidden = false;
-    if (phoneInput) phoneInput.focus();
+    showPhoneStep();
   }
-  function closeModalFn() { if (modal) modal.hidden = true; }
+  function closeModalFn() {
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    busy = false;
+    if (submitBtn) submitBtn.disabled = false;
+    if (lastFocus && typeof lastFocus.focus === 'function') {
+      try { lastFocus.focus(); } catch (e) { /* element gone */ }
+    }
+    lastFocus = null;
+  }
+
+  function focusableInModal() {
+    if (!modalContent) return [];
+    return Array.prototype.slice.call(modalContent.querySelectorAll(
+      'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+    )).filter(function (el) { return !el.hidden && el.getClientRects().length > 0; });
+  }
 
   if (authModal) {
     if (closeModalBtn) closeModalBtn.addEventListener('click', closeModalFn);
     modal.addEventListener('click', function (e) { if (e.target === modal) closeModalFn(); });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !modal.hidden) closeModalFn();
+      if (!modal || modal.hidden) return;
+      if (e.key === 'Escape') { e.preventDefault(); closeModalFn(); return; }
+      if (e.key !== 'Tab') return;
+      var items = focusableInModal();
+      if (!items.length) { e.preventDefault(); return; }
+      var first = items[0];
+      var last = items[items.length - 1];
+      var inside = modalContent && modalContent.contains(document.activeElement);
+      if (e.shiftKey) {
+        if (!inside || document.activeElement === first) { e.preventDefault(); last.focus(); }
+      } else if (!inside || document.activeElement === last) {
+        e.preventDefault(); first.focus();
+      }
     });
     if (backBtn) backBtn.addEventListener('click', showPhoneStep);
   }
@@ -224,6 +261,13 @@
       if (e.target && e.target.tagName === 'A') {
         mobileMenu.classList.remove('open');
         menuBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+        mobileMenu.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.focus();
       }
     });
   }

@@ -1,0 +1,225 @@
+- link "Skip to content":
+  - /url: "#main"
+- navigation "Primary":
+  - link "Promota home":
+    - /url: /
+    - text: Promota
+  - button "Menu" [expanded]
+  - link "Features":
+    - /url: "#features"
+  - link "How It Works":
+    - /url: "#how-it-works"
+  - link "Pricing":
+    - /url: "#pricing"
+  - link "FAQ":
+    - /url: "#faq"
+  - link "Business console":
+    - /url: /business.html
+  - link "Blog":
+    - /url: /blog.html
+  - button "Toggle light and dark theme" [pressed]: Theme
+  - button "Login"
+  - button "Signup"
+- main:
+  - paragraph: Verified brand-promotion work
+  - heading "Promote real brands. Get paid in data or cash." [level=1]
+  - paragraph: Promota is where Nigerian creators take verified promotion tasks from brands they rate â€” and earn MTN, Glo or Airtel bundles or naira for work that passes checking.
+  - button "Create free account"
+  - link "See how it works":
+    - /url: "#how-it-works"
+  - list:
+    - listitem:
+      - strong: Proof, then payment
+      - text: Submit the screenshot or link a task asks for. A checker confirms the work before your wallet moves.
+    - listitem:
+      - strong: Data bundles that work today
+      - text: Redeem MTN, Glo or Airtel data any time, or bank naira once you reach Level 2.
+    - listitem:
+      - strong: Referrals that raise your level
+      - text: Your invite code links friends to your account. Verified referrals unlock better tasks and rates.
+  - heading "What Promota does" [level=2]
+  - paragraph: "Everything below runs on one rule: brands fund the work, promoters do the work, and only verified results get paid."
+  - heading "Verified Task Marketplace" [level=3]
+  - paragraph: Brands publish promotion tasks with explicit proof rules â€” a status update, a post, a share. You pick what fits your audience, complete it, and submit the evidence the brief demands.
+  - heading "Smart Analytics" [level=3]
+  - paragraph: One dashboard for completion rate, approval times, rejection reasons and earnings history. Filter by brand, network or reward type to see which tasks are worth your time.
+  - heading "Data & Cash Rewards" [level=3]
+  - paragraph: Approved tasks credit your wallet instantly. Redeem MTN, Glo or Airtel bundles whenever you like, or cash out to your bank from Level 2 after KYC â€” every redemption shows its status.
+  - heading "Referral Levels" [level=3]
+  - paragraph: Every account carries an invite code. When a referral verifies their phone and completes a first task, you both climb referral levels that unlock higher-paying tasks and better reward rates.
+  - heading "Dispute Resolution" [level=3]
+  - paragraph: Rejected a task you actually completed? Open a dispute from your dashboard. A human reviewer checks your proof against the task rules, and the decision is written to your audit trail.
+  - heading "Campaign Escrow" [level=3]
+  - paragraph: Businesses fund a campaign escrow before a single task goes live. Promoters are paid only from that escrow, so approved work never waits on an invoice and budgets never drift.
+  - heading "How it works" [level=2]
+  - paragraph: Four steps from phone number to data bundle.
+  - list:
+    - listitem:
+      - heading "Sign up and verify your phone" [level=3]
+      - paragraph: Create an account with your Nigerian number and confirm the OTP sent by SMS or WhatsApp. Verification unlocks the task board and your invite code.
+    - listitem:
+      - heading "Browse and take tasks" [level=3]
+      - paragraph: Filter live campaigns by reward type â€” data or cash â€” network, and difficulty. Read each task's proof rules carefully before you take it; they define what gets approved.
+    - listitem:
+      - heading "Submit your proof" [level=3]
+      - paragraph: Upload the screenshot or link the brief asks for. Automated checks plus a human reviewer confirm the work matches the brand's rules, usually within a day.
+    - listitem:
+      - heading "Earn data or cash" [level=3]
+      - paragraph: Approved tasks drop into your wallet. Redeem mobile data any time, or request a bank payout once you reach Level 2 and complete KYC.
+  - heading "For businesses" [level=2]
+  - paragraph: Fund a campaign once, define the task and its proof, and pay only for results that pass verification.
+  - list:
+    - listitem:
+      - strong: Escrow-backed budgets
+      - text: Tasks only go live against money already deposited, so approved work never waits on an invoice.
+    - listitem:
+      - strong: Proof rules you set
+      - text: Specify the exact evidence â€” a screenshot, a public link, a WhatsApp status â€” before promoters start.
+    - listitem:
+      - strong: Live submission tracking
+      - text: Watch approvals, rejections and dispute outcomes as they happen, per task and per promoter.
+    - listitem:
+      - strong: Fraud checks built in
+      - text: Duplicate screenshots, stale posts and recycled submissions are flagged before they spend your budget.
+  - heading "Built for Nigerian distribution" [level=3]
+  - paragraph: Reward promoters in MTN, Glo or Airtel data bundles â€” useful to anyone with a phone, bank account or not. Target Lagos, Abuja and Port Harcourt, or run nationwide, and every paid post carries a disclosure tag.
+  - paragraph:
+    - link "Plan a campaign":
+      - /url: /contact.html
+  - paragraph:
+    - link "Open the business console":
+      - /url: /business.html
+  - paragraph: The console is where a business sends its details for review and, once an admin has verified them, creates a campaign and funds its escrow.
+  - heading "Pricing" [level=2]
+  - paragraph: Promoters never pay to use Promota. Businesses fund campaigns in Naira â€” rewards and platform included.
+  - heading "Free" [level=3]
+  - paragraph: For promoters
+  - paragraph: â‚¦0/month
+  - list:
+    - listitem: Full verified task board
+    - listitem: Data-bundle rewards on MTN, Glo and Airtel
+    - listitem: Cash redemption from Level 2
+    - listitem: Invite code and referral levels
+    - listitem: Dispute window on rejected tasks
+  - button "Start free"
+  - heading "Business Starter" [level=3]
+  - paragraph: Single campaign
+  - paragraph: â‚¦25,000/campaign
+  - list:
+    - listitem: Escrow-funded campaign setup
+    - listitem: Up to 200 verified tasks
+    - listitem: Custom proof rules per task
+    - listitem: Live submission dashboard
+    - listitem: Email support during the campaign
+  - button "Launch a campaign"
+  - heading "Business Pro" [level=3]
+  - paragraph: Running brands
+  - paragraph: â‚¦75,000/month
+  - list:
+    - listitem: Everything in Starter
+    - listitem: Unlimited concurrent campaigns
+    - listitem: Priority review queue for submissions
+    - listitem: Exportable analytics and promoter breakdowns
+    - listitem: Dedicated support contact
+  - button "Talk to sales"
+  - paragraph: Prices in Naira and exclude the reward budget, which you set and fund in escrow per campaign.
+  - heading "Early promoter feedback" [level=2]
+  - paragraph: Sample attributions from the pilot â€” first names and cities only, no earnings claims.
+  - paragraph: The proof rules were clear, so my first task was approved the same evening and the data landed on my line straight after.
+  - paragraph: Chidi Â· Content creator Â· Lagos
+  - paragraph: I can see every submission, why something was rejected, and what the brand actually wanted. That clarity is rare.
+  - paragraph: Amaka Â· Campus promoter Â· Abuja
+  - paragraph: My invite code brought in three classmates. Watching our levels climb while they verified their numbers felt fair.
+  - paragraph: Tunde Â· Part-time promoter Â· Ibadan
+  - heading "Frequently asked questions" [level=2]
+  - button "What is Promota?"
+  - button "How do I earn?"
+  - button "When do I get paid?"
+  - button "Is there a fee?"
+  - button "How do referrals work?"
+  - button "Is Promota available outside Nigeria?"
+  - heading "From the blog" [level=2]
+  - paragraph: Guides for promoters and campaign playbooks for brands.
+  - link "Guides How proof verification checks your work What reviewers look at, what gets rejected, and how to submit evidence that passes the first time.":
+    - /url: /blog.html
+    - paragraph: Guides
+    - heading "How proof verification checks your work" [level=3]
+    - paragraph: What reviewers look at, what gets rejected, and how to submit evidence that passes the first time.
+  - 'link "Promoters Data bundles vs. cash: choosing your reward When data is the smarter payout, when cash unlocks, and how KYC levels change your options."':
+    - /url: /blog.html
+    - paragraph: Promoters
+    - 'heading "Data bundles vs. cash: choosing your reward" [level=3]'
+    - paragraph: When data is the smarter payout, when cash unlocks, and how KYC levels change your options.
+  - link "Business Running your first escrow campaign Setting a budget, writing proof rules promoters can actually follow, and reading your approval rates.":
+    - /url: /blog.html
+    - paragraph: Business
+    - heading "Running your first escrow campaign" [level=3]
+    - paragraph: Setting a budget, writing proof rules promoters can actually follow, and reading your approval rates.
+  - paragraph:
+    - text: First posts publish soon on
+    - link "the Promota blog":
+      - /url: /blog.html
+    - text: .
+  - heading "Take your first verified task" [level=2]
+  - paragraph: Create a free account, verify your phone, and pick a task that fits your network and schedule.
+  - button "Get started free"
+  - paragraph: No subscription for promoters. No credit card required.
+- contentinfo:
+  - link "Promota home":
+    - /url: /
+    - text: Promota
+  - paragraph: Verified brand promotion for Nigerian creators and businesses. Paid in data and cash.
+  - heading "Product" [level=2]
+  - list:
+    - listitem:
+      - link "Features":
+        - /url: "#features"
+    - listitem:
+      - link "How It Works":
+        - /url: "#how-it-works"
+    - listitem:
+      - link "Pricing":
+        - /url: "#pricing"
+    - listitem:
+      - link "FAQ":
+        - /url: "#faq"
+    - listitem:
+      - link "Business console":
+        - /url: /business.html
+  - heading "Company" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about.html
+    - listitem:
+      - link "Blog":
+        - /url: /blog.html
+    - listitem:
+      - link "Contact":
+        - /url: /contact.html
+    - listitem:
+      - link "Reviewer queue":
+        - /url: /approval-queue.html
+  - heading "Legal" [level=2]
+  - list:
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy.html
+    - listitem:
+      - link "Terms":
+        - /url: /terms.html
+    - listitem:
+      - link "Refund":
+        - /url: /refund.html
+  - paragraph: Â© 2026 Promota. All rights reserved. Earnings depend on verified task outcomes and are not guaranteed.
+- dialog "Sign in":
+  - button "Close dialog": Close
+  - heading "Sign in" [level=3]
+  - paragraph: Enter your phone number to continue
+  - text: Phone number
+  - textbox "Phone number":
+    - /placeholder: 0803 000 0000
+  - paragraph: No password. We send a one-time code by SMS.
+  - status
+  - button "Send code"
+  - button "Change number"

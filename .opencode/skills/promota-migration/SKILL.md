@@ -5,7 +5,7 @@ metadata:
   project: promota
 ---
 
-The procedure for changing the Promota schema (`C:\Users\Mickado\Documents\GitHub\erpforgeafrica-dotcom\Promota\db\migrations`).
+The procedure for changing the Promota schema (`C:\ErpForgeAfrica\Active-Projects\Promota\db\migrations`).
 The schema is where Promota's business rules live; a migration is therefore a
 product change, not plumbing.
 
@@ -34,7 +34,7 @@ A fix is always a new file with the next unused number.
 3. **Confirm the naming.** `NNNN_snake_case_name.sql`, four digits, matched by
    the loader in `scripts/migrations.mjs`. `api/readyz.mjs` counts files with
    `/^\d{4}_.*\.sql$/` and compares that count with the maximum applied
-   version â€” a non-contiguous or misnamed file breaks the readiness check.
+   version — a non-contiguous or misnamed file breaks the readiness check.
 
 ## The shape of a good migration
 
@@ -63,7 +63,7 @@ Then, for each statement:
   5-argument `redeem_points` first, because with both present a 5-argument
   call is ambiguous and the function is "not unique".
 - **Commented where the reason is not obvious.** Match the density of the
-  existing files â€” they explain the defect, not the syntax.
+  existing files — they explain the defect, not the syntax.
 
 ## The privilege checklist
 
@@ -194,12 +194,12 @@ this itself:
 GET /readyz -> { ready, checks: { migrations: { ok, repo: N, applied: N } } }
 ```
 
-If `applied` is behind `repo`, the deploy is not ready â€” the image is newer
+If `applied` is behind `repo`, the deploy is not ready — the image is newer
 than the database. Fix the database first; the code waits.
 
 ## Related
 
-- `.opencode/skills/promota-money-flow/SKILL.md` â€” the money path this
+- `.opencode/skills/promota-money-flow/SKILL.md` — the money path this
   migration must not break
-- `.opencode/agent/promota-db-engineer.md` â€” the role that owns these files
-- `.opencode/skills/promota-release/SKILL.md` â€” step 3 of the release
+- `.opencode/agent/promota-db-engineer.md` — the role that owns these files
+- `.opencode/skills/promota-release/SKILL.md` — step 3 of the release

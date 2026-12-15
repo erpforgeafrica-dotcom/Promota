@@ -846,7 +846,7 @@ const mapOwnerRow = (o) => ({
   submittedAt: o.updated_at ?? o.created_at,
 });
 
-/** GET /api/admin/campaign/owners?state= � owner verification queue. */
+/** GET /api/admin/campaign/owners?state= — owner verification queue. */
 export async function listCampaignOwners(req) {
   const gate = await requireAdmin(req, ['admin', 'owner', 'support']);
   if (gate.error) return gate.error;
@@ -934,7 +934,7 @@ export async function fundCampaign(req, params) {
 }
 
 /**
- * POST /api/admin/campaigns/:id/confirm � review ? live.
+ * POST /api/admin/campaigns/:id/confirm — review → live.
  * The database still guards the launch: an unfunded campaign cannot go live
  * (409 with the SQL's own message surfaces in escrow failure).
  */
@@ -989,7 +989,7 @@ export async function confirmCampaign(req, params) {
 
 /* ------------------------------------------------------------- kyc tiers */
 
-/** GET /api/admin/kyc � payout-KYC submission queue (no raw identifiers). */
+/** GET /api/admin/kyc — payout-KYC submission queue (no raw identifiers). */
 export async function listKycProfiles(req) {
   const gate = await requireAdmin(req, ['admin', 'owner', 'support']);
   if (gate.error) return gate.error;
@@ -1048,7 +1048,7 @@ export async function verifyKycTier(req, params) {
 
 /* ------------------------------------------------------------ evidence */
 
-/** GET /api/admin/tasks/:id/proofs � the in-app authentication evidence. */
+/** GET /api/admin/tasks/:id/proofs — the in-app authentication evidence. */
 export async function taskProofs(req, params) {
   const gate = await requireAdmin(req, ['admin', 'owner', 'support']);
   if (gate.error) return gate.error;
@@ -1076,7 +1076,7 @@ export async function taskProofs(req, params) {
 /* ------------------------------------------------------------- plugins */
 
 /**
- * GET /api/admin/plugins � REAL plugin inventory: live probes per provider,
+ * GET /api/admin/plugins — REAL plugin inventory: live probes per provider,
  * config presence, and the live SMS balance. No staged "all green" answer.
  */
 export async function pluginsProbe(req) {

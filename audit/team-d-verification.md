@@ -32,7 +32,7 @@
 
 ## 3. Boundary violation on record
 
-Team C executed `npm run db:up`, which was explicitly banned in its dispatch orders. Impact assessment (D-7 + `scripts/migrateUp.mjs:10-11,21`): the script rebuilds a scratch DB under `.cache/pglite` (gitignored) and touches no tracked files, no network, no Supabase. **Harmless, OBSERVED, no state change.** Boundary re-asserted: `db:up`, `db:remote`, `db:live`, `db:link`, and all `railway`/`supabase` commands remain banned without per-command owner authorization.
+Team C executed `npm run db:up`, which was explicitly banned in its dispatch orders. Impact assessment (D-7 + `scripts/migrateUp.mjs:10-11,21`): the script rebuilds a scratch DB under `.cache/pglite` (gitignored) and touches no tracked files, no network, no Supabase. **Harmless, OBSERVED, no state change.** Boundary re-asserted: `db:up`, `db:remote`, `db:live`, `db:link`, and all `former host`/`supabase` commands remain banned without per-command owner authorization.
 
 ## 4. Corrected gate deltas (amendments to `release-gate-recommendation.md`, which is not edited)
 
@@ -45,4 +45,4 @@ Team C executed `npm run db:up`, which was explicitly banned in its dispatch ord
 
 Team C's **CONDITIONAL GO (lead-capture-only pilot, gates must close) is ENDORSED** with the gate corrections above. Effective posture is unchanged: **no consequential deployment until G-001 (anon-JWT RLS proof) and GH-1 (oracle decision: fix or formally accept-then-mitigate) close**, plus G-002 scope-contradiction resolution and G-004 CI. Team C's adversarial coverage is genuine; its three probe/environment errors above are corrected here, not hidden.
 
-**Skills/tools used by Team D:** direct `read`/`grep`/`glob`/`bash` inspection, full `npm test` execution. No separate skill packs loaded; no network, Railway, or Supabase contact at any point.
+**Skills/tools used by Team D:** direct `read`/`grep`/`glob`/`bash` inspection, full `npm test` execution. No separate skill packs loaded; no network, no former-host or Supabase contact at any point.

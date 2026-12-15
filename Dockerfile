@@ -1,7 +1,7 @@
 # OwoWorks web - minimal runtime image.
 # Only the static site and the config-injecting server are copied in; no npm
 # install is needed because the server uses Node built-ins only. Runtime config
-# comes from environment variables (see railway.json / service variables).
+# comes from environment variables (see docs/DEPLOY-HOSTINGER.md).
 FROM node:22-alpine AS runtime
 
 WORKDIR /app

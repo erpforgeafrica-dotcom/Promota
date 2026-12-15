@@ -5,7 +5,7 @@
 **HEAD:** `93d7dd3` (deploy: terminal states + verified Hostinger state)
 **Remote:** `https://github.com/erpforgeafrica-dotcom/Promota.git`
 **Deployed domain:** `https://promota.click` (Hostinger managed Node.js, Node 22, entry `server.mjs`)
-**Parallel production target:** Railway `web-production-045b1.up.railway.app` (fallback)
+**Parallel production target:** the former host `<retired-host>` (fallback)
 **Audit date:** 2026-10-25
 **Auditor:** Senior Forensic Software Auditor — promota-forensic-auditor agent
 **Method:** Verified-Evidence-First paradigm. Every claim backed by a command actually run, cited by file:line. Labels: OBSERVED / TESTED / INFERRED / UNKNOWN.

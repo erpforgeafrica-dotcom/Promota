@@ -45,6 +45,7 @@ const TYPES = {
   '.webp': 'image/webp',
   '.ico': 'image/x-icon',
   '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
 };
 
 const CACHEABLE = new Set(['.png', '.webp', '.svg', '.ico']);
@@ -55,7 +56,7 @@ const RATE_MAX = Number(process.env.RATE_LIMIT_PER_MIN || 60);
 const rateBuckets = new Map();
 
 function clientIp(req) {
-  // Behind Railway (and any reverse proxy) the client-supplied headers are
+  // Behind the Hostinger reverse proxy (and any reverse proxy) the client-supplied headers are
   // untrusted: x-real-ip and the FIRST x-forwarded-for entry are both
   // attacker-controlled, so switching them rotated the rate-limit bucket and
   // defeated the only global limiter. TRUST_PROXY_HOPS (default 1) says how
@@ -146,6 +147,7 @@ const SECURITY_HEADERS = {
   'x-content-type-options': 'nosniff',
   'referrer-policy': 'no-referrer',
   'x-frame-options': 'DENY',
+  'strict-transport-security': 'max-age=31536000; includeSubDomains',
   'content-security-policy': CSP,
   'permissions-policy': 'geolocation=(), camera=(), microphone=()',
 };

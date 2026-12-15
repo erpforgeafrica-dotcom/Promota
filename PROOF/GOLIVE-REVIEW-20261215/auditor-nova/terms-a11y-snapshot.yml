@@ -1,0 +1,106 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "Promota home":
+    - /url: /
+    - text: Promota Nigeria pilot
+  - button "Menu"
+- main:
+  - heading "Terms of Service" [level=1]
+  - paragraph: "Effective date: 2026-10-08 | Last updated: 2026-10-08"
+  - heading "1. Overview" [level=2]
+  - paragraph: Promota ("we", "us", "our") operates a task-based rewards platform for Nigerians. Users complete verifiable tasks, earn points, and redeem points for mobile data bundles and cash. These Terms govern your access to and use of our website and services.
+  - paragraph: By accessing or using Promota, you agree to be bound by these Terms. If you disagree with any part, you may not use our services.
+  - heading "2. Definitions" [level=2]
+  - term: Promoter
+  - definition: A registered Nigerian individual who completes tasks on Promota to earn points.
+  - term: Task
+  - definition: A verifiable action (social, verification, referral) with a defined point value.
+  - term: Points
+  - definition: Non-monetary credits earned by completing tasks. Points have no cash value until redeemed per these Terms.
+  - term: Level
+  - definition: Progression tier based on points and referral requirements. Higher levels unlock better tasks and cash redemption.
+  - term: Checked Result
+  - definition: A task outcome verified by automated checks and/or human review.
+  - heading "3. Eligibility" [level=2]
+  - list:
+    - listitem: Must be a natural person, 18 years or older.
+    - listitem: Must be resident in Nigeria.
+    - listitem: Must verify phone number via SMS/WhatsApp OTP.
+    - listitem: One identity per person. Duplicate accounts are prohibited.
+    - listitem: No follower requirements. No social media account linking required.
+  - heading "4. How Promoters Earn" [level=2]
+  - list:
+    - listitem: Browse available tasks. Each task shows its point value upfront.
+    - listitem: Complete the task as instructed (disclosed content, brand-content post, verified-purchase review, or referral).
+    - listitem: Task outcome is verified (automated + human review sample).
+    - listitem: Points are added to your balance upon verification.
+    - listitem: Redeem points for mobile data bundles (MTN/Glo/Airtel) from Level 1.
+    - listitem: Cash redemption unlocks at Level 4+ with KYC Tier 2 + age verification, minimum â‚¦1,000 balance, batched payouts.
+  - heading "5. Level Progression & Referrals" [level=2]
+  - list:
+    - listitem: "Levels 1â€“3: Progress by earning points through tasks."
+    - listitem: "Level 4+: Requires both points AND minimum active referrals to advance."
+    - listitem: Referrals earn you referral points when invitees join and complete tasks.
+    - listitem: Referral points boost level progression â€” especially critical after Level 3.
+    - listitem: Referrals never earn cash directly. No joining fee, no payment for recruiting, no income promises. Ever.
+  - heading "6. Anti-MLM / Anti-Pyramid Commitment" [level=2]
+  - list:
+    - listitem: No joining fee. No payment for recruiting. No income promises. Ever.
+    - listitem: Referrals earn points only. Zero cash for referrals.
+    - listitem: All rewards come from verifiable task completion, not recruitment.
+  - heading "7. Data Rewards" [level=2]
+  - list:
+    - listitem: Available from Level 1.
+    - listitem: MTN, Glo, Airtel bundles delivered to your own verified number via licensed aggregator.
+    - listitem: Instant delivery after task verification (48â€“72 hour hold).
+  - heading "8. Cash Rewards" [level=2]
+  - list:
+    - listitem: Unlocks at Level 4+.
+    - listitem: Requires KYC Tier 2 + age verification.
+    - listitem: Minimum â‚¦1,000 balance for payout.
+    - listitem: Batched payouts via Flutterwave (or approved provider).
+  - heading "9. Disputes" [level=2]
+  - list:
+    - listitem: Promoters may raise disputes on task verification outcomes within 7 days.
+    - listitem: "Disputes follow a 72-hour SLA: open â†’ under review â†’ upheld/rejected/withdrawn/expired."
+    - listitem: Resolution requires a named reviewer. Decisions are final.
+  - heading "10. Intellectual Property" [level=2]
+  - paragraph: All Promota branding, code, and content are our property. Promoters retain rights to their own content but grant us a license to display it for task verification.
+  - heading "11. Limitation of Liability" [level=2]
+  - paragraph: Promota is provided "as is". We do not guarantee specific earnings, task availability, or outcomes. Our liability is limited to the extent permitted by Nigerian law.
+  - heading "12. Termination" [level=2]
+  - paragraph: We may suspend or terminate accounts for fraud, policy violations, or platform abuse. Verified fraud results in clawback of redeemed rewards.
+  - heading "13. Governing Law" [level=2]
+  - paragraph: These Terms are governed by the laws of the Federal Republic of Nigeria.
+  - heading "14. Creator Delivery Policy" [level=2]
+  - paragraph: Promota sells disclosed content, brand-content posts and honest reviews of products the creator actually received. It does not sell likes, comments, follows, subscribes, views, channel joins or shared-link reposts, because those are prohibited engagement on the platforms we serve.
+  - list:
+    - listitem: Every paid post carries the campaign disclosure tag and, where the platform provides one, the branded-content toggle.
+    - listitem: Each task carries a unique attribution code. Creators must never post one shared link in bulk.
+    - listitem: A review is paid for the review, never for a positive rating. Payment is never conditioned on sentiment.
+    - listitem: Promota never asks for platform passwords, never automates actions and never scrapes private data.
+    - listitem: A task that breaks these rules is refused by the platform database. Work already accepted under an earlier version is still paid.
+  - heading "15. Contact" [level=2]
+  - paragraph:
+    - text: Questions? Contact us at
+    - link "legal@promota.ng":
+      - /url: mailto:legal@promota.ng
+    - text: .
+- contentinfo:
+  - heading "Promota" [level=2]
+  - paragraph: Naija promotes the world. Money that works as hard as you do.
+  - heading "Status" [level=2]
+  - paragraph: Pilot build. Not yet open. No payment is processed on this site.
+  - heading "Policy" [level=2]
+  - paragraph: Every paid post carries a disclosure tag. No fake likes, follows or views are bought or sold.
+  - paragraph: Promota is a pilot project. Earnings depend on checked outcomes and are not guaranteed.
+  - navigation:
+    - link "Terms of Service":
+      - /url: terms.html
+    - text: Â·
+    - link "Privacy Policy":
+      - /url: privacy.html
+    - text: Â·
+    - link "Refund Policy":
+      - /url: refund.html

@@ -1,0 +1,265 @@
+{
+  "startedAt": "2026-12-15T11:49:16.865Z",
+  "base": "https://promota.click",
+  "environment": {
+    "browser": "Chrome via playwright-core 1.66.0-alpha-2026-11-18",
+    "headless": true,
+    "viewport": "390x844",
+    "dpr": 2,
+    "isMobile": true,
+    "hasTouch": true,
+    "colorScheme": "light",
+    "locale": "en-NG",
+    "profile": "fresh temp profile (isolated from MCP server tabs)"
+  },
+  "pages": {
+    "landing": {
+      "route": "/",
+      "httpStatus": 200,
+      "finalUrl": "https://promota.click/",
+      "title": "Promota â€” Earn from Verified Brand Promotion",
+      "viewport": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "dpr": 2,
+        "clientW": 390,
+        "scrollW": 390,
+        "bodyScrollW": 390,
+        "scrollH": 10206,
+        "overflow": false,
+        "overflowPx": 0
+      },
+      "h1Count": 1,
+      "h1": "Promote real brands. Get paid in data or cash.",
+      "bodyTextLength": 6647,
+      "robots": null,
+      "ogTitle": "Promota â€” Earn from Verified Brand Promotion",
+      "titleMojibakeCount": 1,
+      "ogTitleMojibakeCount": 1,
+      "bodyMojibakeCount": 23,
+      "headMojibakeCount": 2,
+      "smallTapCount": 19,
+      "tinyTapCount": 13,
+      "unnamedDomControls": 0,
+      "axEmptyNamedInteractive": 0,
+      "contrastFailures": 0,
+      "contrastSampled": 149,
+      "snapshot": {
+        "saved": "landing-a11y-snapshot.yml",
+        "length": 10394,
+        "lines": 199
+      }
+    },
+    "blog": {
+      "route": "/blog.html",
+      "httpStatus": 200,
+      "finalUrl": "https://promota.click/blog.html",
+      "title": "Promota Blog â€” Guides for Promoters and Nigerian Brands",
+      "viewport": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "dpr": 2,
+        "clientW": 390,
+        "scrollW": 390,
+        "bodyScrollW": 390,
+        "scrollH": 14216,
+        "overflow": false,
+        "overflowPx": 0
+      },
+      "h1Count": 1,
+      "h1": "Blog",
+      "bodyTextLength": 14226,
+      "robots": null,
+      "ogTitle": "Promota Blog â€” Guides for Promoters and Nigerian Brands",
+      "titleMojibakeCount": 1,
+      "ogTitleMojibakeCount": 1,
+      "bodyMojibakeCount": 52,
+      "headMojibakeCount": 2,
+      "smallTapCount": 13,
+      "tinyTapCount": 10,
+      "unnamedDomControls": 0,
+      "axEmptyNamedInteractive": 0,
+      "contrastFailures": 0,
+      "contrastSampled": 162,
+      "snapshot": {
+        "saved": "blog-a11y-snapshot.yml",
+        "length": 20448,
+        "lines": 248
+      }
+    },
+    "terms": {
+      "route": "/terms.html",
+      "httpStatus": 200,
+      "finalUrl": "https://promota.click/terms.html",
+      "title": "Terms of Service â€” Promota",
+      "viewport": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "dpr": 2,
+        "clientW": 390,
+        "scrollW": 390,
+        "bodyScrollW": 390,
+        "scrollH": 4666,
+        "overflow": false,
+        "overflowPx": 0
+      },
+      "h1Count": 1,
+      "h1": "Terms of Service",
+      "bodyTextLength": 4964,
+      "robots": "noindex,nofollow",
+      "ogTitle": null,
+      "titleMojibakeCount": 1,
+      "ogTitleMojibakeCount": 0,
+      "bodyMojibakeCount": 7,
+      "headMojibakeCount": 2,
+      "smallTapCount": 5,
+      "tinyTapCount": 3,
+      "unnamedDomControls": 0,
+      "axEmptyNamedInteractive": 0,
+      "contrastFailures": 0,
+      "contrastSampled": 85,
+      "snapshot": {
+        "saved": "terms-a11y-snapshot.yml",
+        "length": 6715,
+        "lines": 106
+      }
+    },
+    "about": {
+      "route": "/about.html",
+      "httpStatus": 200,
+      "finalUrl": "https://promota.click/about.html",
+      "title": "About â€” Promota",
+      "viewport": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "dpr": 2,
+        "clientW": 390,
+        "scrollW": 390,
+        "bodyScrollW": 390,
+        "scrollH": 1625,
+        "overflow": false,
+        "overflowPx": 0
+      },
+      "h1Count": 1,
+      "h1": "About Promota",
+      "bodyTextLength": 1185,
+      "robots": null,
+      "ogTitle": null,
+      "titleMojibakeCount": 1,
+      "ogTitleMojibakeCount": 0,
+      "bodyMojibakeCount": 7,
+      "headMojibakeCount": 1,
+      "smallTapCount": 9,
+      "tinyTapCount": 7,
+      "unnamedDomControls": 0,
+      "axEmptyNamedInteractive": 0,
+      "contrastFailures": 0,
+      "contrastSampled": 27,
+      "snapshot": {
+        "saved": "about-a11y-snapshot.yml",
+        "length": 1992,
+        "lines": 47
+      }
+    },
+    "privacy": {
+      "route": "/privacy.html",
+      "httpStatus": 200,
+      "finalUrl": "https://promota.click/privacy.html",
+      "title": "Privacy Policy â€” Promota",
+      "viewport": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "dpr": 2,
+        "clientW": 390,
+        "scrollW": 390,
+        "bodyScrollW": 390,
+        "scrollH": 4200,
+        "overflow": false,
+        "overflowPx": 0
+      },
+      "h1Count": 1,
+      "h1": "Privacy Policy",
+      "bodyTextLength": 4490,
+      "robots": "noindex,nofollow",
+      "ogTitle": null,
+      "titleMojibakeCount": 1,
+      "ogTitleMojibakeCount": 0,
+      "bodyMojibakeCount": 5,
+      "headMojibakeCount": 1,
+      "smallTapCount": 7,
+      "tinyTapCount": 5,
+      "unnamedDomControls": 0,
+      "axEmptyNamedInteractive": 0,
+      "contrastFailures": 0,
+      "contrastSampled": 109,
+      "snapshot": {
+        "saved": "privacy-a11y-snapshot.yml",
+        "length": 7034,
+        "lines": 151
+      }
+    },
+    "refund": {
+      "route": "/refund.html",
+      "httpStatus": 200,
+      "finalUrl": "https://promota.click/refund.html",
+      "title": "Refund Policy â€” Promota",
+      "viewport": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "dpr": 2,
+        "clientW": 390,
+        "scrollW": 390,
+        "bodyScrollW": 390,
+        "scrollH": 2800,
+        "overflow": false,
+        "overflowPx": 0
+      },
+      "h1Count": 1,
+      "h1": "Refund Policy",
+      "bodyTextLength": 2944,
+      "robots": "noindex,nofollow",
+      "ogTitle": null,
+      "titleMojibakeCount": 1,
+      "ogTitleMojibakeCount": 0,
+      "bodyMojibakeCount": 5,
+      "headMojibakeCount": 1,
+      "smallTapCount": 7,
+      "tinyTapCount": 5,
+      "unnamedDomControls": 0,
+      "axEmptyNamedInteractive": 0,
+      "contrastFailures": 0,
+      "contrastSampled": 55,
+      "snapshot": {
+        "saved": "refund-a11y-snapshot.yml",
+        "length": 4297,
+        "lines": 78
+      }
+    }
+  },
+  "apiCalls": [],
+  "consoleErrors": [
+    {
+      "page": "landing",
+      "text": "An invalid form control with name='otp' is not focusable."
+    },
+    {
+      "page": "landing",
+      "text": "An invalid form control with name='otp' is not focusable."
+    },
+    {
+      "page": "terms",
+      "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-D+7dnuFDr5coEinrvgULSLZidEVxuF0uQaGLi7Fkxwc='), or a nonce ('nonce-...') is required to enable inline execution. Note that hashes do not apply to eve"
+    },
+    {
+      "page": "privacy",
+      "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-D+7dnuFDr5coEinrvgULSLZidEVxuF0uQaGLi7Fkxwc='), or a nonce ('nonce-...') is required to enable inline execution. Note that hashes do not apply to eve"
+    },
+    {
+      "page": "refund",
+      "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-D+7dnuFDr5coEinrvgULSLZidEVxuF0uQaGLi7Fkxwc='), or a nonce ('nonce-...') is required to enable inline execution. Note that hashes do not apply to eve"
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "finishedAt": "2026-12-15T11:49:41.989Z"
+}

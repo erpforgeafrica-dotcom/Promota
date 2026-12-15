@@ -1,0 +1,78 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "Promota home":
+    - /url: /
+    - text: Promota Nigeria pilot
+  - button "Menu"
+- main:
+  - heading "Refund Policy" [level=1]
+  - paragraph: "Effective date: 2026-10-08 | Last updated: 2026-10-08"
+  - heading "1. Task Verification Disputes" [level=2]
+  - list:
+    - listitem: Promoters may raise disputes on task verification outcomes within 7 days of the verification decision.
+    - listitem: "Disputes follow the lifecycle: open â†’ under review â†’ upheld/rejected/withdrawn/expired."
+    - listitem: If upheld, the task points are awarded per the original task terms.
+    - listitem: If rejected, the original verification stands. No refund of "lost" points â€” points are only awarded for checked results.
+    - listitem: Fraudulent submissions result in clawback of any redeemed rewards and account suspension.
+  - heading "2. Data Bundle Fulfillment Issues" [level=2]
+  - list:
+    - listitem: Data bundles (MTN/Glo/Airtel/9mobile) are fulfilled via a licensed aggregator.
+    - listitem: If a bundle fails to deliver due to aggregator error, we will retry once automatically.
+    - listitem: If retry fails, the points are re-credited to your balance for re-fulfillment or cash conversion (if KYC Tier 2 + age verified).
+    - listitem: "Network detection errors: if we detect the wrong network, contact support within 48 hours for correction."
+  - heading "3. Cash Redemption Issues" [level=2]
+  - list:
+    - listitem: Cash redemption requires KYC Tier 2 + age verification, minimum â‚¦1,000 balance.
+    - listitem: Redemptions are batched per schedule (settings.payout.batch_size).
+    - listitem: If a payout fails due to provider error (bank/OPay/Kuda/PalmPay), we retry per the idempotency key.
+    - listitem: Failed redemptions after retries are held in your wallet. Contact support for manual resolution.
+  - heading "4. Non-Refundable Items" [level=2]
+  - list:
+    - listitem: Verified and rewarded task completions (points awarded).
+    - listitem: Data bundles successfully delivered to the verified number.
+    - listitem: Cash redemptions successfully settled to the verified account.
+    - listitem: Fraud reserve â€” not applicable to promoter points balance.
+  - heading "5. Points Balance" [level=2]
+  - list:
+    - listitem: Points have no cash value and cannot be refunded as cash.
+    - listitem: Points can only be redeemed per the Terms of Service (data bundles, cash at eligible levels).
+    - listitem: Account termination results in forfeiture of unredeemed points.
+  - heading "6. Refund Request Process" [level=2]
+  - list:
+    - listitem:
+      - text: Email
+      - link "refunds@promota.ng":
+        - /url: mailto:refunds@promota.ng
+      - text: "with: task ID / redemption ID, reason, details."
+    - listitem: We acknowledge within 24 hours and investigate within 5 business days.
+    - listitem: Approved resolutions are processed per the original reward type (points re-credit, data re-delivery, cash re-attempt).
+    - listitem: Disputed decisions may be escalated per the dispute resolution process.
+  - heading "7. Regulatory Compliance" [level=2]
+  - paragraph: This policy complies with the Federal Competition and Consumer Protection Act (FCCPA) 2018 and NDPA 2023. Nigerian consumer rights are respected in full.
+  - heading "8. Contact" [level=2]
+  - paragraph:
+    - text: "Refund inquiries:"
+    - link "refunds@promota.ng":
+      - /url: mailto:refunds@promota.ng
+  - paragraph:
+    - text: "General support:"
+    - link "support@promota.ng":
+      - /url: mailto:support@promota.ng
+- contentinfo:
+  - heading "Promota" [level=2]
+  - paragraph: Naija promotes the world. Money that works as hard as you do.
+  - heading "Status" [level=2]
+  - paragraph: Pilot build. Not yet open. No payment is processed on this site.
+  - heading "Policy" [level=2]
+  - paragraph: Every paid post carries a disclosure tag. No fake likes, follows or views are bought or sold.
+  - paragraph: Promota is a pilot project. Earnings depend on checked outcomes and are not guaranteed.
+  - navigation:
+    - link "Terms of Service":
+      - /url: terms.html
+    - text: Â·
+    - link "Privacy Policy":
+      - /url: privacy.html
+    - text: Â·
+    - link "Refund Policy":
+      - /url: refund.html

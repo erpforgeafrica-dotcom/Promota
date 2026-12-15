@@ -1,0 +1,73 @@
+{
+  "before": {
+    "theme": "light",
+    "bodyBg": "rgb(244, 247, 242)",
+    "btnFound": true,
+    "btnRect": {
+      "x": 305,
+      "y": 17,
+      "w": 63,
+      "h": 35
+    },
+    "btnAriaExpanded": "false",
+    "btnAriaControls": "mobileMenu",
+    "menuFound": true,
+    "menuDisplay": "none",
+    "menuLinks": [
+      {
+        "text": "Home",
+        "href": "/",
+        "h": 0
+      },
+      {
+        "text": "Privacy Policy",
+        "href": "/privacy.html",
+        "h": 0
+      },
+      {
+        "text": "Refund Policy",
+        "href": "/refund.html",
+        "h": 0
+      }
+    ]
+  },
+  "afterClick": {
+    "btnAriaExpanded": "true",
+    "menuClass": "mobile-menu open",
+    "menuDisplay": "flex",
+    "menuRect": {
+      "x": 0,
+      "y": 68,
+      "w": 390,
+      "h": 229
+    },
+    "menuVisibleLinks": [
+      {
+        "text": "Home",
+        "href": "/",
+        "w": 346,
+        "h": 51
+      },
+      {
+        "text": "Privacy Policy",
+        "href": "/privacy.html",
+        "w": 346,
+        "h": 51
+      },
+      {
+        "text": "Refund Policy",
+        "href": "/refund.html",
+        "w": 346,
+        "h": 51
+      }
+    ],
+    "activeEl": "menuBtn",
+    "scrollW": 390,
+    "clientW": 390
+  },
+  "afterEscape": {
+    "btnAriaExpanded": "false",
+    "menuDisplay": "none",
+    "activeEl": "menuBtn"
+  }
+}

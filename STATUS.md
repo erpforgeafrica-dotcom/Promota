@@ -1,8 +1,29 @@
 # STATUS.md — verified state of the Promota repo
 
-**Date:** 2026-11-09 (production data-plane flip update; earlier sections keep their original dates).
+**Date:** 2026-12-15 (post-go-live remediation; earlier sections keep their original dates).
 **Rule:** nothing below is claimed without a passing check. Items that
 cannot be proven here are marked UNVERIFIED with their proof venue, never passed.
+
+## Latest verified state (2026-12-15)
+
+- **Local gate:** `npm test` EXIT 0; `npm run site` **227 PASS / 0 FAIL**;
+  `node scripts/checkImage.mjs` **7 PASS / 0 FAIL**; `audit:ui` 5/0;
+  `audit:dom` 2/0.
+- **Live production:** `https://promota.click` returns 200; `/readyz` reports
+  `{ready:true, migrations:{repo:20, applied:20}}`; `/healthz` reports
+  config/auth/Supabase/Flutterwave/data configured.
+- **Sign-in client bug:** reproduced from the live site and fixed in
+  `apps/web/index.html` + `landing.js` (`novalidate`, OTP starts disabled,
+  correct step toggling, focus trap, Escape, restored focus). The fix is
+  verified in a local real-browser run that issued
+  `POST /api/auth/otp/request`; live re-verification follows the deploy.
+- **Still blocked:** Nigeria OTP delivery (`termii ... Country Inactive`, 502),
+  Hostinger edge 403 for Googlebot/Bingbot, GitHub Actions billing lock, and
+  owner-approved live money smokes. See `audit/GOLIVE-READINESS-20261215.md`
+  and `README.md` for the exact owner actions.
+- **Deploy:** `scripts/deploy-hostinger.mjs` requires the owner-machine token
+  file; Hostinger also auto-builds pushes to `main`. A build is not a release
+  until the live checks in `.opencode/skills/promota-release/SKILL.md` pass.
 
 ## Where this code comes from
 
@@ -16,7 +37,7 @@ as Promota and optimises the web surface; it does not re-prove the database.
 
 | Claim | Evidence |
 |---|---|
-| All seven migrations execute on real PostgreSQL | `node scripts/migrateUp.mjs` — 7 APPLIED (incl. 0007 oracle fix) |
+| All 20 production migrations execute on real PostgreSQL | `node scripts/migrateUp.mjs` — 21 APPLIED including the local auth stub; production ledger 20/20 |
 | Core ledger invariants hold | `node db/ledger.test.mjs` — 56 PASS / 0 FAIL / 2 UNVERIFIED |
 | Lead capture + `submit_lead` hold | `node db/leads.test.mjs` — 41 PASS / 0 FAIL / 1 UNVERIFIED |
 | Abuse controls hold for every DB role | honeypot + consent freshness in trigger AND RLS |
@@ -28,7 +49,8 @@ as Promota and optimises the web surface; it does not re-prove the database.
 | Legal pages exist | `apps/web/terms.html`, `privacy.html`, `refund.html` |
 
 Proof bundles: `PROOF/C1-lead-backend-live/` and `PROOF/C2-live-api-proof/` (manifests +
-raw command output + artifact hashes), plus `PROOF/C3-railway-live/` for the deployment.
+raw command output + artifact hashes), plus the archived deployment proof bundles under
+`PROOF/`.
 
 ## Live Supabase project (connected and proven over HTTPS)
 
@@ -48,24 +70,25 @@ raw command output + artifact hashes), plus `PROOF/C3-railway-live/` for the dep
   exist. Every test row and account is deleted afterwards (204/204/200).
 - Oracle fix `0007` verified: duplicate phone returns identical `{ok, referral_code, position, referred}` — no membership leak.
 
-## Live deployment (Railway)
+## Live deployment (Hostinger — promota.click)
 
-- Account `Engr.emmamickado@gmail.com`, workspace `m1ckad0's Projects` (confirmed by a live
-  `railway whoami` on 2026-10-03). The earlier `sabistack.acad@gmail.com` workspace is on a
-  trial that has hit its provision cap (2/2 projects, 5 services), so it could not host this app.
-- Project `owoworks` (`60ac6fc7-c53d-4150-b419-5ca790e35a96`), service `web`, environment
-  `production`; domain **https://web-production-045b1.up.railway.app**.
-- Built from `Dockerfile` (node:22-alpine, **no npm install** — the server uses Node built-ins
-  only) configured by `railway.json`. The server injects `window.PROMOTA` at runtime from the
-  `SUPABASE_URL` / `SUPABASE_ANON_KEY` service variables, so no key is baked into the image or
-  committed. Missing variables make the site report "not connected" instead of faking success.
+- Hosting: Hostinger managed Node.js, account `u515553672`, domain
+  **https://promota.click**; procedure in `docs/DEPLOY-HOSTINGER.md`, script
+  `scripts/deploy-hostinger.mjs` (build settings: Node 22, `app_type: other`,
+  entry `server.mjs`, git source `erpforgeafrica-dotcom/Promota@main`).
+- Runtime config (`window.PROMOTA` in `/config.js`) is injected from the
+  Hostinger build env set by `deploy-hostinger.mjs` from the gitignored local
+  `.env` allow-list, so no key is baked into the repo or committed. Missing
+  variables make the site report "not connected" instead of faking success.
 - Strict CSP (`script-src 'self'`, `connect-src 'self' https://*.supabase.co`,
-  `frame-ancestors 'none'`), `nosniff`, frame-deny, `referrer-policy: no-referrer`.
-- Rate limiting on `/config.js` and `/healthz` endpoints (30 req/min/IP).
-- `node scripts/verifyLive.mjs https://web-production-045b1.up.railway.app` —
-  **PASS 19 / FAIL 0 — DEPLOY VERIFY: ALL HOLD** (static assets, runtime config matches the
-  Supabase project, and a real visitor sign-up lands in the DB then is cleaned up).
-  Evidence: `PROOF/C3-railway-live/`.
+  `frame-ancestors 'none'`), HSTS, `nosniff`, frame-deny,
+  `referrer-policy: no-referrer`; `/robots.txt` + `/sitemap.xml` cover the
+  public pages.
+- `node scripts/verifyLive.mjs https://promota.click` — static assets, headers,
+  runtime config matches production project `zaewhjzdoyaxsfjjxwqd`; the write
+  probe (real visitor sign-up confirmed and deleted) runs only when an admin
+  key is present. See the dated verification section below and `PROOF/` for
+  raw output.
 
 ## Closed live findings
 
@@ -94,13 +117,15 @@ raw command output + artifact hashes), plus `PROOF/C3-railway-live/` for the dep
 1. Trademark + CAC + domain clearance for "Promota" (web prior-art done; legal clearance NOT done).
 2. ~~`gh auth login` → create `erpforgeafrica-dotcom/owoworks` remote → push.~~ **DONE** — remote
    `erpforgeafrica-dotcom/Promota`, `main` pushed and verified on GitHub (HEAD `f9ecdd2`).
-3. ~~Railway target account + deploy.~~ **DONE** — deployed to `Engr.emmamickado@gmail.com` /
-   `m1ckad0's Projects` after the `sabistack.acad` trial hit its provision cap. Live URL verified
-   (`PROOF/C3-railway-live/`).
+3. ~~Live deployment target + deploy.~~ **DONE** — live on Hostinger at
+   `https://promota.click` (account `u515553672`); procedure
+   `docs/DEPLOY-HOSTINGER.md`, script `scripts/deploy-hostinger.mjs`.
 4. Registered entity name/jurisdiction + PII-storage decision.
 5. `BULKSMS_API_TOKEN` for the SMS/OTP path (the provider switched to BulkSMS
    Nigeria on 2026-11-09). Termii's key stays only for carrier lookup and as an
-   env-selectable fallback.
+   env-selectable fallback. **2026-12-15:** Termii is still the active provider
+   and Nigeria returns `Country Inactive` (502); activate the country or supply
+   BulkSMS, then prove a real OTP round trip.
 6. ~~Reset the live Postgres password so `npm run db:remote` can apply `0018`–`0020`.~~
    **RESOLVED 2026-11-09, differently:** production was flipped to Supabase project
    `zaewhjzdoyaxsfjjxwqd`, which carries migrations `0001`–`0020` (applied through the
@@ -108,6 +133,15 @@ raw command output + artifact hashes), plus `PROOF/C3-railway-live/` for the dep
    `/readyz` now reports `migrations {repo:20, applied:20}` and the promotion routes answer
    401 instead of 500. Evidence: `PROOF/D1-zaew-dataplane-flip/`. No DB password is needed
    by the runtime (PostgREST) or by future DDL (Management API path).
+7. **Hostinger search-bot rule:** Googlebot/Bingbot receive HTTP 403 from the
+   `hcdn` edge; allow verified search crawlers in Hostinger.
+8. **GitHub Actions billing:** jobs are not started because the account is
+   billing-locked; resolve billing/plan before CI can gate a release.
+9. **Live money smokes:** Flutterwave merchant KYC plus one owner-approved real
+   funding/payout/bundle transaction per path, reconciled in the ledger/outbox.
+10. **Hostinger API token:** the local deploy script needs the owner-machine
+    token file (`C:\Users\pc\HOSTINGER API KEY.txt` or `HOSTINGER_KEY_FILE`);
+    never commit or print it.
 
 ## Identity export verification
 
@@ -126,9 +160,9 @@ the API (`api/business.mjs`, `api/routes.mjs`) and both consoles.
 
 | Claim | Evidence |
 |---|---|
-| Policy gate holds locally | `node db/policy.test.mjs` � 35 PASS / 0 FAIL |
-| Existing suites still hold | `npm test` chain � ledger 56/0, leads 41/0, points 59/0, redemption 13/0, views 17/0, api 90/0, providers 34/0 + 21/0, phone 17/0, lead 24/0, image 7/0 |
-| Site integrity | `node scripts/checkSite.mjs` � 187 PASS / 0 FAIL (the 3 `?next=` false positives are fixed) |
+| Policy gate holds locally | `node db/policy.test.mjs` — 35 PASS / 0 FAIL |
+| Existing suites still hold | `npm test` chain — ledger 56/0, leads 41/0, points 59/0, redemption 13/0, views 17/0, api 90/0, providers 34/0 + 21/0, phone 17/0, lead 24/0, image 7/0 |
+| Site integrity | `node scripts/checkSite.mjs` — 187 PASS / 0 FAIL (the 3 `?next=` false positives are fixed) |
 | Live Supabase | **APPLIED 2026-11-09** — production project `zaewhjzdoyaxsfjjxwqd` carries `0001`–`0020` (ledger 20/20); `/readyz` = `ready:true, migrations {repo:20, applied:20}`. Was NOT APPLIED on `ykyvmgdruterzrmltquz` (ledger max 17) — that is why the flip happened. |
 | Hostinger | **REDEPLOYED 2026-11-04** — builds on `b8e41a5` completed; `/`, `/healthz` and `/admin.html` return 200 and an owner session verifies against `/api/me` and `/api/admin/stats`. |
 

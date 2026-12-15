@@ -1,0 +1,519 @@
+{
+  "url": "https://promota.click/refund.html",
+  "theme": "light",
+  "lang": "en-NG",
+  "title": "Refund Policy â€” Promota",
+  "charset": "UTF-8",
+  "viewport": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "dpr": 2,
+    "clientW": 390,
+    "scrollW": 390,
+    "bodyScrollW": 390,
+    "scrollH": 2800,
+    "overflow": false,
+    "overflowPx": 0
+  },
+  "meta": {
+    "robots": "noindex,nofollow",
+    "ogTitle": null,
+    "ogDescription": null,
+    "description": "Promota Refund Policy. Task verification disputes, data bundle issues, cash redemption issues, non-refundable items, refund request process, FCCPA/NDPA compliant.",
+    "viewport": "width=device-width, initial-scale=1"
+  },
+  "headings": [
+    {
+      "tag": "H1",
+      "id": "",
+      "text": "Refund Policy"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "1. Task Verification Disputes"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "2. Data Bundle Fulfillment Issues"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "3. Cash Redemption Issues"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "4. Non-Refundable Items"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "5. Points Balance"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "6. Refund Request Process"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "7. Regulatory Compliance"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "8. Contact"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "PROMOTA"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "STATUS"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "POLICY"
+    }
+  ],
+  "h1Count": 1,
+  "bodyTextLength": 2944,
+  "bodyTextStart": "Skip to content\nPromota\nNIGERIA PILOT\nMenu\nRefund Policy\n\nEffective date: 2026-10-08 | Last updated: 2026-10-08\n\n1. Task Verification Disputes\nPromoters may raise disputes on task verification outcomes within 7 days of the verification decision.\nDisputes follow the lifecycle: open â†’ under review â",
+  "titleMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 14,
+      "context": "Refund Policy â€” Promota"
+    }
+  ],
+  "ogTitleMojibake": [],
+  "metaDescriptionMojibake": [],
+  "bodyMojibakeCount": 5,
+  "bodyMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 480,
+      "context": "ification stands. No refund of \"lost\" points â€” points are only awarded for checked results. Fraudulent submission"
+    },
+    {
+      "match": "â‚¦",
+      "codePoints": "U+00E2 U+201A U+00A6",
+      "index": 1145,
+      "context": "uires KYC Tier 2 + age verification, minimum â‚¦1,000 balance. Redemptions are batched per schedule (settings.payou"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 1645,
+      "context": "ttled to the verified account. Fraud reserve â€” not applicable to promoter points balance. 5. Points Balance Point"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 2910,
+      "context": "es and are not guaranteed. Terms of Service Â· Privacy Policy Â· Refund Policy"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 2928,
+      "context": "ranteed. Terms of Service Â· Privacy Policy Â· Refund Policy"
+    }
+  ],
+  "headMojibakeCount": 1,
+  "bodyHtmlMojibakeCount": 5,
+  "interactiveCount": 9,
+  "unnamedDomControls": [],
+  "smallTapCount": 7,
+  "tinyTapCount": 5,
+  "smallTapTargets": [
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Promota home",
+      "w": 132.7,
+      "h": 40.4,
+      "x": 22,
+      "y": 14,
+      "inViewport": true,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "menuBtn",
+      "type": "button",
+      "role": "",
+      "name": "Menu",
+      "w": 63.4,
+      "h": 35,
+      "x": 305,
+      "y": 17,
+      "inViewport": true,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "refunds@promota.ng",
+      "w": 151.5,
+      "h": 21,
+      "x": 82,
+      "y": 1729,
+      "inViewport": false,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "refunds@promota.ng",
+      "w": 151.5,
+      "h": 21,
+      "x": 122,
+      "y": 2167,
+      "inViewport": false,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "support@promota.ng",
+      "w": 153.3,
+      "h": 21,
+      "x": 122,
+      "y": 2209,
+      "inViewport": false,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Terms of Service",
+      "w": 114.2,
+      "h": 21,
+      "x": 22,
+      "y": 2710,
+      "inViewport": false,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Privacy Policy",
+      "w": 94.3,
+      "h": 21,
+      "x": 159,
+      "y": 2710,
+      "inViewport": false,
+      "fontSize": "16px"
+    }
+  ],
+  "inputs": [],
+  "inputsUnlabelledCount": 0,
+  "inputsUnlabelled": [],
+  "images": {
+    "total": 1,
+    "badAltCount": 1,
+    "badAlt": [
+      {
+        "src": "/assets/identity/mark.svg",
+        "alt": "",
+        "missingAltAttr": false
+      }
+    ]
+  },
+  "overflowElements": [],
+  "contrast": {
+    "sampledTextElements": 55,
+    "solidBackgroundFailuresCount": 0,
+    "solidBackgroundFailures": [],
+    "gradientUncertainCount": 0,
+    "gradientUncertain": [],
+    "lowestRatios": [
+      {
+        "el": "p.copy",
+        "text": "Promota is a pilot project. Earnings depend on checked ",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "small",
+        "text": "Nigeria pilot",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 10,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "refunds@promota.ng",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "refunds@promota.ng",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "support@promota.ng",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "h2",
+        "text": "Promota",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 15.2,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "h2",
+        "text": "Status",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 15.2,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "h2",
+        "text": "Policy",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 15.2,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "Terms of Service",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "Privacy Policy",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "Refund Policy",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p",
+        "text": "Naija promotes the world. Money that works as hard as y",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p",
+        "text": "Pilot build. Not yet open. No payment is processed on t",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p",
+        "text": "Every paid post carries a disclosure tag. No fake likes",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a.skip",
+        "text": "Skip to content",
+        "ratio": 14.03,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 700,
+        "color": "rgb(244, 220, 157)",
+        "bg": "rgb(22, 16, 3)",
+        "gradient": false
+      }
+    ]
+  },
+  "focusableSample": [
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Skip to content",
+      "y": 0,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Promota home",
+      "y": 14,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "menuBtn",
+      "text": "Menu",
+      "y": 17,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "refunds@promota.ng",
+      "y": 1729,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "refunds@promota.ng",
+      "y": 2167,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "support@promota.ng",
+      "y": 2209,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Terms of Service",
+      "y": 2710,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Privacy Policy",
+      "y": 2710,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Refund Policy",
+      "y": 2710,
+      "fontSize": "16px"
+    }
+  ],
+  "landmarks": {
+    "main": true,
+    "navCount": 3,
+    "footer": true,
+    "skipLink": true
+  },
+  "httpStatus": 200,
+  "requestedRoute": "/refund.html",
+  "loadedTitle": "Refund Policy â€” Promota",
+  "ax": {
+    "totalAXNodes": 282,
+    "roleCounts": {
+      "RootWebArea": 1,
+      "link": 8,
+      "banner": 1,
+      "main": 1,
+      "contentinfo": 1,
+      "StaticText": 57,
+      "button": 1,
+      "heading": 12,
+      "paragraph": 8,
+      "generic": 9,
+      "navigation": 1,
+      "InlineTextBox": 95,
+      "list": 6,
+      "listitem": 24,
+      "ListMarker": 24
+    },
+    "emptyNamedInteractiveCount": 0,
+    "emptyNamedInteractive": [],
+    "dialogNodes": [],
+    "statusNodes": []
+  }
+}

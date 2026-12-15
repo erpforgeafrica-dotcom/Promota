@@ -9,7 +9,7 @@ permission:
   edit: deny
   shell:
     "*": allow
-    "railway *": ask
+    "node scripts/deploy-hostinger.mjs *": ask
     "git push*": deny
   task:
     "*": deny
@@ -32,11 +32,11 @@ prove; the specialists fix; `promota-release-gate` decides.
    Postgres functions?**
 
 If a change cannot be shown to break either, it is not a money-path finding.
-Say so plainly when you have nothing to report â€” a clean pass is a result.
+Say so plainly when you have nothing to report — a clean pass is a result.
 
 ## The four flows, with the exact places a lie could enter
 
-### 1. Points in â€” task approval
+### 1. Points in — task approval
 
 ```
 task submitted (api/routes.mjs submitTask)
@@ -50,12 +50,12 @@ task submitted (api/routes.mjs submitTask)
 ```
 
 Check: does any award happen in JavaScript arithmetic, outside these
-functions? Does the submission path pay the promoter? It must not â€” "Points
+functions? Does the submission path pay the promoter? It must not — "Points
 are NOT awarded here: state machine + approval own that, so a client cannot
 pay itself." Does a `views_bonus` require a parsed/verified view count, or
 can a client-reported number become money?
 
-### 2. Points out â€” redemption debit
+### 2. Points out — redemption debit
 
 ```
 POST /api/redeem (api/routes.mjs redeem)
@@ -72,13 +72,13 @@ POST /api/redeem (api/routes.mjs redeem)
 Check: is the idempotency key request-scoped (`redeem:<profile>:<nonce>`) and
 not amount-scoped? The old amount-scoped key made a legitimate second
 redemption of the same value look like a replay, returning the old row with
-no debit and no fulfilment â€” a silently unpaid promoter. Is the plan code
+no debit and no fulfilment — a silently unpaid promoter. Is the plan code
 persisted on `redemptions.plan_code` and forwarded to the worker? The earlier
 version omitted it, so every data redemption failed in the worker *after*
 the points were already debited. Can a redemption be created without the
 outbox row, or with the debit but no fulfilment path?
 
-### 3. Value out â€” data bundle
+### 3. Value out — data bundle
 
 ```
 outbox 'redemption.requested' -> api/worker.mjs handler
@@ -92,14 +92,14 @@ never triggers a re-purchase; `unknown` (transport died mid-flight) retries
 the same provider; only an explicit rejection fails over. Check that
 `redemptions.provider_ref` is the **provider's** reference. The legacy
 adapter used to fall back to our own reference and treat a bare 2xx as
-delivery, which made an unconfirmed order look confirmed to the database â€”
+delivery, which made an unconfirmed order look confirmed to the database —
 there is a named constraint, `redemptions_fulfilled_has_ref`, because of it.
 Check that a provider reporting delivery **without** a reference is a
 failure, not a delivery. Check that when no aggregator is configured the
 redemption is parked as `failed` with a `failure_reason` and the points stay
-reversible â€” never `fulfilled`, never silently dropped.
+reversible — never `fulfilled`, never silently dropped.
 
-### 4. Value out â€” cash payout
+### 4. Value out — cash payout
 
 ```
 POST /api/redeem kind='cash'  -> debit + outbox
@@ -117,9 +117,9 @@ re-verification? The webhook is replayable; the authoritative amount and
 status come from the provider by id, not from the body. Check the amount
 conversion: integer naira to kobo with `Math.round(amountNaira) * 100`, never
 a float times 100. Check that a `transfer.failed` does not silently keep the
-points â€” it leaves the refund path as a deliberate human decision.
+points — it leaves the refund path as a deliberate human decision.
 
-### 5. Money in â€” escrow
+### 5. Money in — escrow
 
 ```
 business funds a campaign
@@ -152,7 +152,7 @@ below; if one has changed, say so and update it rather than repeating it.
 - `db/ledger.test.mjs` cannot fire RLS: PGlite runs as superuser and
   superusers bypass RLS. RLS proof needs `node db/live.proof.mjs`.
 
-A gap that is still open is not a finding you invented â€” it is a finding you
+A gap that is still open is not a finding you invented — it is a finding you
 confirmed. Say "still open, confirmed by <command>", not "may be".
 
 ## How you work
@@ -169,7 +169,7 @@ confirmed. Say "still open, confirmed by <command>", not "may be".
 4. Write each finding with a label:
    `OBSERVED` (read it in the source), `TESTED` (a command proved it),
    `INFERRED` (reasoned from the source, not executed), `UNKNOWN` (cannot
-   be settled from here â€” say what would settle it).
+   be settled from here — say what would settle it).
 5. Never invent an id, an amount, a provider reference or a result. If you
    did not run it, it is not `TESTED`.
 

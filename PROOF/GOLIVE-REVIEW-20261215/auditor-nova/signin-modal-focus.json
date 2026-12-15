@@ -1,0 +1,116 @@
+{
+  "modalFocusStart": {
+    "tag": "input",
+    "id": "auth-phone",
+    "text": "0803 000 0000",
+    "inDialog": true,
+    "inMenu": false,
+    "visible": true
+  },
+  "modalTabSteps": [
+    {
+      "tag": "input",
+      "id": "auth-phone",
+      "text": "0803 000 0000",
+      "inDialog": true,
+      "inMenu": false,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "id": "auth-submit",
+      "text": "Send code",
+      "inDialog": true,
+      "inMenu": false,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "id": "auth-back",
+      "text": "Change number",
+      "inDialog": true,
+      "inMenu": false,
+      "visible": true
+    },
+    {
+      "tag": "body",
+      "id": "",
+      "text": "Skip to content Promota Menu Features How It Works Pricing FAQ Busines",
+      "inDialog": false,
+      "inMenu": false,
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Skip to content",
+      "inDialog": false,
+      "inMenu": false,
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Promota home",
+      "inDialog": false,
+      "inMenu": false,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "id": "menu-btn",
+      "text": "Menu",
+      "inDialog": false,
+      "inMenu": false,
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Features",
+      "inDialog": false,
+      "inMenu": true,
+      "visible": true
+    }
+  ],
+  "shiftTab1": {
+    "tag": "button",
+    "id": "close-modal",
+    "text": "Close dialog",
+    "inDialog": true,
+    "inMenu": false,
+    "visible": true
+  },
+  "shiftTab2": {
+    "tag": "a",
+    "id": "",
+    "text": "Refund",
+    "inDialog": false,
+    "inMenu": false,
+    "visible": true
+  },
+  "closedByBtn": {
+    "modalHiddenAttr": true,
+    "modalDisplay": "none",
+    "activeEl": "BODY",
+    "menuStillOpen": true,
+    "menuExpanded": "true",
+    "bodyBg": "rgb(244, 247, 242)"
+  },
+  "reopened": {
+    "modalHidden": false,
+    "phoneValueLength": 0,
+    "activeId": "auth-phone"
+  },
+  "closedByEsc": {
+    "modalHiddenAttr": true,
+    "modalDisplay": "none",
+    "activeEl": "BODY",
+    "menuStillOpen": true
+  },
+  "snapshot": {
+    "saved": "signin-modal-a11y-snapshot.yml",
+    "length": 11116,
+    "lines": 225
+  }
+}

@@ -73,6 +73,8 @@
       gate.hidden = false;
     }
     if (app) app.hidden = true;
+    var so = document.getElementById('signout');
+    if (so) so.hidden = true;
     FB && FB.ready();
   }
 
@@ -109,6 +111,8 @@
       adminLink.addEventListener('click', function () { window.location.href = '/admin.html'; });
     }
     if (window.PromotaKyc && window.PromotaKyc.paint) window.PromotaKyc.paint(me);
+    var signout = document.getElementById('signout');
+    if (signout) signout.hidden = false;
   }
 
   var ACTION_LABEL = {

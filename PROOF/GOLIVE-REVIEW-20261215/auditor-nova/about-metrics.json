@@ -1,0 +1,541 @@
+{
+  "url": "https://promota.click/about.html",
+  "theme": "light",
+  "lang": "en-NG",
+  "title": "About â€” Promota",
+  "charset": "UTF-8",
+  "viewport": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "dpr": 2,
+    "clientW": 390,
+    "scrollW": 390,
+    "bodyScrollW": 390,
+    "scrollH": 1625,
+    "overflow": false,
+    "overflowPx": 0
+  },
+  "meta": {
+    "robots": null,
+    "ogTitle": null,
+    "ogDescription": null,
+    "description": "About Promota: the verified brand-promotion platform for Nigerian creators and businesses, paid in mobile data and cash.",
+    "viewport": "width=device-width, initial-scale=1.0"
+  },
+  "headings": [
+    {
+      "tag": "H1",
+      "id": "",
+      "text": "About Promota"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "Why we exist"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "How we operate"
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "text": "Current status"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "PROMOTA"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "PRODUCT"
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "text": "LEGAL"
+    }
+  ],
+  "h1Count": 1,
+  "bodyTextLength": 1185,
+  "bodyTextStart": "Skip to content\nPromota\nMenu\nAbout Promota\n\nPromota connects Nigerian creators and businesses through verified brand-promotion work â€” paid in mobile data and cash.\n\nWhy we exist\n\nBrands need real people sharing real posts, not bot reach. Creators already promote products they like â€” usually for ",
+  "titleMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 6,
+      "context": "About â€” Promota"
+    }
+  ],
+  "ogTitleMojibake": [],
+  "metaDescriptionMojibake": [],
+  "bodyMojibakeCount": 7,
+  "bodyMojibake": [
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 132,
+      "context": "nesses through verified brand-promotion work â€” paid in mobile data and cash. Why we exist Brands need real peop"
+    },
+    {
+      "match": "â€",
+      "codePoints": "U+00E2 U+20AC",
+      "index": 284,
+      "context": " Creators already promote products they like â€” usually for nothing. Promota sits in the middle: brands fund escro"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 1093,
+      "context": "esses. Paid in data and cash. PRODUCT Home Â· Blog Â· Contact LEGAL Privacy Â· Terms Â· Refund Â© 2026 Promota"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 1101,
+      "context": "aid in data and cash. PRODUCT Home Â· Blog Â· Contact LEGAL Privacy Â· Terms Â· Refund Â© 2026 Promota. All ri"
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 1128,
+      "context": "UCT Home Â· Blog Â· Contact LEGAL Privacy Â· Terms Â· Refund Â© 2026 Promota. All rights reserved."
+    },
+    {
+      "match": "Â·",
+      "codePoints": "U+00C2 U+00B7",
+      "index": 1137,
+      "context": " Â· Blog Â· Contact LEGAL Privacy Â· Terms Â· Refund Â© 2026 Promota. All rights reserved."
+    },
+    {
+      "match": "Â©",
+      "codePoints": "U+00C2 U+00A9",
+      "index": 1148,
+      "context": " Contact LEGAL Privacy Â· Terms Â· Refund Â© 2026 Promota. All rights reserved."
+    }
+  ],
+  "headMojibakeCount": 1,
+  "bodyHtmlMojibakeCount": 7,
+  "interactiveCount": 11,
+  "unnamedDomControls": [],
+  "smallTapCount": 9,
+  "tinyTapCount": 7,
+  "smallTapTargets": [
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Promota home",
+      "w": 105.7,
+      "h": 30,
+      "x": 22,
+      "y": 17,
+      "inViewport": true,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "menu-btn",
+      "type": "button",
+      "role": "",
+      "name": "Menu",
+      "w": 63.4,
+      "h": 35,
+      "x": 305,
+      "y": 14,
+      "inViewport": true,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "the blog",
+      "w": 59.3,
+      "h": 21,
+      "x": 70,
+      "y": 963,
+      "inViewport": false,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Home",
+      "w": 39.5,
+      "h": 20,
+      "x": 22,
+      "y": 1399,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Blog",
+      "w": 29.3,
+      "h": 20,
+      "x": 82,
+      "y": 1399,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Contact",
+      "w": 50.3,
+      "h": 20,
+      "x": 132,
+      "y": 1399,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Privacy",
+      "w": 45.4,
+      "h": 20,
+      "x": 22,
+      "y": 1500,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Terms",
+      "w": 38,
+      "h": 20,
+      "x": 88,
+      "y": 1500,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "type": "",
+      "role": "",
+      "name": "Refund",
+      "w": 46,
+      "h": 20,
+      "x": 147,
+      "y": 1500,
+      "inViewport": false,
+      "fontSize": "14.72px"
+    }
+  ],
+  "inputs": [],
+  "inputsUnlabelledCount": 0,
+  "inputsUnlabelled": [],
+  "images": {
+    "total": 1,
+    "badAltCount": 1,
+    "badAlt": [
+      {
+        "src": "/assets/identity/mark.svg",
+        "alt": "",
+        "missingAltAttr": false
+      }
+    ]
+  },
+  "overflowElements": [],
+  "contrast": {
+    "sampledTextElements": 27,
+    "solidBackgroundFailuresCount": 0,
+    "solidBackgroundFailures": [],
+    "gradientUncertainCount": 0,
+    "gradientUncertain": [],
+    "lowestRatios": [
+      {
+        "el": "p.copy",
+        "text": "Â© 2026 Promota. All rights reserved.",
+        "ratio": 5.67,
+        "threshold": 4.5,
+        "px": 13.12,
+        "weight": 400,
+        "color": "rgb(87, 101, 93)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "span.works",
+        "text": "mota",
+        "ratio": 6.18,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 600,
+        "color": "rgb(4, 106, 65)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "the blog",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": true
+      },
+      {
+        "el": "h2",
+        "text": "Promota",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 15.2,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "h2",
+        "text": "Product",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 15.2,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "Home",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "Blog",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "Contact",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "h2",
+        "text": "Legal",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 15.2,
+        "weight": 600,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "Privacy",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "Terms",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "a",
+        "text": "Refund",
+        "ratio": 6.56,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(109, 85, 24)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p.lede",
+        "text": "Promota connects Nigerian creators and businesses throu",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 16.96,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      },
+      {
+        "el": "p",
+        "text": "Promota runs as a Nigeria-only pilot. Promoters join fr",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 16,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": true
+      },
+      {
+        "el": "p",
+        "text": "Verified brand promotion for Nigerian creators and busi",
+        "ratio": 6.71,
+        "threshold": 4.5,
+        "px": 14.72,
+        "weight": 400,
+        "color": "rgb(77, 90, 81)",
+        "bg": "rgb(244, 247, 242)",
+        "gradient": false
+      }
+    ]
+  },
+  "focusableSample": [
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Skip to content",
+      "y": 0,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Promota home",
+      "y": 17,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "button",
+      "id": "menu-btn",
+      "text": "Menu",
+      "y": 14,
+      "fontSize": "13.3333px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "the blog",
+      "y": 963,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Back to Promota",
+      "y": 1030,
+      "fontSize": "16px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Home",
+      "y": 1399,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Blog",
+      "y": 1399,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Contact",
+      "y": 1399,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Privacy",
+      "y": 1500,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Terms",
+      "y": 1500,
+      "fontSize": "14.72px"
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "text": "Refund",
+      "y": 1500,
+      "fontSize": "14.72px"
+    }
+  ],
+  "landmarks": {
+    "main": true,
+    "navCount": 1,
+    "footer": true,
+    "skipLink": true
+  },
+  "httpStatus": 200,
+  "requestedRoute": "/about.html",
+  "loadedTitle": "About â€” Promota",
+  "ax": {
+    "totalAXNodes": 121,
+    "roleCounts": {
+      "RootWebArea": 1,
+      "link": 10,
+      "navigation": 1,
+      "main": 1,
+      "contentinfo": 1,
+      "StaticText": 30,
+      "button": 1,
+      "heading": 7,
+      "paragraph": 9,
+      "InlineTextBox": 49
+    },
+    "emptyNamedInteractiveCount": 0,
+    "emptyNamedInteractive": [],
+    "dialogNodes": [],
+    "statusNodes": []
+  }
+}

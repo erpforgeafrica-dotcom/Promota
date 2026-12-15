@@ -40,7 +40,7 @@
 |--------|----------|----------|--------------|---------------------|----------------|
 | C1 — Lead Backend Live | `PROOF/C1-lead-backend-live/` | Mysteriously not found in repo scan. | Not specified | Must inspect MANIFEST.md if present. | MISSING |
 | C2 — Live API Proof | `PROOF/C2-live-api-proof/` | supabase live proof output. | Not specified | BANNED from execution (Rule: DO NOT RUN live.proof.mjs). | NOT EXECUTED |
-| C3 — Railway Live | `PROOF/C3-railway-live/` | Railway deployment verification. | Not specified | BANNED from execution. | NOT EXECUTED |
+| C3 — Former-host live (historical) | the removed former-host proof bundle | Former-host deployment verification. | Not specified | BANNED from execution. | NOT EXECUTED |
 | STATUS.md Deployed SHA | `STATUS.md` line 48 | `60ac6fc7-c53d-4150-b419-5ca790e35a96` | NOT MATCHED | This is a separate project/service ID, not repo HEAD. | HISTORICAL CLAIM |
 
 **EVIDENCE INTEGRITY ISSUE:** Proof bundles C1/C2/C3 are time-bounded historical artifacts. They appear within the repo file tree directory but no MANIFEST is read enough to confirm:
@@ -56,12 +56,12 @@
 
 | Environment | Claimed Platform | Claimed Remote | Verified via | Status |
 |-------------|------------------|----------------|--------------|--------|
-| Server name | `Promota` | Railway service `owoworks` | server.mjs comments (lines 3, 5) | CONFIRMED |
-| Domain | `https://web-production-045b1.up.railway.app` | Not checked (BANNED) | BANNED from db:live probing | UNVERIFIED |
+| Server name | `Promota` | the former host's service `owoworks` | server.mjs comments (lines 3, 5) | CONFIRMED |
+| Domain | `https://<retired-host>` | Not checked (BANNED) | BANNED from db:live probing | UNVERIFIED |
 | Deployed SHA | `60ac6fc7-c53d-4150-b419-5ca790e35a96` | Not connected to repo | Not checked | **NOT CURRENT** |
 | Repo Remote | `.../OwoWorks.git` | `.../Promota` (master brief) | git remote -v | **CONTRADICTS** |
 
-**STALE ALERT:** STATUS.md references a Railway service ID (`60ac6fc7-c53d-4150-b419-5ca790e35a96`) that is NOT the repo HEAD SHA. This is a message from a prior deployment environment, not the current repository state. Treating it as current would be incorrect.
+**STALE ALERT:** STATUS.md references a the former host's service ID (`60ac6fc7-c53d-4150-b419-5ca790e35a96`) that is NOT the repo HEAD SHA. This is a message from a prior deployment environment, not the current repository state. Treating it as current would be incorrect.
 
 ---
 
@@ -121,9 +121,9 @@
 | `db:link` | REVIEW FIRST | Writes config | REQUIRES APPROVAL |
 | `db:test` | TIMEOUT | Same as db:up issue | BANNED (timeout) |
 | `npm run site` | TIMEOUT | Server startup issue | BANNED (timeout) |
-| ANY Railway CLI | BANNED | Production state mutation | BANNED |
+| ANY former-host CLI | BANNED | Production state mutation | BANNED |
 | ANY Supabase CLI | BANNED | Production mutation | BANNED |
-| `railway whoami` | BANNED | Production access | BANNED |
+| the former host's CLI identity check | BANNED | Production access | BANNED |
 | `gh auth login` | BANNED | Production mutation | BANNED |
 
 **STALENET:** Because several commands TIMEOUT or are BANNED, we cannot perform complete environment verification. Must document exactly what WAS NOT verified.
@@ -183,10 +183,10 @@
 1. ✗ Live Supabase deployment environment state (BANNED from execution due to `db:live` rate limit)
 2. ✗ RLS policy array verification (BANNED due to live.proof.mjs instruction)
 3. ✗ Full integration test suite execution (DB tests TIMEOUT due to PGlite issue)
-4. ✗ Railway deployment verification (BANNED, and TIMEOUT at site/npm run site)
+4. ✗ Former-host deployment verification (BANNED, and TIMEOUT at site/npm run site)
 5. ✗ C1/C2/C3 proof bundle content (stale, not manifest-checked)
 
 **RISK APPROXIMATION:**
-Because we cannot execute most important verification commands (especially DB/Railway live tests), we CANNOT confidently assert security states or feature completeness. All claims about observability of production deployment are HISTORICAL CLAIMS—unverified.
+Because we cannot execute most important verification commands (especially DB/former host live tests), we CANNOT confidently assert security states or feature completeness. All claims about observability of production deployment are HISTORICAL CLAIMS—unverified.
 
 **Next Step:** Issue release gate recommendation based on what CAN be verified locally (git state, code inspection, test pass/fail) while explicitly marking what CANNOT be verified.

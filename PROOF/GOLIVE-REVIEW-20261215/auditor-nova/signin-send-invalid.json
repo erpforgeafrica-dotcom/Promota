@@ -1,0 +1,28 @@
+{
+  "phoneValueLength": 3,
+  "phoneValid": true,
+  "validationMessagePhone": "",
+  "otpRequired": true,
+  "otpValidityValueMissing": true,
+  "otpValidationMessage": "Please fill out this field.",
+  "formCheckValidity": false,
+  "focusedId": "auth-submit",
+  "activeTag": "BUTTON",
+  "statusText": "",
+  "statusClass": "form-status",
+  "statusRole": "status",
+  "statusAriaLive": null,
+  "statusColor": "rgb(16, 25, 21)",
+  "ariaInvalid": null,
+  "modalHiddenAttr": false,
+  "otpStepHiddenAttr": true,
+  "scrollY": 9847,
+  "bodyBg": "rgb(244, 247, 242)",
+  "apiRequests": [],
+  "consoleErrors": [
+    {
+      "phase": "signin-modal",
+      "text": "An invalid form control with name='otp' is not focusable."
+    }
+  ]
+}

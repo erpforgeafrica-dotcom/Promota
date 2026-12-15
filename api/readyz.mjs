@@ -2,7 +2,7 @@
  * readyz.mjs — readiness probe for deploy safety.
  *
  * /healthz answers "is the process up and what is configured" (its exact
- * shape is frozen: railway.json + api/server.smoke.mjs depend on it).
+ * shape is frozen: scripts/verifyLive.mjs + api/server.smoke.mjs depend on it).
  * ready() answers the stricter question "is this instance ready to serve
  * traffic": Supabase is reachable, the flags table is readable, and the
  * database has every migration the repo ships.

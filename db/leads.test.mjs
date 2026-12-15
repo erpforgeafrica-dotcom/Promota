@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * leads.test.mjs â€” adversarial tests for the lead-capture backend.
+ * leads.test.mjs — adversarial tests for the lead-capture backend.
  *
  * Same discipline as ledger.test.mjs: every case in its own transaction,
  * accepts() commits, rejects() rolls back. RLS anon-insert is UNVERIFIED

@@ -11,7 +11,7 @@
 
 ## What exists already (no new work needed)
 
-- Fully responsive layout, light/dark themes, branded identity set (`apps/web/assets/identity/*`), skip-links and semantic nav — all passable on a phone browser today at the Railway URL.
+- Fully responsive layout, light/dark themes, branded identity set (`apps/web/assets/identity/*`), skip-links and semantic nav — all passable on a phone browser today at https://promota.click.
 - Phone-OTP session flow; dashboard; admin console.
 - **Gaps to close for "installable" status** (phase 1 work): `manifest.webmanifest` (name, icons at 192/512, theme colors matching `theme-boot.js`), a minimal service worker for offline shell/loading screen, and an "Add to Home screen" onboarding nudge.
 
