@@ -6,6 +6,12 @@
 **Repo:** `C:\Users\pc\owoworks` · branch `main` · remote `erpforgeafrica-dotcom/Promota`
 **Baseline:** HEAD `017a37c`, site 187/0, deploy gate NO-GO (repo 18 / live 17), live healthz 200.
 
+> **CORRECTION NOTE (2026-12-24, branch `feat/handover-managed-promotions`) — this document is HISTORICAL / STALE on the points below.**
+> - **Creator revenue share:** the "60/40 creator/Promota split" in this plan is **superseded**. The corrected policy is **30% creator / 70% Promota by default** for original creator content, and **20% creator / 80% Promota only for a disclosed commissioned or co-produced agreement**, enforced in `db/migrations/0025_competitions_creators.sql` and documented in `docs/adr/0002-creator-share-and-anti-mlm.md`.
+> - **Downline / ambassador commissions:** the 100-referral milestone, "downline view/reshare" data rewards and every multi-level commission idea here are **superseded and disabled**. No downline earnings are paid or implemented; legacy ambassador commission rates are neutralised to `0` in `0026_growth_raffles.sql`; referrals are single-level and capped at 20 qualified direct referrals per month (`docs/adr/0002-creator-share-and-anti-mlm.md`).
+> - **Raffle / draws:** no paid tickets. Promotional draws stay disabled (`flags.promotional_draws_enabled = false`) pending legal review.
+> - Current status and evidence: `docs/MANAGED-PROMOTIONS-STATUS.md`. Traceability: `docs/TRACEABILITY-MATRIX.md`.
+
 ---
 
 ## 1. What this plan delivers

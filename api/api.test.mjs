@@ -106,6 +106,7 @@ const routes = await import('../api/routes.mjs');
     'POST /api/redeem',
     'GET /api/referrals',
     'POST /api/webhooks/flutterwave',
+    'GET /api/managed/providers/status',
     'GET /healthz',
     'GET /api/mining/status',
     'GET /api/mining/traces',
@@ -396,6 +397,27 @@ const routes = await import('../api/routes.mjs');
   check('the migration scan found the promotion topics',
     [...emitted].filter(t => t.startsWith('promotion.')).length === 7,
     [...emitted].join(', '));
+}
+
+/* ------------------------------------------ managed provider status route */
+{
+  const statusRoute = routes.routes['GET /api/managed/providers/status'];
+  const unauth = await statusRoute({ headers: {} });
+  check('managed provider status refuses without a session', unauth.status === 401);
+  const promoterToken = session.issue('22222222-2222-2222-2222-222222222222', { role: 'promoter' });
+  const denied = await statusRoute({ headers: { authorization: `Bearer ${promoterToken}` } });
+  check('managed provider status refuses promoter role', denied.status === 403);
+  const adminToken = session.issue('33333333-3333-3333-3333-333333333333', { role: 'admin' });
+  const allowed = await statusRoute({ headers: { authorization: `Bearer ${adminToken}` } });
+  check('managed provider status returns provider readiness to admin', allowed.status === 200
+    && Array.isArray(allowed.body?.providers?.messaging)
+    && Array.isArray(allowed.body?.providers?.rewards)
+    && Array.isArray(allowed.body?.providers?.assistant?.allowedTools), JSON.stringify(allowed));
+  const labelsOk = [...allowed.body.providers.messaging, ...allowed.body.providers.rewards]
+    .every(p => p.label === (p.configured ? 'CONFIGURED' : 'NOT CONFIGURED'));
+  check('provider labels match configured booleans', labelsOk);
+  check('managed provider status never leaks secret values',
+    !/Bearer\s|sk_|FLWSECK|api[_-]?key"?\s*[:=]\s*"[^"]+"/i.test(JSON.stringify(allowed.body)));
 }
 
 console.log(`\n  PASS ${pass}   FAIL ${fail}`);

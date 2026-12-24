@@ -72,9 +72,11 @@ That is the gate. It runs, in order: `apps/web/phone.test.mjs`,
 `scripts/checkImage.mjs`, `db/ledger.test.mjs`, `db/leads.test.mjs`,
 `db/points.test.mjs`, `db/policy.test.mjs`, `db/redemption-integrity.test.mjs`,
 `db/views-evidence.test.mjs`, `db/mutual-promotion.test.mjs`,
-`providers/termii.test.mjs`, `providers/bulksms.test.mjs`,
-`providers/sms.test.mjs`, `providers/dataManager.test.mjs`,
-`providers/payoutCrypto.test.mjs`, `scripts/audit-ui-wiring.mjs`,
+`db/managed-growth.test.mjs`, `providers/termii.test.mjs`,
+`providers/bulksms.test.mjs`, `providers/sms.test.mjs`,
+`providers/dataManager.test.mjs`, `providers/payoutCrypto.test.mjs`,
+`providers/managed-providers.test.mjs`, `prototype/engine.test.mjs`,
+`prototype/ui-contract.test.mjs`, `scripts/audit-ui-wiring.mjs`,
 `scripts/checkDomContract.mjs` - the `db/*` suites run on real PostgreSQL
 via PGlite, the two `scripts/` entries are the static wiring gates. Exit code
 0 means the whole chain passed.
@@ -84,8 +86,10 @@ Other commands that matter:
 | Command | What it proves |
 |---|---|
 | `npm run site` | Page integrity: anchors, assets, SEO basics, theme switch, a11y tokens |
-| `npm run db:test` | The PGlite suites only (ledger, leads, points, policy, redemption-integrity, views-evidence, mutual-promotion) |
+| `npm run db:test` | The PGlite suites only (ledger, leads, points, policy, redemption-integrity, views-evidence, mutual-promotion, managed-growth) |
 | `npm run db:up` | Applies `db/migrations` to a local PGlite database |
+| `npm run prototype` | Local reference prototype at `http://127.0.0.1:8090` (loopback only, DEMO data, no providers) |
+| `npm run prototype:test` | Prototype state-machine + UI contract tests (offline) |
 | `npm run db:remote` | Applies migrations to the live Supabase project |
 | `npm run db:probe` | Live Supabase reachability |
 | `npm run db:live` | `db/live.proof.mjs` — RLS proven over HTTPS with real JWTs |
@@ -143,11 +147,13 @@ providers/         sms.mjs (provider switch), bulksms.mjs (BulkSMS Nigeria —
                    flutterwave.mjs (bank transfers),
                    data.mjs + dataManager.mjs (data-bundle failover matrix),
                    twenty5.mjs, vtung.mjs, payoutCrypto.mjs
-db/migrations/     forward-only 0001..0020 — the place business rules live
+db/migrations/     forward-only 0001..0028 — the place business rules live
+                   (0021-0028: managed promotions layer; see docs/MANAGED-PROMOTIONS-STATUS.md)
 db/*.test.mjs      PGlite suites (ledger, leads, points, policy, redemption-integrity,
-                   views-evidence, mutual-promotion)
+                   views-evidence, mutual-promotion, managed-growth)
+prototype/         isolated zero-dependency reference SPA (DEMO only; not served by server.mjs)
 scripts/           migrateUp.mjs, migrateRemote.mjs, migrations.mjs, checkImage.mjs,
-                   checkSite.mjs, serve.mjs, verifyLive.mjs, predeploy-check.js,
+                   checkSite.mjs, serve.mjs, serve-prototype.mjs, verifyLive.mjs, predeploy-check.js,
                    deploy-hostinger.mjs, audit-live.mjs, audit-ui-wiring.mjs,
                    checkDomContract.mjs
 audit/             the house review format: SPRINT22-CURRENT-REVIEW.md is canonical

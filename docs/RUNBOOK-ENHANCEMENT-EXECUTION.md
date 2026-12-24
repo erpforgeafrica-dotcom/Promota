@@ -6,6 +6,13 @@ The plan says *what*; this says *what to type* and *what must be true before mov
 **Repo:** `C:\Users\pc\owoworks` · branch `main` · remote `erpforgeafrica-dotcom/Promota`
 **Live:** `https://promota.click` (Hostinger, Node 22, entry `server.mjs`, Git source `Promota@main`)
 
+> **CORRECTION NOTE (2026-12-24, branch `feat/handover-managed-promotions`) — HISTORICAL / STALE where it conflicts with:**
+> - **Creator revenue share:** 30% creator / 70% Promota default; 20% / 80% only for a disclosed commissioned or co-produced agreement. The "60/40 split" commands below are **not** the policy and must not be run as written.
+> - **Referral milestones / downline / ambassador commissions:** **superseded and disabled**. No downline earnings; single-level qualified referrals capped at 20 per month. Legacy ambassador commission settings are neutralised to `0` in `0026_growth_raffles.sql`.
+> - **Raffles:** free entries only; `promotional_draws_enabled` is `false` pending legal review.
+> - Migration numbering in this runbook (e.g. `0020_referral_milestones.sql`, `0021` raffle) was never applied; the actual forward migrations are `0021`–`0028` as described in `docs/adr/0001-managed-promotions-foundation.md`.
+> - Current status: `docs/MANAGED-PROMOTIONS-STATUS.md`.
+
 ---
 
 ## 0. House rules that gate every step

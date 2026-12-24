@@ -12,15 +12,19 @@ data first, cash as they grow — for checked results only.
 - **Brand law:** `docs/BRAND.md` (palette pairs measured, voice rules, asset inventory).
 - **Skill provenance:** `docs/BRAND-SKILLS.md` (what was adopted, from where, what was NOT installed).
 - **Verified state:** `STATUS.md` (claims with evidence; blockers named, nothing assumed).
+- **Managed promotions layer (branch `feat/handover-managed-promotions`, not deployed):** `docs/MANAGED-PROMOTIONS-STATUS.md`, `docs/TRACEABILITY-MATRIX.md`, ADRs in `docs/adr/`.
 
 ## Run
 
 ```powershell
 npm test      # all suites: phone, lead client, auth, API, image, ledger,
-              # lead capture, points, policy, redemption, views, mutual
-              # promotion, SMS/data providers, payout crypto, UI wiring, DOM
+              # lead capture, points, policy, redemption, views, mutual,
+              # managed-growth DB, SMS/data providers, payout crypto, managed
+              # providers, prototype engine + UI contract, UI wiring, DOM
 npm run site  # page integrity: anchors, assets, SEO, theme, a11y, crawler files
 npm run serve # preview at http://127.0.0.1:8080 (loopback only)
+npm run prototype      # DEMO managed-promotions prototype at http://127.0.0.1:8090
+npm run prototype:test # prototype engine + UI contract tests (offline)
 ```
 
 ## Layout
@@ -33,13 +37,30 @@ apps/web/          vanilla JS frontend: landing + OTP sign-in, promoter
 api/               production API: OTP sessions, tasks, redeem, referrals, worker
 providers/         BulkSMS + Termii (SMS/OTP), Flutterwave (bank transfers), data.mjs +
                    dataManager.mjs (twenty5 -> vtung failover), payoutCrypto.mjs
-db/migrations/     Supabase schema 0001-0020: RBAC, ledger, escrow, tasks,
+db/migrations/     Supabase schema 0001-0028: RBAC, ledger, escrow, tasks,
                    payouts, disputes, points/levels, competitions, RLS,
-                   platform-policy gate, mutual promotion ("Promote You")
-scripts/           site checker, preview server, identity exporter, image guard
+                   platform-policy gate, mutual promotion ("Promote You"),
+                   and the managed-promotions layer 0021-0028
+scripts/           site checker, preview servers (serve.mjs, serve-prototype.mjs),
+                   identity exporter, image guard
+prototype/         isolated zero-dependency DEMO prototype (engine.mjs, view.mjs,
+                   app.mjs); not part of the production server
 apps/web/assets/identity/   SVG masters + verified PNG exports + DESIGN_BRIEF.json
-docs/              BRAND.md, BRAND-SKILLS.md, LEAD-CAPTURE.md, USER-GUIDE.md, ADMIN-GUIDE.md, PROMOTION-MUTUAL.md
+docs/              BRAND.md, BRAND-SKILLS.md, LEAD-CAPTURE.md, USER-GUIDE.md, ADMIN-GUIDE.md, PROMOTION-MUTUAL.md,
+                   MANAGED-PROMOTIONS-STATUS.md, TRACEABILITY-MATRIX.md, adr/
 ```
+
+## Managed promotions layer (not deployed)
+
+Migrations `0021`–`0028`, fail-closed provider facades (`providers/messaging.mjs`,
+`rewardAdapters.mjs`, `assistant.mjs`), `GET /api/managed/providers/status` and the
+isolated `prototype/` demo are implemented and tested locally on branch
+`feat/handover-managed-promotions`. They are **not applied to live Supabase, not
+deployed, and no provider is configured or contacted**. Corrected policy: creator
+revenue share is 30% creator / 70% Promota by default and 20% / 80% only for a
+disclosed commissioned or co-produced agreement (the older 60/40 proposal and
+downline commissions are superseded; no downline earnings; draws are free-only and
+disabled pending legal review). See `docs/MANAGED-PROMOTIONS-STATUS.md`.
 
 ## What is actually wired today (do not overstate)
 
