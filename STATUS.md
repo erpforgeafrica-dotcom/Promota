@@ -4,6 +4,35 @@
 **Rule:** nothing below is claimed without a passing check. Items that
 cannot be proven here are marked UNVERIFIED with their proof venue, never passed.
 
+## Managed promotions branch (2026-12-24, `feat/handover-managed-promotions` — NOT deployed)
+
+- **Implemented on a branch:** migrations `0021`–`0028` (identity/access, managed
+  campaigns/content, promotion work, finance/reward lifecycle, competitions/creators,
+  growth/raffles, messaging/AI/support/governance, escrow-direction fix),
+  fail-closed `providers/messaging.mjs`, `rewardAdapters.mjs`, `assistant.mjs`,
+  `GET /api/managed/providers/status`, isolated `prototype/` SPA with
+  `scripts/serve-prototype.mjs`, ADRs `docs/adr/0001`–`0004`,
+  `docs/MANAGED-PROMOTIONS-STATUS.md`, `docs/TRACEABILITY-MATRIX.md`.
+- **Local checks VERIFIED:** `npm test` EXIT 0 (includes `db/managed-growth.test.mjs`
+  107 PASS, `providers/managed-providers.test.mjs` 59 PASS,
+  `prototype/engine.test.mjs` 113 PASS, `prototype/ui-contract.test.mjs` 74 PASS,
+  API 135 PASS); `npm run site` 227 PASS / 0 FAIL; `node scripts/migrateUp.mjs`
+  applies 28 migrations on PGlite; prototype clicked through in Edge on loopback
+  with 0 console errors, 0 external requests and 390 px mobile scrollWidth = 390.
+- **UNVERIFIED / BLOCKED:** `0021`–`0028` are **not applied to live Supabase**;
+  real-JWT RLS proof (`npm run db:live`), predeploy parity, Hostinger deploy and
+  every live provider (messaging, cash payout, airtime/data, AI) are **not run**.
+  All providers report `NOT CONFIGURED` and fail closed. Owner decisions (XP/loyalty
+  values, referral bonus, commissioned terms, draw legal review, provider credentials)
+  are **BLOCKED**.
+- **Corrected policy:** creator share 30/70 default, 20/80 only disclosed
+  commissioned/co-produced (60/40 superseded); no downline earnings/commissions
+  (legacy ambassador rates neutralised to 0; single-level referrals capped at
+  20 qualified/month); free-only draws with `promotional_draws_enabled = false`
+  pending legal review. Correction notes are on `docs/ENHANCEMENT-PLAN-20261103.md`
+  and `docs/RUNBOOK-ENHANCEMENT-EXECUTION.md`. The live state below is unchanged
+  by this branch.
+
 ## Latest verified state (2026-12-15)
 
 - **Local gate:** `npm test` EXIT 0; `npm run site` **227 PASS / 0 FAIL**;

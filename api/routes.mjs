@@ -22,6 +22,7 @@ import * as mining from './mining.mjs';
 import * as checkin from './checkin.mjs';
 import * as payouts from './payouts.mjs';
 import * as promotion from './promotion.mjs';
+import * as managed from './managed.mjs';
 
 const ok = (body, status = 200) => ({ status, body });
 const fail = (message, status = 400, extra = {}) => ({ status, body: { error: message, ...extra } });
@@ -833,6 +834,7 @@ const exactRoutes = {
   'POST /api/redeem': redeem,
   'GET /api/referrals': referrals,
   'POST /api/webhooks/flutterwave': flutterwaveWebhook,
+  'GET /api/managed/providers/status': managed.providerStatus,
   'GET /healthz': health,
   'GET /api/mining/status': miningStatus,
   'GET /api/mining/traces': miningTraces,

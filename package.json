@@ -8,13 +8,15 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node apps/web/phone.test.mjs && node apps/web/lead.test.mjs && node apps/web/auth.test.mjs && node api/api.test.mjs && node scripts/checkImage.mjs && node db/ledger.test.mjs && node db/leads.test.mjs && node db/points.test.mjs && node db/policy.test.mjs && node db/redemption-integrity.test.mjs && node db/views-evidence.test.mjs && node db/mutual-promotion.test.mjs && node providers/termii.test.mjs && node providers/bulksms.test.mjs && node providers/sms.test.mjs && node providers/dataManager.test.mjs && node providers/payoutCrypto.test.mjs && node scripts/audit-ui-wiring.mjs && node scripts/checkDomContract.mjs",
+    "test": "node apps/web/phone.test.mjs && node apps/web/lead.test.mjs && node apps/web/auth.test.mjs && node api/api.test.mjs && node scripts/checkImage.mjs && node db/ledger.test.mjs && node db/leads.test.mjs && node db/points.test.mjs && node db/policy.test.mjs && node db/redemption-integrity.test.mjs && node db/views-evidence.test.mjs && node db/mutual-promotion.test.mjs && node db/managed-growth.test.mjs && node providers/termii.test.mjs && node providers/bulksms.test.mjs && node providers/sms.test.mjs && node providers/dataManager.test.mjs && node providers/payoutCrypto.test.mjs && node providers/managed-providers.test.mjs && node prototype/engine.test.mjs && node prototype/ui-contract.test.mjs && node scripts/audit-ui-wiring.mjs && node scripts/checkDomContract.mjs",
+    "prototype": "node scripts/serve-prototype.mjs",
+    "prototype:test": "node prototype/engine.test.mjs && node prototype/ui-contract.test.mjs",
     "audit:ui": "node scripts/audit-ui-wiring.mjs",
     "audit:dom": "node scripts/checkDomContract.mjs",
     "site": "node scripts/checkSite.mjs",
     "serve": "node scripts/serve.mjs",
     "db:up": "node scripts/migrateUp.mjs",
-    "db:test": "node db/ledger.test.mjs && node db/leads.test.mjs && node db/points.test.mjs && node db/policy.test.mjs && node db/redemption-integrity.test.mjs && node db/views-evidence.test.mjs && node db/mutual-promotion.test.mjs",
+    "db:test": "node db/ledger.test.mjs && node db/leads.test.mjs && node db/points.test.mjs && node db/policy.test.mjs && node db/redemption-integrity.test.mjs && node db/views-evidence.test.mjs && node db/mutual-promotion.test.mjs && node db/managed-growth.test.mjs",
     "db:remote": "node scripts/migrateRemote.mjs",
     "db:probe": "node scripts/dbProbe.mjs",
     "db:link": "node scripts/linkSupabase.mjs",
