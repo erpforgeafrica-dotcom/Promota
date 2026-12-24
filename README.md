@@ -5,9 +5,11 @@
 
 # Promota — Naija promotes the world
 
-Money that works as hard as you do. A two-sided promotion marketplace: businesses fund
-campaigns; verified Nigerians promote from their own accounts with disclosure and earn mobile
-data first, cash as they grow — for checked results only.
+Promota is ErpForgeAfrica's managed-promotion and creator-rewards platform. Campaigners fund managed campaigns, provide briefs and creative assets, and receive verified publication evidence and transparent delivery reports. Promota manages content approval, distribution, promoter coordination, verification and reward fulfilment. Eligible promoters choose cash, airtime or mobile data against a disclosed cash-equivalent reward value. Campaigners do not pay promoters directly, choose promoter reward methods or control fulfilment providers.
+
+**Product direction:** [Managed Promotion and Reward Model](docs/MANAGED-PROMOTION-REWARD-MODEL.md).  
+**Project and agent context:** [Promota Project Context](docs/PROMOTA-PROJECT-CONTEXT.md).  
+**Implementation truth:** [STATUS.md](STATUS.md), source code, tests and dated proof bundles. The managed reward model is a target specification; it is not a claim that the new fulfilment model is already implemented.
 
 - **Brand law:** `docs/BRAND.md` (palette pairs measured, voice rules, asset inventory).
 - **Skill provenance:** `docs/BRAND-SKILLS.md` (what was adopted, from where, what was NOT installed).
@@ -31,14 +33,13 @@ apps/web/          vanilla JS frontend: landing + OTP sign-in, promoter
                    legal pages (lead capture still ships in app.js but no page
                    exposes the waitlist form today)
 api/               production API: OTP sessions, tasks, redeem, referrals, worker
-providers/         BulkSMS + Termii (SMS/OTP), Flutterwave (bank transfers), data.mjs +
+providers/          BulkSMS + Termii (SMS/OTP), Flutterwave (bank transfers), data.mjs +
                    dataManager.mjs (twenty5 -> vtung failover), payoutCrypto.mjs
 db/migrations/     Supabase schema 0001-0020: RBAC, ledger, escrow, tasks,
                    payouts, disputes, points/levels, competitions, RLS,
                    platform-policy gate, mutual promotion ("Promote You")
 scripts/           site checker, preview server, identity exporter, image guard
-apps/web/assets/identity/   SVG masters + verified PNG exports + DESIGN_BRIEF.json
-docs/              BRAND.md, BRAND-SKILLS.md, LEAD-CAPTURE.md, USER-GUIDE.md, ADMIN-GUIDE.md, PROMOTION-MUTUAL.md
+docs/              product specs, brand, guides, operating procedures and audits
 ```
 
 ## What is actually wired today (do not overstate)
@@ -76,7 +77,6 @@ docs/              BRAND.md, BRAND-SKILLS.md, LEAD-CAPTURE.md, USER-GUIDE.md, AD
   jobs because the account is billing-locked. Resolve the GitHub billing issue
   before treating CI as a gate.
 - **Legal:** trademark, CAC and domain clearance are still UNVERIFIED.
-
 
 ## Pre-launch truths (do not edit these away without proof)
 
