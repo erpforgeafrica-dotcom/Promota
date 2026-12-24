@@ -73,6 +73,12 @@ Use the current STATUS.md, DEPLOYED_STATE.md, actual code, tests and fresh live 
 8. Update README, user/admin guides, API/schema docs, STATUS and audit records only when evidence supports the claims.
 9. Do not deploy or execute real payments/data transactions without explicit owner approval.
 
+## Creator programme and monetisation requirements
+
+Read docs/CREATOR-COMPETITIONS-AND-MONETISATION.md alongside the managed-promotion specification. Keep campaigner, promoter and creator roles distinct even when one person has multiple roles. Campaigners may supply finished content or request Promota-created content. Public account/channel links are acceptable inputs; never request social passwords. Distinguish campaigner-owned, creator-owned and Promota-owned publishing destinations.
+
+Keep promoter task rewards, competition prizes and creator revenue shares as separate obligations. Proposed creator split: 30% creator / 70% Promota for original creator-made content monetised on Promota-owned channels; 20% creator / 80% Promota only for disclosed, qualifying commissioned/co-produced work where Promota materially contributes production/editing/packaging. A promoter distributing finished campaigner content receives the fixed task reward, not an automatic revenue share. Creators retain ownership by default and grant specific licences; campaigner reuse/paid advertising requires separate permission. Define attributable proceeds, deductions and statements; do not deduct general overhead silently. These are target requirements only, not implementation evidence.
+
 ## Large/free model exploration
 
 The owner also wants to investigate free or low-cost large language models for engineering assistance. Treat this as a separate research track. Compare providers using current verifiable model identifiers, context limits, rate limits, usage quotas, tool/function calling, coding quality, latency, privacy/data retention, availability, licence/acceptable-use terms and fallback behaviour. A model labelled free may be quota-limited, rate-limited, temporary, or unsuitable for production. Do not treat leaderboard rank or advertised parameter count as proof of coding performance. Never send repository secrets or production data to a model provider. Use a redacted repository snapshot for experiments.
