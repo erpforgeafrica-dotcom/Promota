@@ -200,3 +200,14 @@ No migration, provider integration, live transaction or production rollout is cl
 - Exact provider shortlist after due diligence and successful sandbox/live proof.
 
 **Canonical authority:** This document governs the intended managed-promotion and promoter reward product model. Where older product prose conflicts, this model is the target design; existing code and operational status remain governed by current source, migrations, tests and dated proof until changed and verified.
+
+
+## 13. Creator competitions and monetisation
+
+The separate [Creator Competitions and Monetisation Policy](CREATOR-COMPETITIONS-AND-MONETISATION.md) governs the proposed creator programme. It distinguishes campaigners, promoters, creators and Promota, and keeps three payment obligations separate: fixed promoter task rewards, competition prizes and creator revenue shares.
+
+The proposed monetisation split is **30% creator / 70% Promota** for original creator-made content selected and monetised on a Promota-owned channel/platform. A **20% creator / 80% Promota** split applies only to clearly identified commissioned or co-produced work where Promota materially funds or provides production, editing or packaging, and must be disclosed and accepted before work begins. A promoter who only distributes campaigner-supplied finished content receives the fixed task reward and has no automatic creator revenue share.
+
+Creators retain ownership by default. Promota needs a specific licence before publishing, editing or monetising selected work; campaigner reuse or paid advertising requires separate permission. Campaigners may either provide complete content/assets and campaign details or ask Promota to create content from their brief and assets. Public account names and channel URLs may be supplied, but social-media passwords must never be requested. Campaigner-owned, creator-owned and Promota-owned channels must remain distinct.
+
+These are proposed requirements, not implemented features. Competition prize funding, YouTube/platform eligibility, creator licences, revenue accounting and payouts require implementation and evidence before being described as live.
