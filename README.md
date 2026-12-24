@@ -10,6 +10,7 @@ Promota is ErpForgeAfrica's managed-promotion and creator-rewards platform. Camp
 **Product direction:** [Managed Promotion and Reward Model](docs/MANAGED-PROMOTION-REWARD-MODEL.md).  
 **Project and agent context:** [Promota Project Context](docs/PROMOTA-PROJECT-CONTEXT.md).  
 **Model research:** [Free and Low-Cost LLM Research](docs/FREE-LLM-RESEARCH.md).  
+**Creator programme:** [Creator Competitions and Monetisation](docs/CREATOR-COMPETITIONS-AND-MONETISATION.md).  
 **Implementation truth:** [STATUS.md](STATUS.md), source code, tests and dated proof bundles. The managed reward model is a target specification; it is not a claim that the new fulfilment model is already implemented.
 
 - **Brand law:** `docs/BRAND.md` (palette pairs measured, voice rules, asset inventory).
