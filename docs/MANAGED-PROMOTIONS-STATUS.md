@@ -26,7 +26,7 @@ Evidence vocabulary: `VERIFIED` (command run and output observed), `PARTIALLY_VE
 | Live provider delivery / payout / assistant execution (WhatsApp, Telegram, email, Opay, Moniepoint, Monnify, Flutterwave, MTN, Glo, Airtel, AI) | `UNVERIFIED` / `BLOCKED` | All adapters are `NOT CONFIGURED` without credentials and fail closed; no live call was made. Venue: sandbox credentials in a non-production environment |
 | Live `npm run db:live`, Hostinger deploy, predeploy gate against live | `UNVERIFIED` | Intentionally not run; branch is not deployed |
 | Existing frontend (`apps/web`) untouched by managed layer | `VERIFIED` | No files under `apps/web/`, `server.mjs` or `Dockerfile` changed; `npm test`, `npm run site`, `audit:ui`, `audit:dom` green |
-| Push to GitHub / PR opened | see final handover note | `gh` earlier failed TLS handshake; retried after commit — outcome reported in the final message, not assumed |
+| Commit / push / pull request | `VERIFIED` | Commit `a92cda5` on `feat/handover-managed-promotions` pushed to `origin`; PR opened: https://github.com/erpforgeafrica-dotcom/Promota/pull/2 (not merged, not deployed) |
 
 ## 2. What shipped in the repository
 
