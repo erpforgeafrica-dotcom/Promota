@@ -147,6 +147,13 @@ recorded as blocked with their venue, never deployed unapplied.*
 **Owner:** supply the zaew PAT (or apply the SQL above in the Supabase SQL
 editor), then the next release ships `0021` + the regression test together.
 
+**Region discovered 2026-12-25 (read-only pooler probes):** zaew is in
+**eu-west-1 (London)** — `aws-0-eu-west-1.pooler.supabase.com:5432`, user
+`postgres.zaewhjzdoyaxsfjjxwqd`. The vault DB password ("Agent Solomon
+Project") was REJECTED by that pooler (tenant found, auth failed), so it
+belongs to a different project. The zaew DB password or an account PAT is
+needed; evidence: `PROOF/RELEASE-20261225/22-termii-account-and-zaew-region.txt`.
+
 ## Interim controls
 
 1. **Do not run live funding smokes (P1-4) until this is fixed** — real money

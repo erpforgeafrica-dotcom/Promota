@@ -199,6 +199,11 @@ raw command output + artifact hashes), plus the archived deployment proof bundle
     `0021` in `audit/FINDING-ESCROW-DIRECTION-20261225.md` to zaew (Supabase
     SQL editor or Management API PAT), then ship it with its regression test.
     Until then webhook-funded campaigns cannot go live; no funding smokes.
+    Region discovered: **eu-west-1**, pooler
+    `aws-0-eu-west-1.pooler.supabase.com:5432`; the vault "Agent Solomon"
+    DB password is NOT zaew's (auth rejected). Termii key-owning account
+    identified: `sabistack.acad@gmail.com` (history evidence,
+    `PROOF/RELEASE-20261225/22-termii-account-and-zaew-region.txt`).
 12. **Refund runbook acceptance (P1-3):** owner must accept
     `docs/REFUND-RUNBOOK.md` or commission the product refund flow.
 
