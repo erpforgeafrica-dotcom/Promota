@@ -1,8 +1,33 @@
 # STATUS.md — verified state of the Promota repo
 
-**Date:** 2026-12-25 (release pass `160fb87`; earlier sections keep their original dates).
+**Date:** 2026-12-26 (Termii activation attempt; earlier sections keep their original dates).
 **Rule:** nothing below is claimed without a passing check. Items that
 cannot be proven here are marked UNVERIFIED with their proof venue, never passed.
+
+## Latest verified state (2026-12-26)
+
+- **Termii account confirmed live in the dashboard:** `sabistack.acad@gmail.com`
+  (Emmanuel EzeUdu), workspace "AE-Funai University", wallet N30.00, contact
+  phone +234 9067992418. Owner signed in inside the assistant-launched CDP
+  window; identification evidence: capture 22.
+- **Nigeria OTP blocker now EXACT (was "Country Inactive"):** sender ID "Sabi"
+  (NG→NG, Transactional) has been DRAFT since 6 Oct 2026 — never submitted;
+  0 approved sender IDs, DND active in 0 countries. The activation attempt
+  (real Promota OTP sample filled, consent ticked, "Submit for Approval"
+  clicked) was REFUSED: Nigeria requires **Operation/Business License, CAC
+  Certificate, and carrier Letters of Authorisation for Glo, Airtel, MTN and
+  T2 (originals, no scanned copies)**. Application remains draft; nothing
+  submitted, no money moved. Verbatim refusal + options A–D:
+  `PROOF/RELEASE-20261225/23-termii-senderid-blocker.txt` (screenshots 04–11).
+- **Termii v4 migration observed:** dashboard shows base
+  `https://v4.api.termii.com/` and a new-format `tlv_…` key; the repo adapter
+  and the live Hostinger env still use the legacy `api.ng.termii.com` + old
+  key. Whether v4 + a default sender closes the OTP gap without documents is
+  UNVERIFIED — probe needs owner approval (one real send from the N30 balance).
+- **Owner decision pending:** route A (CAC + carrier LOAs → submit, ~5
+  business days), B (BulkSMS Nigeria token), C (Termii support: default-ID
+  OTP routing), or D (v4 probe). Also still pending: zaew credential for
+  `0021`, refund-runbook acceptance.
 
 ## Latest verified state (2026-12-25)
 

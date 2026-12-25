@@ -1,0 +1,64 @@
+TERMII NIGERIA ACTIVATION — EXACT BLOCKER (2026-12-26, owner-signed-in CDP session)
+Account: sabistack.acad@gmail.com (Emmanuel EzeUdu), workspace "AE-Funai University".
+Account contact phone: +234 9067992418 (matches the owner test number).
+Wallet: N30.00. No subscription. DND ACTIVE: 0 countries. SMS sent: 0.
+
+STATE FOUND
+- Sender ID "Sabi" (Own, Transactional, reg NG, dest NG, created 6 Oct 2026):
+  status DRAFT — never submitted. 0 approved / 0 pending sender IDs.
+- The wizard's Documents step said "No additional document uploads required
+  for your selected countries and configuration" — but FINAL SUBMIT was
+  refused with the regulator requirement below.
+
+ACTIONS TAKEN (owner-approved activation attempt; no purchases, no money moved)
+- Filled the draft's sample message with Promota's REAL OTP text:
+  "Your Promota code is 482913. It expires in 5 minutes. Do not share it."
+  (matches providers/termii.mjs sendOtp message_text).
+- Ticked the consent: "if my Sender ID application is not approved by Nigerian
+  regulators, Termii may activate default messaging IDs ... to route PINs,
+  OTPs and alerts without service disruption."
+- A country checkbox (Afghanistan) was ticked by mistake during automation
+  and IMMEDIATELY unticked; final review showed Registered: Nigeria ONLY,
+  Destination: Nigeria ONLY (screenshot 10-termii-wizard-review.png).
+- Clicked "Submit for Approval" (est. approval shown: 5 business days).
+
+EXACT REFUSAL (verbatim, screenshot 11-termii-after-submit.png)
+  "The following documents are required before submitting:
+   Operation/Business License, CAC Certificate for Nigeria,
+   Letter of Authorisation – Glo Nigeria (No Scanned Copies),
+   Letter of Authorisation– Airtel Nigeria - (No Scanned Copies),
+   Letter of Authorisation – MTN Nigeria (No Scanned Copies),
+   Letter of Authorisation – T2 Nigeria (No Scanned Copies)"
+Application remains DRAFT (0 submitted). Nothing was sent to regulators.
+
+ADDITIONAL FACTS
+- Dashboard now shows the NEW v4 API: base https://v4.api.termii.com/,
+  live key format "tlv_..." (masked in UI; never revealed or recorded).
+  The repo adapter (providers/termii.mjs) uses the LEGACY base
+  https://api.ng.termii.com and sms/otp/send with from='Promota'
+  (TERMII_SENDER_ID default) on channel 'dnd'. 'Promota' is NOT a
+  registered sender ID either — the draft is 'Sabi'.
+- The live Hostinger env carries the OLD-format TERMII_API_KEY (Oct era).
+  Whether the legacy endpoint still works with it, or the account must
+  migrate to v4 + the new key, is UNVERIFIED — testing needs the new key
+  (dashboard "Show") and one real send from the N30 balance: owner-gated.
+
+OWNER OPTIONS (decision needed)
+A. Documents route: obtain CAC certificate + carrier Letters of
+   Authorisation (MTN, Airtel, Glo, T2 — ORIGINALS, no scanned copies) +
+   business license, then submit. ~5 business days approval. Ties into the
+   open legal/CAC clearance blocker. Consider applying for sender ID
+   "Promota" (matches the code default) instead of "Sabi", or set
+   TERMII_SENDER_ID=Sabi in Hostinger env after approval.
+B. BulkSMS Nigeria: adapter + server-side OTP challenge already shipped and
+   tested (101/0). Needs an account + BULKSMS_API_TOKEN + their sender-ID
+   approval. Signup-as-owner via the AgentMail inbox is possible with
+   approval; wallet funding would be a purchase (always owner-gated).
+C. Termii support ticket: ask for OTP routing on Termii's DEFAULT/shared
+   messaging IDs for Nigeria (the consent clause says this exists) — may
+   bypass the CAC/LOA requirement for OTP-only traffic.
+D. v4 migration probe: reveal the new key in-memory (never printed), test
+   v4 balance + one OTP send to the owner number from the existing N30
+   balance. Real send = small cost from existing funds; owner approval
+   required. If v4 works with a default sender, the OTP blocker may close
+   without documents.
