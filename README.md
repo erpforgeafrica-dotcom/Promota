@@ -68,7 +68,15 @@ docs/              BRAND.md, BRAND-SKILLS.md, LEAD-CAPTURE.md, USER-GUIDE.md, AD
   real request → code → verify round trip.
 - **Money paths:** campaign funding, cash payouts and data-bundle purchases are
   armed but not end-to-end proven in production. Flutterwave merchant KYC and
-  one owner-approved live smoke per path are still required.
+  one owner-approved live smoke per path are still required. **Do not run the
+  funding smoke yet:** `fund_campaign_escrow()` posts the escrow credit inverted
+  against the go-live guard, so a webhook-funded campaign cannot go live
+  (TESTED on PGlite 2026-12-25). Fix `0021` is written and owner-gated in
+  `audit/FINDING-ESCROW-DIRECTION-20261225.md`; the manual remedy meanwhile is
+  `docs/REFUND-RUNBOOK.md` (owner acceptance pending).
+- **Abuse controls (2026-12-25):** per-path rate budgets (OTP request 5/min,
+  verify 10/min, status/poll 20/min per IP) on top of edge rate limiting, and a
+  per-number OTP resend cooldown set only after a successful send.
 - **Search crawlers:** the Hostinger edge returns HTTP 403 to Googlebot and
   Bingbot while normal browsers get 200. That is a host bot-protection setting,
   not the app; it must be changed in Hostinger before organic launch traffic.

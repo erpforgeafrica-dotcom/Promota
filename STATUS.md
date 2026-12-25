@@ -1,8 +1,50 @@
 # STATUS.md — verified state of the Promota repo
 
-**Date:** 2026-12-15 (post-go-live remediation; earlier sections keep their original dates).
+**Date:** 2026-12-25 (release pass `160fb87`; earlier sections keep their original dates).
 **Rule:** nothing below is claimed without a passing check. Items that
 cannot be proven here are marked UNVERIFIED with their proof venue, never passed.
+
+## Latest verified state (2026-12-25)
+
+- **Release:** commit `160fb87` pushed `ebb29fc..160fb87 main -> main`;
+  HEAD == origin/main. Hostinger auto-build confirmed **by live behaviour**:
+  the live sitemap serves `lastmod 2026-12-25`, a value that exists only in
+  this commit. Shipped: OTP resend cooldown + per-path rate budgets (api
+  131/0, TDD red→green), live-proof contract fix, legal-nav/tap-target UI
+  fixes, OG/Twitter + canonical SEO pass with a new checkSite gate (negative
+  run proves it fires), `docs/REFUND-RUNBOOK.md` (P1-3, **owner acceptance
+  pending**), `audit/FINDING-ESCROW-DIRECTION-20261225.md`.
+- **Local gates:** `npm test` EXIT 0 (phone 17/0, lead 24/0, auth 12/0,
+  api 131/0, image 7/0, ledger 56/0+2 UNVERIFIED, leads 41/0+1, points 59/0+2,
+  policy 39/0, redemption 13/0, views 17/0, mutual-promotion 56/0+2,
+  termii 56/0, bulksms 101/0, sms 25/0, dataManager 34/0, payoutCrypto 21/0,
+  ui-wiring 5/0, dom 2/0); `npm run site` **228/0**; `checkImage` 7/0;
+  `audit:ui` 5/0; `audit:dom` 2/0. Independent specialist review **GO**
+  (3 non-blocking findings, all applied). Secret scan of tree + full git
+  history **CLEAN**. `predeploy-check.js` NO-GO locally — credential names
+  absent on this machine (owner-approved plan decision); parity verified live.
+- **CRITICAL finding (TESTED, fix owner-gated, NOT shipped):**
+  `fund_campaign_escrow()` posts D cash / C escrow while the go-live guard
+  reads D−C — a webhook-funded campaign can never go live and the replay
+  branch returns a negative balance. No test had ever executed the RPC.
+  Proposed `0021` + regression test:
+  `audit/FINDING-ESCROW-DIRECTION-20261225.md`; application needs the owner's
+  zaew Supabase credential. **No live funding smokes until fixed.**
+- **Live production (external vantages):** this machine's egress to Hostinger
+  IPs is blocked today (TCP timeouts on 443/80 to every resolved IP; other
+  HTTPS sites fine). Via hackertarget + r.jina.ai: `/healthz` 200
+  `{ok:true, config:true, auth:true, smsProvider:"termii", flutterwave:true,
+  data.ready:true}`; `/readyz` 200 `{ready:true, migrations:{repo:20,
+  applied:20}}`; HSTS, strict CSP, nosniff, DENY, no-referrer all intact.
+  `verifyLive.mjs`, the POST OTP-budget probe and browser click-through are
+  **BLOCKED from this machine** — venue named in
+  `PROOF/RELEASE-20261225/21-live-external-verification.txt`, never passed.
+- **Still blocked (owner):** Termii Nigeria OTP (`Country Inactive`; the
+  sign-in browser window closed with the last session — needs a fresh window
+  and the owner's Termii login), zaew credential for `0021`, refund-runbook
+  acceptance, Hostinger crawler 403, GitHub Actions billing, Flutterwave KYC +
+  live money smokes, legal clearance. Evidence: `PROOF/RELEASE-20261225/`
+  (captures 01–21).
 
 ## Latest verified state (2026-12-15)
 
@@ -153,6 +195,12 @@ raw command output + artifact hashes), plus the archived deployment proof bundle
 10. **Hostinger API token:** the local deploy script needs the owner-machine
     token file (`C:\Users\pc\HOSTINGER API KEY.txt` or `HOSTINGER_KEY_FILE`);
     never commit or print it.
+11. **Escrow funding direction (2026-12-25, CRITICAL):** apply the proposed
+    `0021` in `audit/FINDING-ESCROW-DIRECTION-20261225.md` to zaew (Supabase
+    SQL editor or Management API PAT), then ship it with its regression test.
+    Until then webhook-funded campaigns cannot go live; no funding smokes.
+12. **Refund runbook acceptance (P1-3):** owner must accept
+    `docs/REFUND-RUNBOOK.md` or commission the product refund flow.
 
 ## Identity export verification
 

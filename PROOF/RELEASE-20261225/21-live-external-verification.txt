@@ -1,0 +1,77 @@
+LIVE VERIFICATION — RELEASE 160fb87 (2026-12-25)
+Vantage note: this machine's egress to Hostinger edge IPs is BLOCKED today
+(TCP connect timeouts on 443 AND 80 to 77.37.50.165, 147.79.116.250,
+147.79.116.190, 193.58.105.105; IPv6 absent; https://example.com returns 200
+from the same shell; DNS server 10.245.108.166). The previous session reached
+promota.click from this machine ~17h earlier, so the block is new and local.
+All live captures below therefore come from EXTERNAL vantages and are labelled.
+Local-only checks (verifyLive.mjs, POST OTP-budget probe, browser click-through)
+are BLOCKED with their venue named at the bottom — never reported as passed.
+
+=== [1] hackertarget.com httpheaders API (external probe, Phoenix edge) ===
+GET https://api.hackertarget.com/httpheaders/?q=https://promota.click/healthz
+Fetched 2026-12-25 ~20:12 UTC. Raw response (verbatim):
+
+HTTP/1.1 200 OK
+Date: Fri, 25 Dec 2026 20:12:26 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Vary: Accept-Encoding
+x-ratelimit-remaining: 60
+x-content-type-options: nosniff
+referrer-policy: no-referrer
+x-frame-options: DENY
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none', upgrade-insecure-requests
+permissions-policy: geolocation=(), camera=(), microphone=()
+Cache-Control: no-store
+Content-Encoding: gzip
+platform: hostinger
+panel: hpanel
+Server: hcdn
+alt-svc: h3=":443"; ma=86400
+x-hcdn-request-id: 9686cd168e3292f07caf8195cc1c7cba-phx-edge11
+x-hcdn-cache-status: DYNAMIC
+x-hcdn-upstream-rt: 0.565
+
+=== [2] /healthz body via r.jina.ai reader (external vantage) ===
+{"ok":true,"config":true,"auth":true,"providers":{"supabase":true,"sms":true,"smsProvider":"termii","termii":true,"flutterwave":true,"sessions":true,"data":{"ready":true,"provider":"twenty5","detail":[{"provider":"twenty5","ready":true,"reason":null},{"provider":"vtung","ready":true,"reason":null}],"unknown":[]}}}
+
+=== [3] /readyz body via r.jina.ai reader (external vantage) ===
+{"ready":true,"checks":{"supabase":{"ok":true},"flags":{"ok":true},"migrations":{"ok":true,"repo":20,"applied":20}}}
+
+Migration parity 20/20 confirmed live — the owner-approved substitute for the
+credential-gated local predeploy parity check (17-predeploy-check.txt NO-GO:
+env names absent on this machine).
+
+=== [4] /sitemap.xml via r.jina.ai reader (external vantage) ===
+Reader rendered the XML as a table; extracted values (all four entries):
+  https://promota.click/             lastmod 2026-12-25
+  https://promota.click/about.html   lastmod 2026-12-25
+  https://promota.click/contact.html lastmod 2026-12-25
+  https://promota.click/blog.html    lastmod 2026-12-25
+
+BUILD PROOF: lastmod 2026-12-25 exists ONLY in commit 160fb87 (the previous
+build served 2026-12-15). The live site therefore serves the pushed SHA —
+Hostinger auto-build confirmed by live behaviour, per the plan's no-token path.
+Push record: ebb29fc..160fb87 main -> main; HEAD == origin/main ==
+160fb873d0f17c535091b09a9f4975a4ce701597.
+
+=== BLOCKED from this machine (venue named, NOT passed) ===
+- node scripts/verifyLive.mjs https://promota.click — every probe would TCP
+  time out from this egress. Venue: any machine with unrestricted egress to
+  Hostinger (the owner's other machine), or this machine on a different
+  network. Write probe additionally needs SUPABASE_SECRET_KEY (SKIP otherwise).
+- POST /api/auth/otp/request x6 -> 6th must 429 + Retry-After (new 5/min
+  budget). Probe script preserved at
+  C:\Users\user\.qwen\tmp\014aa9d237a0e18e1b69e27ca4096b17d3c486e3742d112c138e8e6426972e60\live-otp-budget-probe.mjs
+  (test-fixture number 08030000000, exactly 6 requests, no owner number).
+  Venue: same as above. GET proxies cannot prove a POST behaviour; no POST
+  was routed through any third-party proxy.
+- Real-browser click-through (promota-ui-verify level 3): same egress block.
+  The 2026-12-15 Edge browser proof remains the last browser-level evidence.
+- about.html raw <head> capture: codetabs proxy 521, allorigins 408,
+  corsproxy 401 — no raw-HTML proxy succeeded. Canonical/OG presence is
+  proven in the shipped files by the site gate (228/0, negative run 19) and
+  the build proof above establishes those files are what live serves.

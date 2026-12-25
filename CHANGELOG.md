@@ -7,6 +7,60 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### 2026-12-25 — release pass (commit `160fb87`, auto-built to promota.click)
+
+**Added**
+- Per-path rate budgets on top of edge rate limiting (`server.mjs`):
+  `/api/auth/otp/request` 5/min, `/api/auth/otp/verify` 10/min, status/poll
+  endpoints 20/min per IP; plus a per-number OTP resend cooldown set only
+  after a successful send (a provider 502 does not burn the victim's minute).
+  TDD red→green; api suite **131/0**.
+- Public-page SEO gate in `checkSite.mjs`: every sitemap-listed page must carry
+  its exact canonical URL and a non-empty `og:title`; sitemap locs with
+  query/fragment are rejected. Negative run proves the gate fires
+  (227 PASS / 1 FAIL with a canonical removed, 228/0 restored).
+- OG/Twitter cards on `about.html`/`contact.html`, `rel=canonical` on the four
+  public pages, sitemap `lastmod` 2026-12-25. Site suite **228/0**.
+- `docs/REFUND-RUNBOOK.md` — the P1-3 manual campaign refund/cancel procedure
+  (mirror-reversal ledger entries, provider-confirmed money out, one
+  transaction, idempotent keys). **Owner acceptance pending.**
+
+**Changed**
+- `db/live.proof.mjs`: the duplicate-lead expectation now asserts the actual
+  `0007` contract — identical success shape, no membership leak (red→green on
+  PGlite). Tests were strengthened, never weakened (specialist-verified).
+
+**Recorded — CRITICAL, fix owner-gated (NOT shipped)**
+- `fund_campaign_escrow()` posts D cash / C escrow while the go-live guard
+  reads escrow as D−C: a webhook-funded campaign can never go live, and the
+  replay branch returns a negative balance. TESTED on PGlite
+  (`PROOF/RELEASE-20261225/11-escrow-direction-probe.txt`, 2 PASS / 2 FAIL).
+  No test had ever executed the RPC; the ledger suite funds manually in the
+  correct convention, which is why every gate stayed green. Proposed migration
+  `0021` + regression test are written in
+  `audit/FINDING-ESCROW-DIRECTION-20261225.md`; applying them needs the owner's
+  zaew Supabase credential, and shipping unapplied DDL would 503 `/readyz`.
+  **Do not run live funding smokes (P1-4) until this is fixed.**
+
+**Verification**
+- `npm test` EXIT 0: phone 17/0, lead 24/0, auth 12/0, api 131/0, image 7/0,
+  ledger 56/0 (+2 UNVERIFIED), leads 41/0 (+1), points 59/0 (+2), policy 39/0,
+  redemption 13/0, views 17/0, mutual-promotion 56/0 (+2), termii 56/0,
+  bulksms 101/0, sms 25/0, dataManager 34/0, payoutCrypto 21/0, ui-wiring 5/0,
+  dom 2/0. `npm run site` 228/0; `checkImage` 7/0; `audit:ui` 5/0;
+  `audit:dom` 2/0. Independent specialist review: **GO** (3 non-blocking
+  findings, all applied). Secret scan of tree + full git history: CLEAN.
+- `predeploy-check.js` NO-GO locally — credential names absent on this machine
+  (owner-approved plan decision); parity verified live instead.
+- Live, from EXTERNAL vantages (this machine's egress to Hostinger IPs is
+  blocked today — TCP timeouts on 443/80 to every resolved IP): `/healthz`
+  `ok:true`; `/readyz` `ready:true, migrations {repo:20, applied:20}`; HSTS +
+  strict CSP + nosniff/DENY/no-referrer intact; sitemap `lastmod 2026-12-25`
+  proves the auto-build serves `160fb87`. `verifyLive.mjs`, the POST OTP-budget
+  probe and browser click-through are **BLOCKED** from this machine with their
+  venue named — not reported as passed. Evidence:
+  `PROOF/RELEASE-20261225/21-live-external-verification.txt`.
+
 ### Added
 - BulkSMS Nigeria is now the SMS/OTP provider (`providers/bulksms.mjs`), selected through `providers/sms.mjs`. `POST /sms`, `GET /balance`, the sandbox base (`/api/sandbox/v2`, no real SMS, zero cost), `Authorization: Bearer`, digits-only recipients, an 11-character sender id, and `status:"error"` on a 200 all treated as the documented contract — success is the BSNG code, not the HTTP status.
 - BulkSMS has no verify endpoint, so OTP verification is now server-side: `sendOtp` returns `pinId`, an HMAC-SHA256 challenge over the encoded payload (nonce + expiry), the recipient and the pin, keyed by `OTP_SECRET` (falling back to `SESSION_SECRET`). `verifyOtp` checks it locally — wrong pin, tampered payload, tampered signature, expired token, a token replayed against another number and a rotated secret are all refusals. No schema change, so sign-in works on the current database.

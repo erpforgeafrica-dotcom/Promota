@@ -1,5 +1,14 @@
 # Promota — Current Review (HEAD 13036da)
 
+> **Addendum 2026-12-25 (release `160fb87`):** this review is historical. The
+> current verified state is `STATUS.md` § "Latest verified state (2026-12-25)".
+> New CRITICAL finding this pass: `fund_campaign_escrow()` posts the escrow
+> credit inverted against the go-live guard — TESTED on PGlite, fix `0021`
+> written and owner-gated, NOT shipped:
+> `audit/FINDING-ESCROW-DIRECTION-20261225.md`. P1-3 remedy written:
+> `docs/REFUND-RUNBOOK.md` (owner acceptance pending). Evidence:
+> `PROOF/RELEASE-20261225/` (captures 01–21).
+
 **Date:** 2026-10-31 · **Repo:** `C:\Users\pc\owoworks` · **Branch:** `main`
 **HEAD:** `13036da75e159d26930a3fdd4aabdde03f146908` (== `origin/main`, live `git ls-remote`)
 **Remote:** `erpforgeafrica-dotcom/Promota`
