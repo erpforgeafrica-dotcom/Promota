@@ -1,0 +1,14 @@
+
+> owoworks@0.1.0 audit:ui
+> node scripts/audit-ui-wiring.mjs
+
+  PASS  every direct PostgREST RPC exists in db/migrations (submit_lead, lead_position, preview_referral)
+  PASS  every UI call has a server route (64 distinct calls, 12 scripts)
+  NOTE  9 route(s) with no page caller (internal / admin / partner use)
+          -> POST /api/webhooks/flutterwave, GET /healthz, GET /api/zapia/status, GET /api/zapia/candidates, GET /api/social/status, POST /api/social/connect, POST /api/social/test, GET /api/blog, GET /api/v1/promoter/referrals
+  PASS  every launch-critical route has a page caller (14 checked)
+  PASS  every internal page link resolves (3 targets)
+  PASS  every <button> is bound to a handler or a data hook
+
+  5 PASS   0 FAIL
+  UI WIRING: PASS

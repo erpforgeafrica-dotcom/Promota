@@ -1,0 +1,12 @@
+  PASS  fund_campaign_escrow executes and returns the credited amount
+          -> returned 100000
+  INFO  escrow balance under the guard's D-C convention: -100000 kobo (budget 100000)
+  INFO  posting: ESCROW_44444444 C 100000
+  INFO  posting: PLATFORM_CASH_NGN D 100000
+  FAIL  campaign funded via fund_campaign_escrow can go LIVE
+          -> campaign 44444444-4444-4444-8444-444444444444 cannot go live: escrowed -100000 < budget 100000 (fund before launch)
+  FAIL  replay of the same idem key returns the escrow balance (not a negative number)
+          -> returned -100000
+  PASS  control: D-escrow/C-cash funding unlocks live (guard convention)
+
+ESCROW DIRECTION PROBE: 2 PASS / 2 FAIL

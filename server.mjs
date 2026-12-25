@@ -91,39 +91,42 @@ function rateLimited(ip) {
   return 0;
 }
 
-/* ------------------------------------- tighter budgets for hot poll paths */
+/* ------------------------- tighter budgets for hot and cost-sensitive paths */
 /**
- * Per-path override on top of rateLimited: status/poll endpoints are cheap to
- * call and expensive to fan out, so dashboards that poll them get a tighter
- * budget (requests/min per IP). Paths absent from this map keep the default
- * RATE_MAX behaviour unchanged.
+ * Per-path override on top of rateLimited (requests/min per IP). Status/poll
+ * endpoints are cheap to call and expensive to fan out; an OTP request spends
+ * a real SMS credit, so it gets a small budget (a legit sign-in needs one or
+ * two codes, and the per-number cooldown in routes.mjs bounds the rest).
+ * Paths absent from this map keep the default RATE_MAX behaviour unchanged.
  */
-const POLL_BUDGETS = {
+const PATH_BUDGETS = {
   '/api/mining/status': 20,
   '/api/mining/traces': 20,
   '/api/zapia/status': 20,
   '/api/zapia/candidates': 20,
+  '/api/auth/otp/request': 5,
+  '/api/auth/otp/verify': 10,
 };
-const pollBuckets = new Map();
+const pathBuckets = new Map();
 
-/** Tighter sliding window for hot poll paths. Unknown paths return 0 (no extra limit). */
-function pollLimited(ip, path) {
-  const max = POLL_BUDGETS[path];
+/** Tighter sliding window for budgeted paths. Unknown paths return 0 (no extra limit). */
+function pathLimited(ip, path) {
+  const max = PATH_BUDGETS[path];
   if (!max) return 0;
   const now = Date.now();
   const cut = now - RATE_WINDOW_MS;
   const key = `${ip} ${path}`;
-  const hits = (pollBuckets.get(key) || []).filter(t => t > cut);
+  const hits = (pathBuckets.get(key) || []).filter(t => t > cut);
   if (hits.length >= max) {
-    pollBuckets.set(key, hits);
+    pathBuckets.set(key, hits);
     return Math.ceil((hits[0] + RATE_WINDOW_MS - now) / 1000);
   }
   hits.push(now);
-  pollBuckets.set(key, hits);
+  pathBuckets.set(key, hits);
   // opportunistic cleanup so the map cannot grow without bound
-  if (pollBuckets.size > 5000) {
-    for (const [k, v] of pollBuckets) {
-      if (!v.some(t => t > cut)) pollBuckets.delete(k);
+  if (pathBuckets.size > 5000) {
+    for (const [k, v] of pathBuckets) {
+      if (!v.some(t => t > cut)) pathBuckets.delete(k);
     }
   }
   return 0;
@@ -252,7 +255,7 @@ const server = createServer(async (req, res) => {
     // the API is throttled harder than static reads
     if (url.pathname.startsWith('/api/') || url.pathname === '/healthz' || url.pathname === '/readyz') {
       const ip = clientIp(req);
-      const retry = rateLimited(ip) || pollLimited(ip, url.pathname);
+      const retry = rateLimited(ip) || pathLimited(ip, url.pathname);
       if (retry) {
         return json(res, 429, { error: 'slow down' }, headOnly);
       }

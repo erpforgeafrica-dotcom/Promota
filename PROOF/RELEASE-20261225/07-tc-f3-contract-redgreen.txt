@@ -1,0 +1,6 @@
+  PASS  OLD live.proof expectation false-fails on the correct 0007 contract (red)
+  PASS  NEW live.proof expectation holds on the 0007 contract (green)
+  PASS  exactly one row exists after the duplicate
+
+  PASS 3   FAIL 0
+  TC-F3 CONTRACT CHECK: ALL HOLD

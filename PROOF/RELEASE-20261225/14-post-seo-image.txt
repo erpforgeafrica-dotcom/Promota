@@ -1,0 +1,12 @@
+image contents (server.mjs import graph vs Dockerfile COPY)
+
+  PASS  every imported local file exists
+  PASS  server.mjs imports are discovered
+  PASS  the image ships "api"
+  PASS  the image ships "providers"
+  PASS  the image ships "server.mjs"
+  PASS  api/ is copied (server.mjs imports ./api/routes.mjs)
+  PASS  providers/ is copied (routes + worker import ../providers/*)
+
+  PASS 7   FAIL 0
+  IMAGE CONTENTS: ALL HOLD

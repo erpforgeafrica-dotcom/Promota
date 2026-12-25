@@ -273,6 +273,22 @@ const routes = await import('../api/routes.mjs');
     check('OTP request never echoes the raw PIN', !('pin' in r.body), JSON.stringify(r.body));
     check('OTP request reports which provider sent the code', r.body.provider === 'termii', JSON.stringify(r.body));
 
+    // TC-F9: an immediate resend to the same number must be refused with 429.
+    // The IP limiter alone cannot stop a rotated-IP flood aimed at one victim
+    // number, and every accepted request spends an SMS credit.
+    const again = await routes.requestOtp({ body: { phone: '08030000000' }, headers: {} });
+    check('OTP request refuses an immediate resend to the same number',
+      again.status === 429 && again.body.retryAfter > 0, JSON.stringify(again));
+
+    // The cooldown is one minute; advance the clock instead of waiting.
+    const realNow = Date.now;
+    Date.now = () => realNow() + 61_000;
+    try {
+      const later = await routes.requestOtp({ body: { phone: '08030000000' }, headers: {} });
+      check('OTP request allows a resend after the cooldown expires',
+        later.status === 200 && later.body.sent === true, JSON.stringify(later));
+    } finally { Date.now = realNow; }
+
     const v = await routes.verifyOtp({ body: { phone: '08030000000' }, headers: {} });
     check('OTP verify still refuses when no pin is supplied', v.status === 400, JSON.stringify(v));
   } finally {
@@ -314,21 +330,24 @@ const routes = await import('../api/routes.mjs');
   };
 
   try {
-    const r = await routes.requestOtp({ body: { phone: '08030000000' }, headers: {} });
+    // A different number from the Termii block: the per-number resend cooldown
+    // is process-wide, and this block must also prove a second number is not
+    // held by the first number's cooldown.
+    const r = await routes.requestOtp({ body: { phone: '08030000001' }, headers: {} });
     check('BulkSMS OTP request succeeds', r.status === 200 && r.body.sent === true, JSON.stringify(r.body));
     check('BulkSMS OTP request reports the provider', r.body.provider === 'bulksms', JSON.stringify(r.body));
     check('BulkSMS OTP request returns a signed challenge as pinId',
       typeof r.body.pinId === 'string' && r.body.pinId.startsWith('bs1.'), String(r.body.pinId).slice(0, 12));
     check('BulkSMS OTP request hit the sandbox base',
       Boolean(smsUrl && smsUrl.includes('/api/sandbox/v2/sms')), String(smsUrl));
-    check('BulkSMS OTP SMS went to the international number', smsBody?.to === '2348030000000', String(smsBody?.to));
+    check('BulkSMS OTP SMS went to the international number', smsBody?.to === '2348030000001', String(smsBody?.to));
     check('BulkSMS OTP SMS used the non-skipping gateway', smsBody?.gateway === 'direct-refund', String(smsBody?.gateway));
 
     const code = /\b(\d{4,8})\b/.exec(String(smsBody?.body || ''))?.[1] || null;
     check('the SMS body carries the code', Boolean(code), String(smsBody?.body));
 
     const wrong = await routes.verifyOtp({
-      body: { phone: '08030000000', pinId: r.body.pinId, pin: code === '1111' ? '2222' : '1111' }, headers: {},
+      body: { phone: '08030000001', pinId: r.body.pinId, pin: code === '1111' ? '2222' : '1111' }, headers: {},
     });
     check('BulkSMS OTP verify refuses a wrong code with 400', wrong.status === 400, JSON.stringify(wrong));
 
@@ -338,7 +357,7 @@ const routes = await import('../api/routes.mjs');
     let passed = false, reachedDb = false;
     try {
       const good = await routes.verifyOtp({
-        body: { phone: '08030000000', pinId: r.body.pinId, pin: code }, headers: {},
+        body: { phone: '08030000001', pinId: r.body.pinId, pin: code }, headers: {},
       });
       passed = good.status === 200;
     } catch (e) {

@@ -1,0 +1,11 @@
+
+> owoworks@0.1.0 audit:dom
+> node scripts/checkDomContract.mjs
+
+  PASS  every <script src> resolves to a file
+  PASS  every element lookup has a target (11 pages, 10 scripts, 252 refs)
+  NOTE  1 shared script(s) look up ids only some host pages ship
+          -> landing.js: #auth-back, #auth-form, #auth-otp, #auth-otp-hint, #auth-otp-step, #auth-phone, #auth-phone-step, #auth-status, #auth-submit, #close-modal, #modal, #modal-content, #modal-subtitle, #modal-title
+
+  2 PASS   0 FAIL
+  DOM CONTRACT: PASS

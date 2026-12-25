@@ -1,0 +1,257 @@
+
+> owoworks@0.1.0 site
+> node scripts/checkSite.mjs
+
+
+about.html
+  PASS  html lang set
+  PASS  title 15 chars
+  PASS  meta description 120 chars
+  PASS  viewport meta present
+  PASS  1 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  23 local asset(s) exist (+ optional config.js)
+  PASS  3 button(s), 5 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  1 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  2 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+
+admin.html
+  PASS  html lang set
+  PASS  title 23 chars
+  PASS  meta description 109 chars
+  PASS  viewport meta present
+  PASS  1 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  12 local asset(s) exist (+ optional config.js)
+  PASS  22 button(s), 13 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  1 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  1 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+  PASS  sign-out button hidden until signed in
+
+approval-queue.html
+  PASS  html lang set
+  PASS  title 34 chars
+  PASS  meta description 113 chars
+  PASS  viewport meta present
+  PASS  1 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  8 local asset(s) exist (+ optional config.js)
+  PASS  11 button(s), 14 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  0 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  1 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+
+blog.html
+  PASS  html lang set
+  PASS  title 55 chars
+  PASS  meta description 147 chars
+  PASS  viewport meta present
+  PASS  7 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  31 local asset(s) exist (+ optional config.js)
+  PASS  11 button(s), 13 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  2 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  2 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+  PASS  auth form is novalidate (JS validates each step)
+  PASS  hidden OTP input starts disabled
+  PASS  auth dialog has role=dialog and aria-modal
+
+business.html
+  PASS  html lang set
+  PASS  title 36 chars
+  PASS  meta description 114 chars
+  PASS  viewport meta present
+  PASS  1 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  12 local asset(s) exist (+ optional config.js)
+  PASS  11 button(s), 9 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  1 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  1 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+  PASS  sign-out button hidden until signed in
+
+contact.html
+  PASS  html lang set
+  PASS  title 17 chars
+  PASS  meta description 119 chars
+  PASS  viewport meta present
+  PASS  1 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  23 local asset(s) exist (+ optional config.js)
+  PASS  3 button(s), 5 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  1 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  2 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+
+dashboard.html
+  PASS  html lang set
+  PASS  title 29 chars
+  PASS  meta description 115 chars
+  PASS  viewport meta present
+  PASS  1 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  15 local asset(s) exist (+ optional config.js)
+  PASS  15 button(s), 12 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  1 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  1 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+  PASS  sign-out button hidden until signed in
+
+index.html
+  PASS  html lang set
+  PASS  title 44 chars
+  PASS  meta description 148 chars
+  PASS  viewport meta present
+  PASS  14 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  28 local asset(s) exist (+ optional config.js)
+  PASS  21 button(s), 20 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  2 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  2 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+  PASS  auth form is novalidate (JS validates each step)
+  PASS  hidden OTP input starts disabled
+  PASS  auth dialog has role=dialog and aria-modal
+
+privacy.html
+  PASS  html lang set
+  PASS  title 24 chars
+  PASS  meta description 128 chars
+  PASS  viewport meta present
+  PASS  1 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  16 local asset(s) exist (+ optional config.js)
+  PASS  3 button(s), 4 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  1 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  2 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+
+refund.html
+  PASS  html lang set
+  PASS  title 23 chars
+  PASS  meta description 162 chars
+  PASS  viewport meta present
+  PASS  1 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  16 local asset(s) exist (+ optional config.js)
+  PASS  3 button(s), 4 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  1 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  2 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+
+terms.html
+  PASS  html lang set
+  PASS  title 26 chars
+  PASS  meta description 141 chars
+  PASS  viewport meta present
+  PASS  1 anchor(s) resolve
+  PASS  no duplicate ids
+  PASS  16 local asset(s) exist (+ optional config.js)
+  PASS  3 button(s), 4 .btn element(s)
+  PASS  no phone hardcoded (use a form or real line)
+  PASS  no unsanctioned testimonials
+  PASS  1 image(s) have alt
+  PASS  reduced-motion respected
+  PASS  theme-color meta present
+  PASS  2 theme toggle(s) labelled with aria-pressed
+  PASS  no-flash theme boot present
+  PASS  light theme tokens present
+  PASS  color-scheme declared
+  PASS  global [hidden] rule present
+  PASS  no inline style attributes
+  PASS  .legal-page layout rule present
+  PASS  .legal-page .container rule present
+  PASS  .legal-meta rule present
+  PASS  UTF-8 clean across 24 web files
+  PASS  font shorthands do not use inherit as a family
+  PASS  robots.txt allows the public site and names the sitemap
+  PASS  sitemap.xml lists 4 shipped public pages
+  PASS  modal focus trap present
+  PASS  mobile menu closes on Escape
+
+------------------------------------------------------------
+  PASS 227  FAIL 0
+  SITE CHECK: PASS

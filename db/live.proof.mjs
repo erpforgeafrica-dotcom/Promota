@@ -12,7 +12,8 @@
  *   1. a visitor CAN submit a sign-up and gets only their own code + position
  *   2. a visitor CANNOT read, update or delete the sign-up list
  *   3. a visitor CANNOT read the migration ledger
- *   4. a duplicate sign-up is refused with the same answer every time
+ *   4. a duplicate sign-up is indistinguishable from the first (0007 oracle
+ *      fix): identical success shape, same code and position, one row
  *   5. an ordinary signed-in account is also blocked from the sign-up list
  *   6. the row and its notification event really exist (checked as admin)
  *   7. every test row and test account is removed afterwards
@@ -67,6 +68,7 @@ const password = 'Proof!' + suffix + 'Aa1';
 
 let createdUserId = null;
 let referralCode = null;
+let firstBody = null;
 
 console.log(`Live proof against ${URL_}`);
 console.log(`Test number ${phone.slice(0, 4)}****${phone.slice(-2)} (never printed in full twice)\n`);
@@ -84,6 +86,7 @@ try {
     check('visitor can submit a sign-up', ok, `status=${r.status} body=${JSON.stringify(r.body)}`);
     if (ok) {
       referralCode = r.body.referral_code;
+      firstBody = r.body;
       check('response has an 8-character invite code',
         /^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{8}$/.test(referralCode || ''), String(referralCode));
       check('response carries no personal data',
@@ -96,14 +99,19 @@ try {
 
   /* ------------------------------------------------------- 2. DUPLICATE */
   {
+    // 0007 oracle fix: a duplicate returns the IDENTICAL success shape —
+    // same code, same position — so membership cannot be probed. The old
+    // pre-0007 expectation (ok:false + "already on the list") false-failed
+    // on correct live behaviour (TC-F3). Section 7 proves exactly one row.
     const r = await rpc('submit_lead', {
       p_lane: 'promoter', p_full_name: 'Proof Tester', p_phone: phone,
       p_consent_at: new Date().toISOString()
     }, ANON);
-    check('duplicate sign-up is refused, not duplicated',
-      r.status === 200 && r.body && r.body.ok === false &&
-      /already on the list/i.test(r.body.message || ''),
-      `status=${r.status} body=${JSON.stringify(r.body)}`);
+    check('duplicate sign-up is indistinguishable from the first (0007 oracle fix)',
+      r.status === 200 && r.body && r.body.ok === true &&
+      JSON.stringify(r.body) === JSON.stringify(firstBody) &&
+      !JSON.stringify(r.body).includes(phone),
+      `status=${r.status} body=${JSON.stringify(r.body)} first=${JSON.stringify(firstBody)}`);
   }
 
   /* ------------------------------------------- 3. VISITOR CANNOT READ */

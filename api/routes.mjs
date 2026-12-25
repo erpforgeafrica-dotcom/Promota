@@ -53,12 +53,27 @@ async function requireSession(req) {
 
 /* -------------------------------------------------------------- auth: OTP */
 
+/* Resend cooldown: one code per number per minute. The IP limiter in
+ * server.mjs cannot stop a rotated-IP flood aimed at a single victim number,
+ * and every accepted request spends an SMS credit. In-process, same caveat
+ * as the failed-attempt ledger in providers/bulksms.mjs: exact for the
+ * single-process deploy, cleared by a restart. */
+const OTP_RESEND_COOLDOWN_MS = 60_000;
+const otpLastSent = new Map();
+
 /** POST /api/auth/otp/request  { phone } */
 export async function requestOtp(req) {
   // Input is validated BEFORE any dependency check: a malformed phone is a
   // client error (400) and must not be masked as "provider down" (503).
   const phone = normalisePhone(req.body?.phone);
   if (!phone) return fail('a valid Nigerian phone number is required');
+
+  const last = otpLastSent.get(phone);
+  const now = Date.now();
+  if (last && now - last < OTP_RESEND_COOLDOWN_MS) {
+    const retryAfter = Math.ceil((OTP_RESEND_COOLDOWN_MS - (now - last)) / 1000);
+    return fail('a code was just sent to this number — wait before requesting another', 429, { retryAfter });
+  }
 
   if (!sms.configured()) return fail('SMS provider is not configured', 503);
 
@@ -74,6 +89,12 @@ export async function requestOtp(req) {
     // omitting it made the whole OTP login flow impossible. With BulkSMS this
     // is a signed challenge, not a vendor handle — either way the PIN itself is
     // NEVER returned or logged.
+    otpLastSent.set(phone, Date.now());
+    // opportunistic cleanup so the map cannot grow without bound
+    if (otpLastSent.size > 5000) {
+      const t = Date.now();
+      for (const [k, v] of otpLastSent) if (t - v >= OTP_RESEND_COOLDOWN_MS) otpLastSent.delete(k);
+    }
     return ok({ sent: true, phone: phone, network: info.network, pinId, provider: sms.provider() }, 200);
   } catch (e) {
     return fail(`could not send the code: ${String(e.message).slice(0, 120)}`, 502);

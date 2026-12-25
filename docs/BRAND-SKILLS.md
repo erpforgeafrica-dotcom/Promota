@@ -31,3 +31,23 @@ OwoWorks (clear — see BRAND.md §1 for the bench).
 
 Trademark, CAC and domain availability remain UNVERIFIED and are recorded as blockers,
 not assumed. A web search is not a clearance search.
+
+## 2026-12-25 — release-pass skill adoption (owner-requested)
+
+**Rule applied:** same as 2026-10-02 — repositories fetched and read, methods
+adopted, no third-party skill code executed. Fetch venue: shallow clones in a
+scratch directory outside the repo (not shipped).
+
+| Source | URL | Read | Adopted | Not adopted |
+|---|---|---|---|---|
+| obra/superpowers | https://github.com/obra/superpowers | `verification-before-completion`, `systematic-debugging` SKILL.md in full | Evidence-before-claims gate (fresh command output before any "done"); root-cause-first debugging with red-green regression proof | Plugin install, hooks, worktree automation (repo already has its own release procedure) |
+| mattpocock/skills | https://github.com/mattpocock/skills | `engineering/code-review` SKILL.md in full; catalogue of 39 skills | Two-axis release review (Standards vs Spec) run as independent passes, mirroring `promota-release-gate`'s two-pass rule | TS-specific skills (repo is vanilla JS, zero deps), tracker integration |
+| multica-ai/andrej-karpathy-skills | https://github.com/multica-ai/andrej-karpathy-skills | `CLAUDE.md` in full | Think-before-coding, simplicity-first, surgical changes, goal-driven verification — already the house rules in `AGENTS.md`; reinforces them | Nothing to install (single guidelines file) |
+| DietrichGebert/ponytail | https://github.com/dietrichgebert/ponytail | `skills/ponytail/SKILL.md` in full | Smallest-complete-change ladder (reuse → stdlib → installed dep → minimum code); fix root cause once in shared code; non-trivial logic ships a check; never cut validation/security/a11y | Band/telemetry UI, persistent mode commands |
+| affaan-m/ECC (formerly everything-claude-code) | https://github.com/affaan-m/ECC | `skills/security-review` and `skills/codebase-onboarding` SKILL.md | Security checklist adapted to this stack: secrets incl. git-history scan, input validation, PostgREST filter injection, RLS column grants, CSP, CSRF/SameSite/Fetch-Metadata, rate limiting, error/log redaction, pre-deploy checklist | Framework-specific code (zod/DOMpurify/express/Solana — repo is zero-dependency vanilla Node), the other 300+ skills not relevant to this pass |
+| AgriciDaniel/claude-seo (the free "Claude SEO" skill promoted by Julian Goldie SEO; no Goldie attribution found inside the repo — matched via his 2026-10-03 article and video coverage, attribution UNVERIFIED) | https://github.com/AgriciDaniel/claude-seo | `skills/seo-audit` SKILL.md (defining part); sub-skill catalogue | Fetch-once corpus, technical/content/schema/sitemap/visual audit categories, verified-facts honesty gate (no invented ratings/counts), evidence-cited findings with effort/impact prioritisation | Their Python scripts and paid-API extensions (DataForSEO, GSC, Matomo) — not run; the repo's own `scripts/checkSite.mjs` + live probes are the venue |
+
+"Julian Goldie SEO" and "ECC" were resolved by web search on 2026-12-25:
+Goldie's own Agent OS is not public (paid community only); the free SEO skill
+his article/videos point to is `claude-seo`. "ponytail" resolved to
+DietrichGebert/ponytail. Ambiguity is recorded, not hidden.

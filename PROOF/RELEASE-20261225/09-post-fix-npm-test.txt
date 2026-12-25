@@ -1,0 +1,827 @@
+
+> owoworks@0.1.0 test
+> node apps/web/phone.test.mjs && node apps/web/lead.test.mjs && node apps/web/auth.test.mjs && node api/api.test.mjs && node scripts/checkImage.mjs && node db/ledger.test.mjs && node db/leads.test.mjs && node db/points.test.mjs && node db/policy.test.mjs && node db/redemption-integrity.test.mjs && node db/views-evidence.test.mjs && node db/mutual-promotion.test.mjs && node providers/termii.test.mjs && node providers/bulksms.test.mjs && node providers/sms.test.mjs && node providers/dataManager.test.mjs && node providers/payoutCrypto.test.mjs && node scripts/audit-ui-wiring.mjs && node scripts/checkDomContract.mjs
+
+  PASS  12-digit +234 rejected (regression)  "234803000000" -> null
+  PASS  12-digit spaced +234 rejected (regression)  "+234803000000" -> null
+  PASS  national MTN-style  "08030000000" -> 08030000000
+  PASS  international  "+2348030000000" -> 08030000000
+  PASS  international no plus  "2348030000000" -> 08030000000
+  PASS  international spaced  "+234 803 000 0000" -> 08030000000
+  PASS  national spaced  "0803 000 0000" -> 08030000000
+  PASS  national 070  "07030000000" -> 07030000000
+  PASS  national 0813  "08130000000" -> 08130000000
+  PASS  national 0903  "09030000000" -> 09030000000
+  PASS  10-digit national rejected  "0803000000" -> null
+  PASS  12-digit national rejected  "080300000000" -> null
+  PASS  14-digit rejected  "23480300000000" -> null
+  PASS  letters rejected  "abcdefghijk" -> null
+  PASS  empty rejected  "" -> null
+  PASS  all-zero rejected  "00000000000" -> null
+  PASS  234 + national form rejected  "+2340803000000" -> null
+
+  PASS 17   FAIL 0
+  PASS  ref extracted and uppercased
+  PASS  ref absent without param
+  PASS  ref captured bounded at 16 chars (exact-8 enforced downstream)
+  PASS  ref taken from multi-param query
+  PASS  valid 8-char code accepted
+  PASS  ambiguous glyphs rejected (0/O/1/I/L)
+  PASS  wrong lengths rejected
+  PASS  lowercase rejected (codes are uppercase)
+  PASS  utm captured
+  PASS  utm absent without params
+  PASS  payload carries lane/name/phone
+  PASS  payload carries ref + utm + fresh consent
+  PASS  payload honeypot is empty (bots fill it, users never do)
+  PASS  payload has no secrets, keys or PII beyond the lead itself
+  PASS  submit args use the exact p_* names the function declares
+  PASS  submit args carry the values through unchanged
+  PASS  submit args keep the honeypot empty for a human
+  PASS  submit args expose no key material
+  PASS  share URL embeds the code
+  PASS  query stripped before ref attached
+  PASS  whatsapp intent encoded
+  PASS  twitter intent encoded
+  PASS  facebook intent encoded
+  PASS  share copy makes no income promise
+
+  PASS 24   FAIL 0
+  PASS  no fragment leaves the session alone
+  PASS  owner token adopted
+  PASS  admin token adopted
+  PASS  support token adopted
+  PASS  promoter token refused (login CSRF)
+  PASS  expired owner token refused
+  PASS  token without exp refused
+  PASS  malformed token refused
+  PASS  two-part token refused
+  PASS  other fragment ignored
+  PASS  empty token refused
+  PASS  adoption survives replaceState failure
+
+  PASS 12   FAIL 0
+  PASS  a freshly issued session verifies
+  PASS  the session carries its role
+  PASS  a tampered signature is rejected
+  PASS  a swapped payload is rejected
+  PASS  a garbage token is rejected
+  PASS  an empty token is rejected
+  PASS  a null token is rejected
+  PASS  an expired session is rejected
+  PASS  bearer() extracts a token case-insensitively
+  PASS  bearer() ignores a malformed header
+  PASS  canonical phone spellings are the ones the DB already accepts
+  PASS  OTPs are always 4 digits
+  PASS  OTPs actually vary (not constant)
+  PASS  webhook accepts the correct hash
+  PASS  webhook rejects a wrong hash
+  PASS  webhook rejects a missing hash
+  PASS  webhook rejects a hash of the wrong length
+  PASS  webhook fails CLOSED when no secret is configured
+  PASS  route POST /api/auth/otp/request is registered
+  PASS  route POST /api/auth/otp/verify is registered
+  PASS  route GET /api/me is registered
+  PASS  route GET /api/tasks is registered
+  PASS  route GET /api/tasks/mine is registered
+  PASS  route POST /api/redeem is registered
+  PASS  route GET /api/referrals is registered
+  PASS  route POST /api/webhooks/flutterwave is registered
+  PASS  route GET /healthz is registered
+  PASS  route GET /api/mining/status is registered
+  PASS  route GET /api/mining/traces is registered
+  PASS  route GET /api/social/status is registered
+  PASS  route POST /api/social/connect is registered
+  PASS  route POST /api/social/test is registered
+  PASS  route POST /api/v1/campaigns is registered
+  PASS  route POST /api/v1/campaign-owners is registered
+  PASS  route GET /api/v1/campaign-owner is registered
+  PASS  route GET /api/v1/business/campaigns is registered
+  PASS  route POST /api/v1/kyc/basic is registered
+  PASS  route POST /api/v1/kyc/identity is registered
+  PASS  route GET /api/v1/kyc/payout-account is registered
+  PASS  route POST /api/v1/kyc/payout-account is registered
+  PASS  route GET /api/plans is registered
+  PASS  route GET /api/admin/campaign/owners is registered
+  PASS  route GET /api/admin/kyc is registered
+  PASS  route GET /api/admin/plugins is registered
+  PASS  route GET /api/v1/promoter/earnings is registered
+  PASS  route GET /api/v1/promoter/referrals is registered
+  PASS  route GET /api/v1/promoter/payouts is registered
+  PASS  route POST /api/v1/checkin is registered
+  PASS  route GET /api/v1/checkin is registered
+  PASS  route GET /api/v1/promotion/cards is registered
+  PASS  route POST /api/v1/promotion/cards is registered
+  PASS  route GET /api/v1/promotion/cards/mine is registered
+  PASS  route GET /api/v1/promotion/pairs is registered
+  PASS  route POST /api/v1/promotion/pairs is registered
+  PASS  route GET /api/v1/admin/promotion/cards is registered
+  PASS  route GET /api/v1/admin/promotion/deliveries is registered
+  PASS  route POST /api/v1/admin/promotion/expire is registered
+  PASS  dynamic route POST /api/admin/tasks/0b0e0000-0000-0000-0000-000000000001/approve is registered
+  PASS  dynamic route GET /api/admin/tasks/0b0e0000-0000-0000-0000-000000000001/proofs is registered
+  PASS  dynamic route POST /api/admin/campaigns/0b0e0000-0000-0000-0000-000000000001/fund is registered
+  PASS  dynamic route POST /api/admin/campaigns/0b0e0000-0000-0000-0000-000000000001/confirm is registered
+  PASS  dynamic route POST /api/admin/campaign/owners/0b0e0000-0000-0000-0000-000000000001/verify is registered
+  PASS  dynamic route POST /api/admin/kyc/0b0e0000-0000-0000-0000-000000000001/verify is registered
+  PASS  dynamic route POST /api/v1/campaigns/0b0e0000-0000-0000-0000-000000000001/payment-link is registered
+  PASS  dynamic route GET /api/v1/campaigns/0b0e0000-0000-0000-0000-000000000001/payments is registered
+  PASS  dynamic route POST /api/v1/promotion/pairs/0b0e0000-0000-0000-0000-000000000001/accept is registered
+  PASS  dynamic route POST /api/v1/promotion/pairs/0b0e0000-0000-0000-0000-000000000001/deliver is registered
+  PASS  dynamic route POST /api/v1/admin/promotion/cards/0b0e0000-0000-0000-0000-000000000001/review is registered
+  PASS  dynamic route POST /api/v1/admin/promotion/deliveries/0b0e0000-0000-0000-0000-000000000001/review is registered
+  PASS  task claim handler exists for the server PATTERNS table
+  PASS  task submit handler exists for the server PATTERNS table
+  PASS  GET /api/me refuses without a session
+  PASS  GET /api/tasks refuses without a session
+  PASS  GET /api/referrals refuses without a session
+  PASS  POST /api/redeem refuses without a session
+  PASS  POST /api/v1/checkin refuses without a session
+  PASS  GET /api/v1/checkin refuses without a session
+  PASS  the payout webhook refuses a bad signature
+  PASS  the payout webhook refuses a non-JSON body
+  PASS  the payout webhook ignores events it does not act on
+  PASS  OTP request refuses a malformed phone
+  PASS  OTP verify refuses without a pin
+  PASS  GET /api/v1/kyc/payout-account refuses without a session
+  PASS  POST /api/v1/kyc/payout-account refuses without a session
+  PASS  GET /api/v1/business/campaigns refuses without a session
+  PASS  GET /api/plans refuses without a session
+  PASS  GET /api/v1/promotion/cards refuses without a session
+  PASS  POST /api/v1/promotion/cards refuses without a session
+  PASS  GET /api/v1/promotion/cards/mine refuses without a session
+  PASS  GET /api/v1/promotion/pairs refuses without a session
+  PASS  POST /api/v1/promotion/pairs refuses without a session
+  PASS  GET /api/v1/admin/promotion/cards refuses without a session
+  PASS  GET /api/v1/admin/promotion/deliveries refuses without a session
+  PASS  POST /api/v1/admin/promotion/expire refuses without a session
+  PASS  OTP request succeeds with a valid phone
+  PASS  OTP request returns the pinId that verifyOtp() requires
+  PASS  OTP request never echoes the raw PIN
+  PASS  OTP request reports which provider sent the code
+  PASS  OTP request refuses an immediate resend to the same number
+  PASS  OTP request allows a resend after the cooldown expires
+  PASS  OTP verify still refuses when no pin is supplied
+  PASS  BulkSMS OTP request succeeds
+  PASS  BulkSMS OTP request reports the provider
+  PASS  BulkSMS OTP request returns a signed challenge as pinId
+  PASS  BulkSMS OTP request hit the sandbox base
+  PASS  BulkSMS OTP SMS went to the international number
+  PASS  BulkSMS OTP SMS used the non-skipping gateway
+  PASS  the SMS body carries the code
+  PASS  BulkSMS OTP verify refuses a wrong code with 400
+  PASS  BulkSMS OTP verify accepts the code the SMS carried
+  PASS  a challenge cannot be redeemed from a different phone number
+  PASS  healthz reports ok
+  PASS  healthz names every dependency it depends on
+  PASS  healthz never leaks a key or a URL
+  PASS  worker handles outbox topic "lead.captured"
+  PASS  worker handles outbox topic "login.perfect_month"
+  PASS  worker handles outbox topic "points.awarded"
+  PASS  worker handles outbox topic "promotion.card_reviewed"
+  PASS  worker handles outbox topic "promotion.delivery_approved"
+  PASS  worker handles outbox topic "promotion.delivery_rejected"
+  PASS  worker handles outbox topic "promotion.delivery_submitted"
+  PASS  worker handles outbox topic "promotion.mutual_completed"
+  PASS  worker handles outbox topic "promotion.pair_accepted"
+  PASS  worker handles outbox topic "promotion.pair_proposed"
+  PASS  worker handles outbox topic "redemption.requested"
+  PASS  worker handles outbox topic "referral.qualified"
+  PASS  worker handles outbox topic "referral_network.awarded"
+  PASS  worker handles outbox topic "task.approved"
+  PASS  worker handles outbox topic "task.auto_approved"
+  PASS  worker handles outbox topic "task.claimed"
+  PASS  the migration scan found the promotion topics
+
+  PASS 131   FAIL 0
+  API LAYER: ALL HOLD
+image contents (server.mjs import graph vs Dockerfile COPY)
+
+  PASS  every imported local file exists
+  PASS  server.mjs imports are discovered
+  PASS  the image ships "api"
+  PASS  the image ships "providers"
+  PASS  the image ships "server.mjs"
+  PASS  api/ is copied (server.mjs imports ./api/routes.mjs)
+  PASS  providers/ is copied (routes + worker import ../providers/*)
+
+  PASS 7   FAIL 0
+  IMAGE CONTENTS: ALL HOLD
+  PASS  balanced two-posting entry commits
+  PASS  UNBALANCED entry is refused at COMMIT (one-sided)
+  PASS  UNBALANCED entry is refused (mismatched amounts)
+  PASS  entry with a SINGLE posting is refused by the balance rule
+  PASS  zero-amount posting is refused
+  PASS  negative amount is refused (a negative debit IS a credit)
+  PASS  mixed-currency entry is refused
+  PASS  UPDATE on a posting is refused
+  PASS  DELETE on a posting is refused
+  PASS  audit row can be written (append path)
+  PASS  UPDATE on audit_log is refused
+  PASS  DELETE on audit_log is refused
+  PASS  duplicate ledger idempotency_key is refused
+  PASS  duplicate payout idempotency_key is refused
+  PASS  campaign created with a sane split
+  PASS  split that breaches the margin floor is refused
+  PASS  share + reserve exceeding 100% is refused
+  PASS  hold period outside 48-72h is refused
+  PASS  negative budget is refused
+  PASS  unfunded campaign cannot go LIVE
+  PASS  escrow funding writes a balanced entry to the campaign account
+  PASS  partial escrow is recorded but does not unlock launch
+  PASS  half-funded campaign cannot go LIVE
+  PASS  fully funded campaign goes LIVE
+  PASS  live campaign auto-pauses at 90% of budget
+  PASS  auto-pause actually moved the campaign to paused
+  PASS  spend above escrow is refused even when paused
+  PASS  task created in draft
+  PASS  draft -> assigned is legal
+  PASS  assigned -> paid (skipping review) is refused
+  PASS  second task created for transition coverage
+  PASS  draft -> approved is refused
+  PASS  assigned -> submitted -> checking -> approved is legal
+  PASS  approved -> submitted (regression) is refused
+  PASS  stale submitted task is auto-approved past its deadline
+  PASS  auto-approve actually moved the task to approved
+  PASS  auto-approve emits an outbox event
+  PASS  verified promoter can take a data reward
+  PASS  verified promoter can take a cash payout
+  PASS  unverified promoter cannot take cash (KYC tier 2 required)
+  PASS  unverified promoter cannot take data (verified phone required)
+  PASS  direct UPDATE of a role is refused (must use assign_role)
+  PASS  assign_role without the grant is refused
+  PASS  suspended state without a timestamp is refused
+  PASS  justified suspension (state + timestamp + reason) is recorded
+  PASS  promoter can raise a dispute on their task
+  PASS  open -> upheld (skipping review) is refused
+  PASS  open -> under_review -> upheld with a named reviewer is legal
+  PASS  second dispute opened for reviewer coverage
+  PASS  a decision without a named reviewer is refused
+  PASS  negative money setting is refused
+  PASS  basis-points setting above 10000 is refused
+  PASS  global sweep: no unbalanced entry survives
+  PASS  global sweep: every entry carries postings (single postings are refused by balance)
+  PASS  outbox rows are claimable with SKIP LOCKED
+  PASS  a reversal entry is the sanctioned way to correct
+  UNVERIFIED  assign_role success path with a real grant
+          -> needs an authenticated session with role.assign; PGlite has no JWTs. Prove on Supabase staging.
+  UNVERIFIED  settings write-gating (settings.write permission)
+          -> RLS is bypassed by the PGlite superuser by design. Prove with anon/authenticated JWTs on Supabase staging.
+
+  PASS 56   FAIL 0   UNVERIFIED 2
+  LEDGER INVARIANTS: ALL HOLD
+  NOTE: UNVERIFIED items are not passes. Each names its proof venue (Supabase staging).
+  PASS  lead captured, code auto-assigned in legal alphabet
+  PASS  referral code is 8 chars from the unambiguous alphabet
+  PASS  duplicate phone is refused (one identity per lead)
+  PASS  malformed phone is refused
+  PASS  honeypot-filled submission is refused
+  PASS  stale consent (older than 30 minutes) is refused
+  PASS  future consent is refused
+  PASS  client-supplied code in illegal shape is refused
+  PASS  referred lead resolves against a real code
+  PASS  unknown referral code is refused
+  PASS  preview_referral masks the referrer (no phone, no full surname)
+  PASS  preview_referral says false for unknown codes
+  PASS  lead_position reports queue number and referral count, no PII
+  PASS  every captured lead emits an outbox event for the SMS worker
+  PASS  40 generated codes are ALL exactly 8 characters (regression)
+  PASS  40 generated codes use only the look-alike-free alphabet (regression)
+  PASS  generated codes are not all identical (randomness is real)
+  PASS  phone column exists under an honest name
+  PASS  healthcheck reports ok and leaks nothing
+  PASS  the four operational database functions all exist
+  PASS  anon CANNOT run the data-deletion function
+  PASS  anon CANNOT assign roles
+  PASS  anon cannot touch the leads table at all (submit_lead RPC only)
+  PASS  anon cannot read the money ledger
+  PASS  anon cannot touch the migration ledger (regression: 0006)
+  PASS  migration ledger has row level security turned on (regression: 0006)
+  PASS  anon MAY call submit_lead (the single public write path)
+  PASS  submit_lead returns ok plus a queue position and invite code
+  PASS  submit_lead response contains NO personal data
+  PASS  submit_lead actually stored the row, normalised from spaced input
+  PASS  submit_lead returns the SAME success shape for a known number (no membership oracle)
+  PASS  a returning number recovers its original code (same keys, same value shapes)
+  PASS  known-vs-new responses carry no distinguishing status or message
+  PASS  repeat submission response contains NO personal data
+  PASS  a repeat submission stores no second row
+  PASS  submit_lead refuses a filled honeypot
+  PASS  a refused honeypot submission stores nothing
+  PASS  submit_lead refuses consent given hours ago
+  PASS  submit_lead refuses consent dated in the future
+  PASS  submit_lead refuses an unreadable phone number
+  PASS  phone helper accepts every valid spelling and rejects the rest
+  UNVERIFIED  anon INSERT-only policy over HTTP (no select/update/delete for anon)
+          -> PGlite superuser bypasses RLS by design. Table GRANTs are proven above; the policy itself is proven by db/live.proof.mjs against the real Supabase project with an anon JWT.
+
+  PASS 41   FAIL 0   UNVERIFIED 1
+  LEAD CAPTURE: ALL HOLD
+  PASS  levels ladder is seeded
+  PASS  the first three levels require zero referrals
+  PASS  the referral gate starts at the level the owner configured
+  PASS  the cash unlock level is a setting, not a constant
+  PASS  a task reward can be awarded
+  PASS  UPDATE on a point entry is refused
+  PASS  DELETE on a point entry is refused
+  PASS  re-awarding the same task returns 0
+  PASS  a task pays exactly once
+  PASS  only one point entry exists for the task
+  PASS  points_balance sums entries (100 for one task)
+  PASS  a task reward with no task_id is refused
+  PASS  a zero-point entry is refused
+  PASS  a negative-point task reward is refused
+  PASS  points cannot be awarded for an unassigned task
+  PASS  a profile cannot refer itself
+  PASS  one referee cannot be referred twice
+  PASS  a valid referral is recorded
+  PASS  an unqualified referral awards ZERO points
+  PASS  an unqualified referral is not counted
+  PASS  qualifying a referral succeeds
+  PASS  referral points land for the REFERRER (100 + 300)
+  PASS  re-qualifying the same referral returns 0
+  PASS  referral points are paid once
+  PASS  referral reward is positive (points, never negative cash)
+  PASS  the referee earns no points for being referred
+  PASS  250 points + 1 referral does not reach a referral-gated level
+  PASS  bulk points can be added for the gate test
+  PASS  4000 points but only 1 referral is still below level 4
+  PASS  next_level_requirements reports the referral shortfall
+  PASS  cash is NOT unlocked below the configured level
+  PASS  cash redemption is refused below the unlock level
+  PASS  a data redemption without a network is refused
+  PASS  a redemption below the minimum is refused
+  PASS  a redemption above the balance is refused
+  PASS  a zero-point redemption is refused
+  PASS  a valid data redemption is created
+  PASS  redeeming debits the points (4150 - 500 = 3650)
+  PASS  only one redemption row exists for that key
+  PASS  replaying the same redemption does not double-debit
+  PASS  a redemption cannot be marked fulfilled with no provider reference
+  PASS  reversing a point entry is allowed
+  PASS  a reversal nets the balance back out
+  PASS  re-reversing the same entry is a no-op
+  PASS  a reversal with no target entry is refused
+  PASS  a second task awards its own value
+  PASS  the second promoter earns 250 for their own task
+  PASS  a referee can be qualified only via their first task
+  PASS  that referral qualifies
+  PASS  the new referrer earns exactly one referral award (300)
+  PASS  a promoter with points but no referrals sits at a low level
+  PASS  points are readable per profile
+  PASS  row level security is enabled on levels
+  PASS  row level security is enabled on point_entries
+  PASS  row level security is enabled on referrals
+  PASS  row level security is enabled on redemptions
+  PASS  a promoter cannot set their own task points
+  PASS  the refusal names the platform-owned reason
+  PASS  the task points are unchanged after the attempt
+  UNVERIFIED  anon cannot read another promoter's points over HTTP
+          -> PGlite superuser bypasses RLS. Venue: db/live.proof.mjs against Supabase staging with an authenticated JWT.
+  UNVERIFIED  client cannot insert point_entries directly
+          -> Table GRANTs are revoked from anon/authenticated; the policy itself is proven on staging with real JWTs.
+
+  PASS 59   FAIL 0   UNVERIFIED 2
+  POINTS MODEL: ALL HOLD
+  PASS  post is classified content
+  PASS  repost is classified distribution
+  PASS  share is classified distribution
+  PASS  review is classified review
+  PASS  like is classified prohibited
+  PASS  comment is classified prohibited
+  PASS  follow is classified prohibited
+  PASS  subscribe is classified prohibited
+  PASS  view is classified prohibited
+  PASS  join_channel is classified prohibited
+  PASS  a new like task is refused
+  PASS  a new follow task is refused
+  PASS  changing a task to a prohibited action is refused
+  PASS  a review without a verified purchase is refused
+  PASS  a verified-purchase review is allowed
+  PASS  a new post is classified content
+  PASS  a new task gets its own attribution code
+  PASS  a new task records the policy version
+  PASS  attribution codes are unique
+  PASS  a task with no disclosure tag is refused
+  PASS  claiming before acknowledging the policy is refused
+  PASS  acknowledging a stale policy version is refused
+  PASS  a creator can acknowledge the current policy
+  PASS  the acknowledgement is recorded on the profile
+  PASS  a legacy like task cannot be claimed
+  PASS  the legacy task stays in draft (data is kept, not deleted)
+  PASS  a disclosed content task can be claimed once acknowledged
+  PASS  the claim is assigned to the creator
+  PASS  the claimed task keeps its attribution code
+  PASS  a creator cannot hold two tasks from the same campaign
+  PASS  a second creator can acknowledge the policy
+  PASS  an unreleased task cannot be claimed
+  PASS  a different creator can claim the second task
+  PASS  work already assigned under the old policy can still be paid
+  PASS  the legacy payout lands in the creator balance
+  PASS  ack_task_policy keeps a pinned search_path
+  PASS  claim_task keeps a pinned search_path
+  PASS  guard_task_policy keeps a pinned search_path
+  PASS  all three hardened functions exist
+
+  PASS 39   FAIL 0
+  POLICY GATE: ALL HOLD
+  APPLIED  local/0000_auth_stub.sql  (47ms)
+  APPLIED  0001_core.sql  (596ms)
+  APPLIED  0002_leads.sql  (136ms)
+  APPLIED  0003_access_control.sql  (57ms)
+  APPLIED  0004_submit_lead.sql  (13ms)
+  APPLIED  0005_fix_phone_normaliser.sql  (29ms)
+  APPLIED  0006_secure_migration_ledger.sql  (9ms)
+  APPLIED  0007_fix_submit_lead_oracle.sql  (6ms)
+  APPLIED  0008_points_levels.sql  (312ms)
+  APPLIED  0009_competitions_ambassadors.sql  (207ms)
+  APPLIED  0010_flags.sql  (81ms)
+  APPLIED  0011_audit_view.sql  (12ms)
+  APPLIED  0012_close_the_loop.sql  (324ms)
+  APPLIED  0013_login_rewards.sql  (65ms)
+  APPLIED  0014_redemption_integrity.sql  (13ms)
+  APPLIED  0015_views_evidence.sql  (43ms)
+  APPLIED  0016_money_flows.sql  (171ms)
+  APPLIED  0017_points_integrity.sql  (22ms)
+  APPLIED  0018_task_policy_gate.sql  (66ms)
+  APPLIED  0019_promotion_point_kinds.sql  (4ms)
+  APPLIED  0020_mutual_promotion.sql  (413ms)
+
+[0014] plan_code column exists
+  PASS  redemptions.plan_code is present
+
+[0014] a data redemption now REQUIRES a plan code
+  PASS  data redemption with null plan_code is refused
+  PASS  data redemption with blank plan_code is refused
+
+[0014] nonce-scoped idempotency
+  PASS  a data redemption with a plan code is created
+  PASS  the plan code was persisted on the redemption
+  PASS  the outbox event carries the plan code
+  PASS  replaying the SAME nonce is idempotent (no throw)
+  PASS  replay produced exactly one redemption row
+  PASS  replay produced exactly one outbox event
+  PASS  a NEW nonce for the same amount is a genuine second redemption
+  PASS  the second redemption actually debited points
+
+[0014] negative balance is impossible
+  PASS  a redemption above the balance is still refused
+  PASS  a raw negative-balance insert is refused by the trigger
+
+13 pass, 0 fail
+
+[0015] provenance
+  PASS  task_proofs.views_source exists
+  PASS  a client-claimed count may not claim it was scraped
+  PASS  an unknown provenance is refused
+
+[0015] a typed view count is not evidence
+  PASS  a promoter can submit a typed view count
+  PASS  a typed 50,000-view count pays ZERO points
+  PASS  the unverified claim does NOT consume the task bonus (points_bonus stays null)
+  PASS  no views_bonus entry was written for a typed count
+
+[0015] a reviewer-supplied count pays
+  PASS  a reviewer can correct the evidence row
+  PASS  a reviewer-confirmed 50,000 views pays the additive brackets (50+100+200+400=750)
+  PASS  the task records the bonus it paid
+  PASS  exactly one views_bonus entry of 750 points was written
+  PASS  replaying the award returns the same 750 and pays nothing twice
+  PASS  still exactly one views_bonus entry after the replay
+
+[0015] a scraped count pays
+  PASS  a scraped proof row is recorded
+  PASS  a scraped 2,000 views pays 50+100 = 150
+
+[0015] no evidence, no bonus
+  PASS  a task with no proof row pays no views bonus
+  PASS  a task with no evidence keeps its bonus unconsumed
+
+17 pass, 0 fail
+  PASS  a promoter cannot approve a promotion card
+  PASS  an admin can activate a card in review
+  PASS  activation records who approved and when
+  PASS  an admin can reject a card in review
+  PASS  a second review of the same card is refused
+  PASS  a card with an http link is refused
+  PASS  a card with a one-word title is refused
+  PASS  a card cannot be born active
+  PASS  a member cannot promote their own card
+  PASS  a member cannot offer someone else's card as their own
+  PASS  a draft card cannot be offered
+  PASS  a card still in review cannot be offered
+  PASS  a valid invitation creates a proposed pair
+  PASS  the pair records both members and the proposer
+  PASS  a second open pair with the same member is refused
+  PASS  the proposer cannot accept their own invitation
+  PASS  a stranger cannot accept the invitation
+  PASS  the invited member can accept and the clock starts
+  PASS  the delivery window matches the setting (72h)
+  PASS  a pair cannot be accepted twice
+  PASS  a stranger cannot deliver on the pair
+  PASS  a plain http post URL is refused
+  PASS  an unsupported platform is refused
+  PASS  a delivery without a disclosure is refused
+  PASS  a compliant delivery is accepted
+  PASS  the delivery promotes the PARTNER card, by construction
+  PASS  a member cannot deliver twice on one pair
+  PASS  a promotion delivery cannot be inserted directly
+  PASS  a promoter cannot review their own delivery
+  PASS  an admin approval returns the approved state and the base points
+  PASS  the delivering member is paid exactly 100 points
+  PASS  the partner is not paid before delivering
+  PASS  the reward is booked as promotion_reward
+  PASS  a replayed approval is reported, not re-paid
+  PASS  the second approval completes the pair and pays the mutual bonus
+  PASS  member A ends on 350 (100 reward + 250 bonus)
+  PASS  member B ends on 350 (100 reward + 250 bonus)
+  PASS  the pair is completed and stamped
+  PASS  a replayed second approval cannot double the bonus
+  PASS  exactly two mutual bonus entries exist for the pair
+  PASS  exactly one mutual-completed event was emitted
+  PASS  a delivery on a proposed pair is refused
+  PASS  a rejection without a reason is refused
+  PASS  an admin rejection returns zero points
+  PASS  the rejected member is paid nothing
+  PASS  a rejected side does not complete the pair
+  PASS  the rejection is in the append-only audit log
+  PASS  a member under the cap can open a pair
+  PASS  a second pair is allowed up to the cap
+  PASS  the proposer open-pair cap is enforced
+  PASS  the invited member is protected by the same cap
+  PASS  the weekly invitation cap is enforced
+  PASS  an accepted pair past its deadline expires
+  PASS  the expired pair is marked expired
+  PASS  a proposed pair without a deadline is untouched by the sweep
+  PASS  a second sweep changes nothing
+  UNVERIFIED  anon cannot read another member's promotion pair over HTTP
+          -> PGlite superuser bypasses RLS. Venue: db/live.proof.mjs against Supabase staging with real JWTs.
+  UNVERIFIED  the browser cannot write promo_pairs or promo_deliveries directly
+          -> Table GRANTs are revoked from anon/authenticated; the policy is proven on staging with real JWTs.
+
+  PASS 56   FAIL 0   UNVERIFIED 2
+  MUTUAL PROMOTION: ALL HOLD
+  PASS  no key → configured() is false
+  PASS  no key → a call refuses instead of firing
+  PASS  no key → no http was fired
+  PASS  balance → numeric balance + currency
+  PASS  balance → GET get-balance
+  PASS  balance → key travels in the query, no body
+  PASS  sendOtp → succeeds against a body-key-only API
+  PASS  sendOtp → returns the 5-minute ttl
+  PASS  sendOtp → POST sms/otp/send
+  PASS  sendOtp → api_key in the JSON body (the production bug)
+  PASS  sendOtp → recipient is bare international digits
+  PASS  sendOtp → message_type NUMERIC
+  PASS  sendOtp → default sender id
+  PASS  sendOtp → dnd channel by default
+  PASS  sendOtp → pin_attempts 3
+  PASS  sendOtp → pin_time_to_live 5
+  PASS  sendOtp → pin_length matches the 4-digit seed
+  PASS  sendOtp → placeholder matches pin_length
+  PASS  sendOtp → the caller-generated pin is sent
+  PASS  sendOtp → message text carries the placeholder
+  PASS  sendOtp → pin_type NUMERIC
+  PASS  sendOtp → pin_id_str is accepted
+  PASS  sendOtp → env sender id wins
+  PASS  sendOtp → env channel wins
+  PASS  sendOtp → a 6-digit pin sets pin_length 6
+  PASS  sendOtp → placeholder tracks 6 digits
+  PASS  sendOtp → no usable pin falls back to pin_length 4
+  PASS  sendOtp → no digits means no pin field
+  PASS  sendOtp → pin_id fallback chain still resolves
+  PASS  sendOtp → 2xx without pin_id throws (cannot ever verify)
+  PASS  verify → SUCCESS resolves true
+  PASS  verify → INVALID resolves false, not an error
+  PASS  verify → POST api_key + pin_id + pin
+  PASS  verify → 404 Token not found resolves false
+  PASS  verify → expired token resolves false
+  PASS  verify → 401 auth fault throws (never a silent false)
+  PASS  verify → 5xx outage throws
+  PASS  verify → { verified:true } also resolves true
+  PASS  lookup → MTN mapped
+  PASS  lookup → phone_number in the query
+  PASS  lookup → country_code defaults to NG
+  PASS  lookup → country_code env override is sent
+  PASS  lookup → nested carrier mapped
+  PASS  lookup → AIRTEL mapped
+  PASS  lookup → unknown operator keeps the raw name
+  PASS  lookup → a network fault never blocks signup
+  PASS  sendSms → message id returned
+  PASS  sendSms → POST sms/send
+  PASS  sendSms → api_key in the body
+  PASS  sendSms → recipient is bare international digits
+  PASS  sendSms → plain generic contract
+  PASS  error → names the route and the provider message
+  PASS  error → never echoes the api key
+  PASS  error → a non-JSON body still yields a message
+  PASS  error → the query-string key is not in the message
+  PASS  stub models live auth → query-only POST is rejected
+
+56 pass, 0 fail
+  PASS  no token → configured() is false
+  PASS  no token → sandbox() defaults to false
+  PASS  no token → a call refuses instead of firing
+  PASS  no token → a send refuses instead of firing
+  PASS  no token → no http was fired
+  PASS  BULKSMS_API_KEY is accepted as the token alias
+  PASS  default base → production /api/v2
+  PASS  BULKSMS_SANDBOX=1 → sandbox() is true
+  PASS  BULKSMS_SANDBOX=1 → sandbox base URL
+  PASS  BULKSMS_SANDBOX=true is honoured
+  PASS  BULKSMS_SANDBOX=0 stays production
+  PASS  BULKSMS_BASE_URL override wins and trailing slash is trimmed
+  PASS  msisdn → local 0803… becomes 234803…
+  PASS  msisdn → +234 with spaces becomes bare digits
+  PASS  msisdn → already-international digits are untouched
+  PASS  msisdn → dashes are stripped
+  PASS  msisdn → empty input yields empty, not "234"
+  PASS  balance → numeric balance
+  PASS  balance → currency NGN
+  PASS  balance → formatted string kept
+  PASS  balance → sandbox flag reported
+  PASS  balance → GET /balance
+  PASS  balance → documented Bearer auth header
+  PASS  balance → accept: application/json
+  PASS  balance → no token in the query string
+  PASS  sendSms → message id returned
+  PASS  sendSms → cost/currency mapped
+  PASS  sendSms → recipients_count wins over the local list length
+  PASS  sendSms → gateway_used reported
+  PASS  sendSms → sandbox false on the live envelope
+  PASS  sendSms → POST /sms
+  PASS  sendSms → Bearer auth header
+  PASS  sendSms → JSON content type
+  PASS  sendSms → from is the default sender id
+  PASS  sendSms → multi-recipient list is normalised and comma-joined
+  PASS  sendSms → body carries the message
+  PASS  sendSms → gateway defaults to direct-refund
+  PASS  sendSms → unicode is not sent when false
+  PASS  sendSms → no callback_url unless configured
+  PASS  sendSms → env sender id wins
+  PASS  sendSms → env gateway used when no argument
+  PASS  sendSms → unicode:true is sent as a boolean
+  PASS  sendSms → callback_url from env
+  PASS  sendSms → customer_reference is sent
+  PASS  sendSms → single recipient still normalised
+  PASS  sendSms → sandbox flag surfaces in the result
+  PASS  sendSms → sender id capped at the documented 11 characters
+  PASS  sendSms → empty recipient refuses locally
+  PASS  sendSms → empty body refuses locally
+  PASS  sendSms → neither refusal fired http
+  PASS  sandbox → POST hits the sandbox base
+  PASS  sandbox → result is flagged sandbox
+  PASS  sandbox → zero cost preserved
+  PASS  sandbox → sandbox message id returned
+  PASS  error → 200 with status:"error" throws (no false success)
+  PASS  error → the BSNG code is surfaced
+  PASS  error → never echoes the token
+  PASS  error → 401 names the route and reason
+  PASS  error → 401 message carries no token
+  PASS  error → 5xx outage throws
+  PASS  error → a non-JSON body still yields a message
+  PASS  error → the token is not in that message either
+  PASS  otp send → pinId returned
+  PASS  otp send → 5-minute ttl
+  PASS  otp send → message id from the provider
+  PASS  otp send → one SMS was actually sent
+  PASS  otp send → recipient normalised
+  PASS  otp send → direct-refund, never the skipping corporate route
+  PASS  otp send → message contains the code and the ttl
+  PASS  otp send → the pin is not recoverable from pinId
+  PASS  otp send → payload holds only version/nonce/exp
+  PASS  otp verify → the right code resolves true
+  PASS  otp verify → success clears the attempt ledger
+  PASS  otp attack → a wrong code is false, not an error
+  PASS  otp attack → the wrong-code attempt is counted
+  PASS  otp attack → the right code still works after one miss
+  PASS  otp attack → a challenge is bound to its recipient
+  PASS  otp attack → a flipped signature is refused
+  PASS  otp attack → an edited expiry is refused
+  PASS  otp attack → malformed token "" is refused
+  PASS  otp attack → malformed token "nonsense" is refused
+  PASS  otp attack → malformed token "a.b" is refused
+  PASS  otp attack → malformed token "bs1.x.y" is refused
+  PASS  otp attack → malformed token "bs2.e30.x" is refused
+  PASS  otp attack → malformed token "bs1.bm90LWpzb2" is refused
+  PASS  otp attack → a correctly signed but expired challenge is refused
+  PASS  otp attack → rotating the secret invalidates old challenges
+  PASS  otp attack → five misses lock the challenge
+  PASS  otp attack → the right code is refused once locked
+  PASS  otp → missing OTP_SECRET/SESSION_SECRET throws loudly
+  PASS  otp → SESSION_SECRET is an accepted fallback
+  PASS  otp → a three digits pin is refused before any send
+  PASS  otp → a nine digits pin is refused before any send
+  PASS  otp → a letters pin is refused before any send
+  PASS  otp → a empty pin is refused before any send
+  PASS  otp → no http fired for the invalid pins
+  PASS  otp → an explicit gateway is honoured
+  PASS  otp → default ttl reported as 5 minutes
+  PASS  otp → an absurd ttl is clamped back to the default
+  PASS  otp → the clamped ttl is what the SMS says
+  PASS  otp → BULKSMS_OTP_GATEWAY is honoured
+
+101 pass, 0 fail
+  PASS  no credentials → provider() is "none"
+  PASS  no credentials → configured() is false
+  PASS  no credentials → a send refuses with an actionable message
+  PASS  no credentials → the message names both env vars
+  PASS  BulkSMS token only → bulksms is selected
+  PASS  Termii key only → termii is selected
+  PASS  both configured → bulksms wins by default
+  PASS  SMS_PROVIDER=termii is an explicit rollback
+  PASS  SMS_PROVIDER=bulksms with no token is chosen but NOT configured
+  PASS  a forced but credential-less provider still refuses
+  PASS  SMS_PROVIDER is case-insensitive
+  PASS  an unknown SMS_PROVIDER falls back to auto-detection
+  PASS  bulksms selected → the request goes to bulksmsnigeria
+  PASS  termii selected → the request goes to termii
+  PASS  facade sendOtp → still returns pinId (the route and the browser rely on it)
+  PASS  facade verifyOtp → accepts the pinId it just issued
+  PASS  facade verifyOtp → refuses a wrong pin
+  PASS  lookup → BulkSMS alone yields no carrier, never a guess
+  PASS  lookup → no request is sent when there is no lookup adapter
+  PASS  lookup → Termii supplies the carrier when present
+  PASS  lookup → the lookup went to Termii, not BulkSMS
+  PASS  result object carries no credential
+  PASS  provider() exposes only the vendor name
+  PASS  the vendor-import scan actually looked at source files
+  PASS  no module imports a vendor SMS adapter directly (everything goes through sms.mjs)
+
+25 pass, 0 fail
+  PASS  no provider → refuse + reversible
+  PASS  no provider → no http was fired
+  PASS  secret alone → not ready
+  PASS  pk+sk halves → ready
+  PASS  bearer pair is dotted
+  PASS  A delivers → ok
+  PASS  A delivers → provider attributed
+  PASS  A delivers → B was never run after success
+  PASS  A send carries plan_code + recipient
+  PASS  402 → failover lands on B
+  PASS  B got the SAME internal reference
+  PASS  B login happened once for this flow
+  PASS  UNKNOWN → no blind provider switch
+  PASS  UNKNOWN → stays retryable for the SAME provider
+  PASS  pending → parked, not failed
+  PASS  pending → B never attempted this pass
+  PASS  token cached across delivers
+  PASS  409 duplicate → pending (3-min swarm lock)
+  PASS  warm-up logged in exactly once
+  PASS  recheck → requery delivered
+  PASS  recheck did not re-login (token cache)
+  PASS  verifyWebhook accepts hex
+  PASS  verifyWebhook rejects wrong pin sig
+  PASS  verifyWebhook unusable without pin
+  PASS  request_id ≤50 chars
+  PASS  request_id charset safe
+  PASS  legacy 2xx without a delivery signal is NOT delivered
+  PASS  legacy explicit delivery is delivered and attributed
+  PASS  legacy delivery without a provider reference is refused
+  PASS  legacy 5xx does not report success
+  PASS  legacy 5xx keeps the UNKNOWN marker
+  PASS  an unknown provider name does not throw
+  PASS  an unknown provider name is reported
+  PASS  an unknown provider name does not kill the delivery
+
+34 pass, 0 fail
+  PASS  a configured key reports configured
+  PASS  the key source is the dedicated variable
+  PASS  the envelope carries a version prefix
+  PASS  the envelope has four parts
+  PASS  the clear number is not in the envelope
+  PASS  the round trip returns the original
+  PASS  a different key cannot decrypt
+  PASS  a tampered body fails to decrypt
+  PASS  a malformed envelope fails loudly
+  PASS  an empty envelope fails loudly
+  PASS  the fallback key makes the module configured
+  PASS  the fallback key source is reported
+  PASS  the fallback encrypts and decrypts
+  PASS  a rotated session secret cannot decrypt
+  PASS  with no key the module is not configured
+  PASS  with no key encryption refuses rather than storing plaintext
+  PASS  with no key decryption refuses
+  PASS  last4 takes the final four digits
+  PASS  last4 ignores formatting
+  PASS  last4 of a short number is empty
+  PASS  last4 of nothing is empty
+
+21 pass, 0 fail
+  PASS  every direct PostgREST RPC exists in db/migrations (submit_lead, lead_position, preview_referral)
+  PASS  every UI call has a server route (64 distinct calls, 12 scripts)
+  NOTE  9 route(s) with no page caller (internal / admin / partner use)
+          -> POST /api/webhooks/flutterwave, GET /healthz, GET /api/zapia/status, GET /api/zapia/candidates, GET /api/social/status, POST /api/social/connect, POST /api/social/test, GET /api/blog, GET /api/v1/promoter/referrals
+  PASS  every launch-critical route has a page caller (14 checked)
+  PASS  every internal page link resolves (3 targets)
+  PASS  every <button> is bound to a handler or a data hook
+
+  5 PASS   0 FAIL
+  UI WIRING: PASS
+  PASS  every <script src> resolves to a file
+  PASS  every element lookup has a target (11 pages, 10 scripts, 252 refs)
+  NOTE  1 shared script(s) look up ids only some host pages ship
+          -> landing.js: #auth-back, #auth-form, #auth-otp, #auth-otp-hint, #auth-otp-step, #auth-phone, #auth-phone-step, #auth-status, #auth-submit, #close-modal, #modal, #modal-content, #modal-subtitle, #modal-title
+
+  2 PASS   0 FAIL
+  DOM CONTRACT: PASS

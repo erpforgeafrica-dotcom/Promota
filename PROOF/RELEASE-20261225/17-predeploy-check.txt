@@ -1,0 +1,10 @@
+  FAIL  required env names present
+          -> missing: SUPABASE_URL, SUPABASE_ANON_KEY, FLUTTERWAVE_SECRET_KEY, SESSION_SECRET, SUPABASE_SECRET_KEY OR SUPABASE_SERVICE_ROLE_KEY
+  FAIL  SMS credential present
+          -> missing: one of BULKSMS_API_TOKEN, TERMII_API_KEY
+  PASS  CSP snapshot still contains script-src 'self'
+  FAIL  migration parity
+          -> cannot verify: no database service credential in env (set SUPABASE_SECRET_KEY or SUPABASE_SERVICE_ROLE_KEY, and SUPABASE_URL)
+
+  PASS 1   WARN 0   FAIL 3
+  PREDEPLOY CHECK: NO-GO

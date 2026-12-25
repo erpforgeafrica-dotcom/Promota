@@ -204,6 +204,7 @@ for (const f of html) {
     else {
       const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
       const invalid = locs.filter(u => !u.startsWith('https://promota.click/')
+        || /[?#]/.test(u)
         || /dashboard|admin|business|approval-queue|privacy|refund|terms/i.test(u));
       const missingUrls = locs.filter(u => {
         const pathname = u.replace('https://promota.click/', '').split('?')[0].split('#')[0];
@@ -212,7 +213,25 @@ for (const f of html) {
       if (locs.length < 2) bad('sitemap.xml', 'fewer than two public URLs');
       else if (invalid.length) bad('sitemap.xml', `private/legal URL(s) should not be listed: ${invalid.join(', ')}`);
       else if (missingUrls.length) bad('sitemap.xml', `URL(s) have no shipped page: ${missingUrls.join(', ')}`);
-      else ok(`sitemap.xml lists ${locs.length} shipped public pages`);
+      else {
+        ok(`sitemap.xml lists ${locs.length} shipped public pages`);
+        /* Every public page must carry its canonical URL and an og:title,
+           so shared links and crawlers resolve one address per page. */
+        const seoGaps = [];
+        for (const u of locs) {
+          const pathname = u.replace('https://promota.click/', '') || 'index.html';
+          const page = readFileSync(join(WWW, pathname), 'utf8').replace(/<!--[\s\S]*?-->/g, '');
+          const canonical = `https://promota.click/${pathname === 'index.html' ? '' : pathname}`;
+          const canonTag = page.match(/<link\b[^>]*\brel="canonical"[^>]*>/);
+          const canonHref = canonTag && (canonTag[0].match(/\bhref="([^"]*)"/) || [])[1];
+          if (canonHref !== canonical) seoGaps.push(`${pathname}: canonical`);
+          const ogTag = page.match(/<meta\b[^>]*\bproperty="og:title"[^>]*>/);
+          const ogContent = ogTag && (ogTag[0].match(/\bcontent="([^"]+)"/) || [])[1];
+          if (!ogContent) seoGaps.push(`${pathname}: og:title`);
+        }
+        if (seoGaps.length) bad('public-page SEO', seoGaps.join(', '));
+        else ok('every public page carries its canonical URL and og:title');
+      }
     }
   }
 

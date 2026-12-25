@@ -1,0 +1,135 @@
+  PASS  a freshly issued session verifies
+  PASS  the session carries its role
+  PASS  a tampered signature is rejected
+  PASS  a swapped payload is rejected
+  PASS  a garbage token is rejected
+  PASS  an empty token is rejected
+  PASS  a null token is rejected
+  PASS  an expired session is rejected
+  PASS  bearer() extracts a token case-insensitively
+  PASS  bearer() ignores a malformed header
+  PASS  canonical phone spellings are the ones the DB already accepts
+  PASS  OTPs are always 4 digits
+  PASS  OTPs actually vary (not constant)
+  PASS  webhook accepts the correct hash
+  PASS  webhook rejects a wrong hash
+  PASS  webhook rejects a missing hash
+  PASS  webhook rejects a hash of the wrong length
+  PASS  webhook fails CLOSED when no secret is configured
+  PASS  route POST /api/auth/otp/request is registered
+  PASS  route POST /api/auth/otp/verify is registered
+  PASS  route GET /api/me is registered
+  PASS  route GET /api/tasks is registered
+  PASS  route GET /api/tasks/mine is registered
+  PASS  route POST /api/redeem is registered
+  PASS  route GET /api/referrals is registered
+  PASS  route POST /api/webhooks/flutterwave is registered
+  PASS  route GET /healthz is registered
+  PASS  route GET /api/mining/status is registered
+  PASS  route GET /api/mining/traces is registered
+  PASS  route GET /api/social/status is registered
+  PASS  route POST /api/social/connect is registered
+  PASS  route POST /api/social/test is registered
+  PASS  route POST /api/v1/campaigns is registered
+  PASS  route POST /api/v1/campaign-owners is registered
+  PASS  route GET /api/v1/campaign-owner is registered
+  PASS  route GET /api/v1/business/campaigns is registered
+  PASS  route POST /api/v1/kyc/basic is registered
+  PASS  route POST /api/v1/kyc/identity is registered
+  PASS  route GET /api/v1/kyc/payout-account is registered
+  PASS  route POST /api/v1/kyc/payout-account is registered
+  PASS  route GET /api/plans is registered
+  PASS  route GET /api/admin/campaign/owners is registered
+  PASS  route GET /api/admin/kyc is registered
+  PASS  route GET /api/admin/plugins is registered
+  PASS  route GET /api/v1/promoter/earnings is registered
+  PASS  route GET /api/v1/promoter/referrals is registered
+  PASS  route GET /api/v1/promoter/payouts is registered
+  PASS  route POST /api/v1/checkin is registered
+  PASS  route GET /api/v1/checkin is registered
+  PASS  route GET /api/v1/promotion/cards is registered
+  PASS  route POST /api/v1/promotion/cards is registered
+  PASS  route GET /api/v1/promotion/cards/mine is registered
+  PASS  route GET /api/v1/promotion/pairs is registered
+  PASS  route POST /api/v1/promotion/pairs is registered
+  PASS  route GET /api/v1/admin/promotion/cards is registered
+  PASS  route GET /api/v1/admin/promotion/deliveries is registered
+  PASS  route POST /api/v1/admin/promotion/expire is registered
+  PASS  dynamic route POST /api/admin/tasks/0b0e0000-0000-0000-0000-000000000001/approve is registered
+  PASS  dynamic route GET /api/admin/tasks/0b0e0000-0000-0000-0000-000000000001/proofs is registered
+  PASS  dynamic route POST /api/admin/campaigns/0b0e0000-0000-0000-0000-000000000001/fund is registered
+  PASS  dynamic route POST /api/admin/campaigns/0b0e0000-0000-0000-0000-000000000001/confirm is registered
+  PASS  dynamic route POST /api/admin/campaign/owners/0b0e0000-0000-0000-0000-000000000001/verify is registered
+  PASS  dynamic route POST /api/admin/kyc/0b0e0000-0000-0000-0000-000000000001/verify is registered
+  PASS  dynamic route POST /api/v1/campaigns/0b0e0000-0000-0000-0000-000000000001/payment-link is registered
+  PASS  dynamic route GET /api/v1/campaigns/0b0e0000-0000-0000-0000-000000000001/payments is registered
+  PASS  dynamic route POST /api/v1/promotion/pairs/0b0e0000-0000-0000-0000-000000000001/accept is registered
+  PASS  dynamic route POST /api/v1/promotion/pairs/0b0e0000-0000-0000-0000-000000000001/deliver is registered
+  PASS  dynamic route POST /api/v1/admin/promotion/cards/0b0e0000-0000-0000-0000-000000000001/review is registered
+  PASS  dynamic route POST /api/v1/admin/promotion/deliveries/0b0e0000-0000-0000-0000-000000000001/review is registered
+  PASS  task claim handler exists for the server PATTERNS table
+  PASS  task submit handler exists for the server PATTERNS table
+  PASS  GET /api/me refuses without a session
+  PASS  GET /api/tasks refuses without a session
+  PASS  GET /api/referrals refuses without a session
+  PASS  POST /api/redeem refuses without a session
+  PASS  POST /api/v1/checkin refuses without a session
+  PASS  GET /api/v1/checkin refuses without a session
+  PASS  the payout webhook refuses a bad signature
+  PASS  the payout webhook refuses a non-JSON body
+  PASS  the payout webhook ignores events it does not act on
+  PASS  OTP request refuses a malformed phone
+  PASS  OTP verify refuses without a pin
+  PASS  GET /api/v1/kyc/payout-account refuses without a session
+  PASS  POST /api/v1/kyc/payout-account refuses without a session
+  PASS  GET /api/v1/business/campaigns refuses without a session
+  PASS  GET /api/plans refuses without a session
+  PASS  GET /api/v1/promotion/cards refuses without a session
+  PASS  POST /api/v1/promotion/cards refuses without a session
+  PASS  GET /api/v1/promotion/cards/mine refuses without a session
+  PASS  GET /api/v1/promotion/pairs refuses without a session
+  PASS  POST /api/v1/promotion/pairs refuses without a session
+  PASS  GET /api/v1/admin/promotion/cards refuses without a session
+  PASS  GET /api/v1/admin/promotion/deliveries refuses without a session
+  PASS  POST /api/v1/admin/promotion/expire refuses without a session
+  PASS  OTP request succeeds with a valid phone
+  PASS  OTP request returns the pinId that verifyOtp() requires
+  PASS  OTP request never echoes the raw PIN
+  PASS  OTP request reports which provider sent the code
+  FAIL  OTP request refuses an immediate resend to the same number
+          -> {"status":200,"body":{"sent":true,"phone":"08030000000","network":"MTN","pinId":"PIN-ABC-123","provider":"termii"}}
+  PASS  OTP request allows a resend after the cooldown expires
+  PASS  OTP verify still refuses when no pin is supplied
+  PASS  BulkSMS OTP request succeeds
+  PASS  BulkSMS OTP request reports the provider
+  PASS  BulkSMS OTP request returns a signed challenge as pinId
+  PASS  BulkSMS OTP request hit the sandbox base
+  PASS  BulkSMS OTP SMS went to the international number
+  PASS  BulkSMS OTP SMS used the non-skipping gateway
+  PASS  the SMS body carries the code
+  PASS  BulkSMS OTP verify refuses a wrong code with 400
+  PASS  BulkSMS OTP verify accepts the code the SMS carried
+  PASS  a challenge cannot be redeemed from a different phone number
+  PASS  healthz reports ok
+  PASS  healthz names every dependency it depends on
+  PASS  healthz never leaks a key or a URL
+  PASS  worker handles outbox topic "lead.captured"
+  PASS  worker handles outbox topic "login.perfect_month"
+  PASS  worker handles outbox topic "points.awarded"
+  PASS  worker handles outbox topic "promotion.card_reviewed"
+  PASS  worker handles outbox topic "promotion.delivery_approved"
+  PASS  worker handles outbox topic "promotion.delivery_rejected"
+  PASS  worker handles outbox topic "promotion.delivery_submitted"
+  PASS  worker handles outbox topic "promotion.mutual_completed"
+  PASS  worker handles outbox topic "promotion.pair_accepted"
+  PASS  worker handles outbox topic "promotion.pair_proposed"
+  PASS  worker handles outbox topic "redemption.requested"
+  PASS  worker handles outbox topic "referral.qualified"
+  PASS  worker handles outbox topic "referral_network.awarded"
+  PASS  worker handles outbox topic "task.approved"
+  PASS  worker handles outbox topic "task.auto_approved"
+  PASS  worker handles outbox topic "task.claimed"
+  PASS  the migration scan found the promotion topics
+
+  PASS 130   FAIL 1
+  API LAYER: BREACHED

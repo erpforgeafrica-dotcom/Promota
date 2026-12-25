@@ -1,0 +1,7 @@
+  PASS  first 5 OTP requests pass the budget (503 = provider unconfigured, limiter ran first)
+  PASS  6th and 7th OTP requests are throttled with 429
+  PASS  verify budget allows 10 then throttles with 429
+  PASS  an unbudgeted path still answers while OTP is throttled
+
+  PASS 4   FAIL 0
+  OTP BUDGET PROBE: ALL HOLD
