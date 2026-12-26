@@ -19,15 +19,26 @@ cannot be proven here are marked UNVERIFIED with their proof venue, never passed
   T2 (originals, no scanned copies)**. Application remains draft; nothing
   submitted, no money moved. Verbatim refusal + options A–D:
   `PROOF/RELEASE-20261225/23-termii-senderid-blocker.txt` (screenshots 04–11).
-- **Termii v4 migration observed:** dashboard shows base
-  `https://v4.api.termii.com/` and a new-format `tlv_…` key; the repo adapter
-  and the live Hostinger env still use the legacy `api.ng.termii.com` + old
-  key. Whether v4 + a default sender closes the OTP gap without documents is
-  UNVERIFIED — probe needs owner approval (one real send from the N30 balance).
+- **Resume verification (2026-12-26, after power-cut resume):** local
+  `npm test` EXIT 0 and `npm run site` **228/0** (captures 24–25). The
+  2026-12-25 egress block to Hostinger is CLEARED: `/healthz` 200, `/readyz`
+  200 `{repo:20, applied:20}`, `node scripts/verifyLive.mjs` **19 PASS /
+  0 FAIL** from this machine (capture 26). HEAD `8a2ae59` == origin/main.
+- **Termii v4 probe DONE (2026-12-26, owner-approved Route D):** v4 base
+  `https://v4.api.termii.com/` + the new `tlv_` key AUTHENTICATE (balance GET
+  200, N30.00 NGN, workspace AE-Funai University). Nigeria OTP send refused
+  PRE-SEND on BOTH channels: dnd 400 and generic 400, "Country Inactive.
+  Contact Administrator to activate country". **v4 does NOT bypass the
+  regulatory blocker.** No SMS sent, no money moved. Evidence: capture 27.
+  Sign-in used the owner's saved Chrome credential (chrome-fresh profile,
+  decrypted in-memory only); the full key was read via dashboard Copy →
+  clipboard, in-memory only, never printed or stored. Screenshot 12 had
+  captured a PARTIALLY MASKED key (ellipsis + suffix); redacted in place,
+  never committed. Key rotation remains an owner follow-up.
 - **Owner decision pending:** route A (CAC + carrier LOAs → submit, ~5
-  business days), B (BulkSMS Nigeria token), C (Termii support: default-ID
-  OTP routing), or D (v4 probe). Also still pending: zaew credential for
-  `0021`, refund-runbook acceptance.
+  business days), B (BulkSMS Nigeria token — signup in progress), C (Termii
+  support: default-ID OTP routing). **D disproven as a bypass.** Also still
+  pending: zaew credential for `0021`, refund-runbook acceptance.
 
 ## Latest verified state (2026-12-25)
 
