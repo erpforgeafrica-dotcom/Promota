@@ -35,10 +35,19 @@ cannot be proven here are marked UNVERIFIED with their proof venue, never passed
   clipboard, in-memory only, never printed or stored. Screenshot 12 had
   captured a PARTIALLY MASKED key (ellipsis + suffix); redacted in place,
   never committed. Key rotation remains an owner follow-up.
+- **Route B in progress (2026-12-26):** BulkSMS Nigeria signup is email-first
+  (verification link, then profile; **N50 free credit** on creation, no
+  funding needed). The AgentMail vault key is REVOKED (API gateway 403 for
+  any token), so the first verification mail to emmanuel-6092@agentmail.to
+  is unreadable here. Owner chose **Gmail relay**: registration restarted
+  with sabistack.acad@gmail.com (site displays it dot-less; Gmail-equivalent),
+  verification mail sent (screenshot 16). Owner pastes the one link; signup
+  then completes in the open Chrome window. Password = owner's existing
+  account password (saved Chrome credential), per owner instruction.
 - **Owner decision pending:** route A (CAC + carrier LOAs → submit, ~5
-  business days), B (BulkSMS Nigeria token — signup in progress), C (Termii
-  support: default-ID OTP routing). **D disproven as a bypass.** Also still
-  pending: zaew credential for `0021`, refund-runbook acceptance.
+  business days), C (Termii support: default-ID OTP routing). **D disproven
+  as a bypass.** Also still pending: zaew credential for `0021`,
+  refund-runbook acceptance, Termii key rotation follow-up.
 
 ## Latest verified state (2026-12-25)
 

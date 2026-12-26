@@ -33,16 +33,24 @@ without re-discovery. Read this + STATUS.md top section first.
   an invalid key). Clipboard read needs ctx.grantPermissions clipboard-read.
 
 ## In progress / next steps
-1. **Route B — BulkSMS Nigeria signup** (approved):
-   - bulksmsnigeria.com/register is behind Cloudflare → use the REAL open Chrome
-     window (CDP 9222), new tab; curl/jina get 403 bot-check.
-   - Sign up as owner: name Emmanuel EzeUdu, phone 09133591733, email
-     emmanuel-6092@agentmail.to, password = owner's existing account password
-     (read in-memory from chrome-fresh Login Data via the tmp scripts below).
-   - Verify via AgentMail inbox API (key = `Documents\my secrets vault.txt`
-     line ~21, read in-memory by script, never print; docs https://agent.email/skill.md).
-   - Login → API token → gitignored `Promota/.env` (`BULKSMS_API_TOKEN`; .env does
-     not exist on this machine yet — create with only what is needed).
+1. **Route B — BulkSMS Nigeria signup** (approved, IN PROGRESS):
+   - Flow is EMAIL-FIRST: register page takes email → CONTINUE → verification
+     link by mail → click link → profile form. N50 free credit on creation.
+   - Cloudflare passes in the REAL open Chrome (CDP 9222); curl/jina get 403.
+     The email input has NO name attribute — select `input[type="email"]`;
+     submit button is `CONTINUE`.
+   - AgentMail vault key (my secrets vault.txt line ~21) is REVOKED: AWS API
+     gateway 403 {"message":"Forbidden"} + WWW-Authenticate Bearer for ANY
+     token (dummy included). First verification mail (emmanuel-6092@agentmail.to)
+     is unreadable here; do not retry that key.
+   - **Owner chose Gmail relay (2026-12-26):** registration restarted with
+     sabistack.acad@gmail.com; verification mail SENT (screenshot 16; site
+     shows dot-less sabistackacad@gmail.com — Gmail dot-equivalent).
+     NEXT: owner pastes the one verification link → open in Chrome → profile
+     form: name Emmanuel EzeUdu, phone 09133591733, password = owner's existing
+     account password (chrome-fresh Login Data via tmp scripts, in-memory).
+   - Then: login → API token → gitignored `Promota/.env` (`BULKSMS_API_TOKEN`;
+     .env does not exist on this machine yet — create with only what is needed).
    - `node scripts/proof-bulksms.mjs` (sandbox, zero cost). Sender-ID rules:
      record; wallet funding = owner decision (always ask).
 2. **Route A / C decision (owner):** CAC + carrier LOAs (originals) vs Termii
