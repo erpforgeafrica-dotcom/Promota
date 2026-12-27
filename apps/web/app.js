@@ -102,8 +102,9 @@ function selectLane(name, focusTab) {
     t.tabIndex = on ? 0 : -1;
     if (on && focusTab) t.focus();
   });
-  extraLabel.textContent = LANES[name].label;
-  extraInput.placeholder = LANES[name].placeholder;
+  // Pages without the lead form (legal pages) still carry [data-lane] links.
+  if (extraLabel) extraLabel.textContent = LANES[name].label;
+  if (extraInput) extraInput.placeholder = LANES[name].placeholder;
 }
 
 tabs.forEach((t, i) => {
