@@ -1,0 +1,9 @@
+  PASS  fund_campaign_escrow returns the funded amount
+  PASS  campaign escrow balance (D-C) equals the funding
+  PASS  posting direction is D escrow / C platform cash
+  PASS  funded campaign can go LIVE
+  PASS  replay returns the escrow balance (positive, unchanged)
+  PASS  replay never posts a second entry
+  PASS  unfunded campaign still refused launch
+
+  7 pass, 0 fail

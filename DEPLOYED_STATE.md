@@ -39,6 +39,12 @@ Deploy script: `scripts/deploy-hostinger.mjs` (token file on the owner machine:
 
 ### Latest verification
 
+**2026-12-27:** commit `41853f9` auto-built from `main`; live `app.js` carries the
+`selectLane` null-guard and live legal pages serve `@promota.click` contact mail.
+`verifyLive` 19/0 ALL HOLD, `npm run site` 228/0, `/readyz` 20/20 ready:true.
+Full live-UI click/form/workflow proof: `PROOF/CONCLUDE-20261227/CONCLUSION.md`.
+Escrow fix `0021` prepared but NOT deployed (apply owner-gated; see CONCLUSION §2).
+
 Recorded in `STATUS.md` and the dated sections there; raw captures live in
 `PROOF/` and `audit/`. The 2026-12-15 remediation (commit `2b49ed0`,
 auto-built from `main`) recorded `verifyLive` PASS 19 / FAIL 0, live HSTS,

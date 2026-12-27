@@ -1,0 +1,23 @@
+{
+ "steps": [
+  {
+   "step": "open modal",
+   "opened": "signup-btn",
+   "modal": null
+  },
+  {
+   "step": "request OTP",
+   "filled": true,
+   "posts": [
+    {
+     "id": "19120.17",
+     "url": "https://promota.click/api/auth/otp/request",
+     "body": "{\"phone\":\"08012345678\"}",
+     "status": 502
+    }
+   ],
+   "status": "could not send the code: termii sms/otp/send: Country Inactive. Contact Administrator to activate country",
+   "errs": []
+  }
+ ]
+}

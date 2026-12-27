@@ -4,6 +4,28 @@
 **Rule:** nothing below is claimed without a passing check. Items that
 cannot be proven here are marked UNVERIFIED with their proof venue, never passed.
 
+## Latest verified state (2026-12-27)
+
+- **Conclude campaign** (`PROOF/CONCLUDE-20261227/CONCLUSION.md`): live UI swept
+  with real clicks on all 11 pages — **158 clicks, 0 console/page errors** after
+  fixes; auth modal open/Escape-close proven; signup OTP workflow proven to fail
+  honestly at the provider (502 Termii `Country Inactive`), not in code.
+- **Fixed and shipped** (`41853f9`, pushed, Hostinger auto-built, live-verified):
+  `selectLane` TypeError on legal pages (null-guard in `apps/web/app.js`);
+  dead `promota.ng` contact mail repointed to `promota.click` (MX valid).
+- **Escrow CRITICAL fix prepared:** `db/migrations/0021_fix_escrow_funding_direction.sql`
+  + `db/escrow-funding.test.mjs` (7/0, wired into `npm test`). Apply bundle
+  `PROOF/CONCLUDE-20261227/apply-0021-bundle.sql` (ledger checksum
+  `2956f1b7eccaf7fc`). **Push+apply held** until a dashboard session for the
+  zaew-owning account exists (no live session on this machine; owner sign-in
+  required). `/readyz` still 20/20 ready:true.
+- Gates post-fix: `npm test` exit 0, `npm run site` 228/0, `verifyLive` 19/0.
+- Re-confirmed owner blockers: Googlebot/Bingbot 403 at Hostinger edge (browser
+  UA 200); BulkSMS signup needs owner Gmail link/login; mailboxes for the four
+  published addresses unproven; CI billing; Flutterwave KYC; refund-runbook
+  acceptance; Termii rotation/papers.
+- No production rows written by the campaign; no secrets printed or stored.
+
 ## Latest verified state (2026-12-26)
 
 - **Termii account confirmed live in the dashboard:** `sabistack.acad@gmail.com`

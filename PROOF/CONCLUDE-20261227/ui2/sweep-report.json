@@ -1,0 +1,54 @@
+[
+ {
+  "page": "/admin.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota admin",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Theme",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Sign in",
+    "ok": true,
+    "nav": "https://promota.click/?next=/admin.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "My dashboard",
+    "ok": true,
+    "nav": "https://promota.click/?next=/dashboard.html",
+    "modal": null,
+    "errors": []
+   }
+  ],
+  "forms": [
+   {
+    "fi": 0,
+    "id": "auth-form",
+    "visible": false
+   }
+  ],
+  "skipped": [],
+  "challenged": false,
+  "url": "https://promota.click/admin.html",
+  "title": "Admin Console — Promota"
+ }
+]

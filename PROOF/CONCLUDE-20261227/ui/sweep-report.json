@@ -1,0 +1,1492 @@
+[
+ {
+  "page": "/index.html",
+  "loadErrors": [
+   {
+    "k": "HTTP403",
+    "d": "https://promota.click/index.html"
+   },
+   {
+    "k": "HTTP404",
+    "d": "https://promota.click/favicon.ico"
+   }
+  ],
+  "clicks": [],
+  "forms": [],
+  "skipped": [],
+  "url": "https://promota.click/index.html",
+  "title": "Checking your browser before accessing. Just a moment..."
+ },
+ {
+  "page": "/about.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Home",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "About",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Blog",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"4\"]"
+   },
+   {
+    "label": "Contact",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"5\"]"
+   },
+   {
+    "label": "Theme",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"6\"]"
+   },
+   {
+    "label": "Home",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"7\"]"
+   },
+   {
+    "label": "the blog",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"8\"]"
+   },
+   {
+    "label": "Back to Promota",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"9\"]"
+   },
+   {
+    "label": "Home",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"10\"]"
+   },
+   {
+    "label": "Blog",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"11\"]"
+   },
+   {
+    "label": "Contact",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"12\"]"
+   },
+   {
+    "label": "Privacy",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"13\"]"
+   },
+   {
+    "label": "Terms",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"14\"]"
+   }
+  ],
+  "forms": [],
+  "skipped": [
+   {
+    "label": "Refund",
+    "why": "money-path guardrail"
+   }
+  ],
+  "url": "https://promota.click/about.html",
+  "title": "About — Promota"
+ },
+ {
+  "page": "/blog.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Features",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "How It Works",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Pricing",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "FAQ",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Blog",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Theme",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"7\"]"
+   },
+   {
+    "label": "Login",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"8\"]"
+   },
+   {
+    "label": "Signup",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"9\"]"
+   },
+   {
+    "label": "GUIDES\n\nGetting Started with Promota in 5 Minutes\n\nFrom phon",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"10\"]"
+   },
+   {
+    "label": "PRODUCT\n\nHow Promota Keeps Your Work Safe: Verification, Dis",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"11\"]"
+   },
+   {
+    "label": "GUIDES\n\nReferral Levels Explained: How Your Network Grows Yo",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"13\"]"
+   },
+   {
+    "label": "GUIDES\n\nHow Promota Works: Your Guide to Earning from Brand ",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"15\"]"
+   },
+   {
+    "label": "Get started free",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"16\"]"
+   },
+   {
+    "label": "Plan a campaign",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"17\"]"
+   },
+   {
+    "label": "Promota",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"18\"]"
+   },
+   {
+    "label": "Features",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"19\"]"
+   },
+   {
+    "label": "How It Works",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"20\"]"
+   },
+   {
+    "label": "Pricing",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"21\"]"
+   },
+   {
+    "label": "FAQ",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"22\"]"
+   },
+   {
+    "label": "About",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"23\"]"
+   },
+   {
+    "label": "Blog",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"24\"]"
+   },
+   {
+    "label": "Contact",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"25\"]"
+   },
+   {
+    "label": "Privacy",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"26\"]"
+   },
+   {
+    "label": "Terms",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"27\"]"
+   }
+  ],
+  "forms": [
+   {
+    "fi": 0,
+    "fields": [
+     {
+      "tag": "INPUT",
+      "type": "tel",
+      "name": "phone",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "otp",
+      "required": true
+     }
+    ],
+    "fill": [
+     "phone=08012345678",
+     "otp=000000"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   }
+  ],
+  "skipped": [
+   {
+    "label": "FOR BUSINESSES\n\nFor Businesses: Fund a Campaign, Pay Only fo",
+    "why": "money-path guardrail"
+   },
+   {
+    "label": "EARNINGS\n\nWhy We Pay in Data Bundles: Rewards That Actually ",
+    "why": "money-path guardrail"
+   },
+   {
+    "label": "Refund",
+    "why": "money-path guardrail"
+   }
+  ],
+  "url": "https://promota.click/blog.html",
+  "title": "Promota Blog — Guides for Promoters and Nigerian Brands"
+ },
+ {
+  "page": "/contact.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Home",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "About",
+    "ok": true,
+    "nav": "https://promota.click/about.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Blog",
+    "ok": true,
+    "nav": "https://promota.click/blog.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Contact",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Theme",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"6\"]"
+   },
+   {
+    "label": "Home",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"7\"]"
+   },
+   {
+    "label": "FAQ on the home page",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"9\"]"
+   },
+   {
+    "label": "Back to Promota",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"10\"]"
+   },
+   {
+    "label": "Home",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"11\"]"
+   },
+   {
+    "label": "About",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"12\"]"
+   },
+   {
+    "label": "Blog",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"13\"]"
+   },
+   {
+    "label": "Privacy",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"14\"]"
+   },
+   {
+    "label": "Terms",
+    "ok": false,
+    "why": "selector not found: [data-sweep=\"15\"]"
+   }
+  ],
+  "forms": [],
+  "skipped": [
+   {
+    "label": "privacy@promota.ng",
+    "why": "mailto/tel"
+   },
+   {
+    "label": "Refund",
+    "why": "money-path guardrail"
+   }
+  ],
+  "url": "https://promota.click/contact.html",
+  "title": "Contact — Promota"
+ },
+ {
+  "page": "/privacy.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota\nNIGERIA PILOT",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Home",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "About",
+    "ok": true,
+    "nav": "https://promota.click/about.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Blog",
+    "ok": true,
+    "nav": "https://promota.click/blog.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Contact",
+    "ok": true,
+    "nav": "https://promota.click/contact.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Terms of Service",
+    "ok": true,
+    "nav": "https://promota.click/terms.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Light",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Back to Promota",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": [
+     {
+      "k": "EXC",
+      "d": "TypeError: Cannot set properties of null (setting 'textContent')\n    at selectLane (https://promota.click/app.js:105:26)\n    at HTMLAnchorElement.<anonymous> (https://promota.click/app.js:123:5)"
+     }
+    ]
+   },
+   {
+    "label": "Terms of Service",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Privacy Policy",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   }
+  ],
+  "forms": [],
+  "skipped": [
+   {
+    "label": "Refund Policy",
+    "why": "money-path guardrail"
+   },
+   {
+    "label": "privacy@promota.ng",
+    "why": "mailto/tel"
+   },
+   {
+    "label": "privacy@promota.ng",
+    "why": "mailto/tel"
+   },
+   {
+    "label": "privacy@promota.ng",
+    "why": "mailto/tel"
+   },
+   {
+    "label": "Refund Policy",
+    "why": "money-path guardrail"
+   }
+  ],
+  "url": "https://promota.click/privacy.html",
+  "title": "Privacy Policy — Promota"
+ },
+ {
+  "page": "/terms.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota\nNIGERIA PILOT",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Home",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "About",
+    "ok": true,
+    "nav": "https://promota.click/about.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Blog",
+    "ok": true,
+    "nav": "https://promota.click/blog.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Contact",
+    "ok": true,
+    "nav": "https://promota.click/contact.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Privacy Policy",
+    "ok": true,
+    "nav": "https://promota.click/privacy.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Dark",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Back to Promota",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": [
+     {
+      "k": "EXC",
+      "d": "TypeError: Cannot set properties of null (setting 'textContent')\n    at selectLane (https://promota.click/app.js:105:26)\n    at HTMLAnchorElement.<anonymous> (https://promota.click/app.js:123:5)"
+     }
+    ]
+   },
+   {
+    "label": "Terms of Service",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Privacy Policy",
+    "ok": true,
+    "nav": "https://promota.click/privacy.html",
+    "modal": null,
+    "errors": []
+   }
+  ],
+  "forms": [],
+  "skipped": [
+   {
+    "label": "Refund Policy",
+    "why": "money-path guardrail"
+   },
+   {
+    "label": "legal@promota.ng",
+    "why": "mailto/tel"
+   },
+   {
+    "label": "Refund Policy",
+    "why": "money-path guardrail"
+   }
+  ],
+  "url": "https://promota.click/terms.html",
+  "title": "Terms of Service — Promota"
+ },
+ {
+  "page": "/refund.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota\nNIGERIA PILOT",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Home",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "About",
+    "ok": true,
+    "nav": "https://promota.click/about.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Blog",
+    "ok": true,
+    "nav": "https://promota.click/blog.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Contact",
+    "ok": true,
+    "nav": "https://promota.click/contact.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Terms of Service",
+    "ok": true,
+    "nav": "https://promota.click/terms.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Privacy Policy",
+    "ok": true,
+    "nav": "https://promota.click/privacy.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Light",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Back to Promota",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": [
+     {
+      "k": "EXC",
+      "d": "TypeError: Cannot set properties of null (setting 'textContent')\n    at selectLane (https://promota.click/app.js:105:26)\n    at HTMLAnchorElement.<anonymous> (https://promota.click/app.js:123:5)"
+     }
+    ]
+   },
+   {
+    "label": "Terms of Service",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Privacy Policy",
+    "ok": true,
+    "nav": "https://promota.click/privacy.html",
+    "modal": null,
+    "errors": []
+   }
+  ],
+  "forms": [],
+  "skipped": [
+   {
+    "label": "refunds@promota.ng",
+    "why": "mailto/tel"
+   },
+   {
+    "label": "refunds@promota.ng",
+    "why": "mailto/tel"
+   },
+   {
+    "label": "support@promota.ng",
+    "why": "mailto/tel"
+   },
+   {
+    "label": "Refund Policy",
+    "why": "money-path guardrail"
+   }
+  ],
+  "url": "https://promota.click/refund.html",
+  "title": "Refund Policy — Promota"
+ },
+ {
+  "page": "/approval-queue.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Theme",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Save token",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Clear",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "All pending",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Submitted",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Checking",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Held",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Refresh",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Refresh trail",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   }
+  ],
+  "forms": [
+   {
+    "fi": 0,
+    "fields": [
+     {
+      "tag": "INPUT",
+      "type": "password",
+      "name": "session-token",
+      "required": false
+     }
+    ],
+    "fill": [
+     "session-token=000000"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "No token saved. The queue stays empty until sign in.",
+    "errors": []
+   },
+   {
+    "fi": 1,
+    "fields": [
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "reject-reason",
+      "required": true
+     }
+    ],
+    "fill": [
+     "reject-reason=uisweep"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "No token saved. The queue stays empty until sign in.",
+    "errors": []
+   }
+  ],
+  "skipped": [],
+  "url": "https://promota.click/approval-queue.html",
+  "title": "Approval Queue — Promota Reviewers"
+ },
+ {
+  "page": "/dashboard.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Business console",
+    "ok": true,
+    "nav": "https://promota.click/business.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Reviewer queue",
+    "ok": true,
+    "nav": "https://promota.click/approval-queue.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Theme",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Sign in or sign up",
+    "ok": true,
+    "nav": "https://promota.click/?next=/dashboard.html",
+    "modal": null,
+    "errors": []
+   }
+  ],
+  "forms": [
+   {
+    "fi": 0,
+    "fields": [
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "kind",
+      "required": false
+     },
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "network",
+      "required": false
+     },
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "planCode",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "points",
+      "required": true
+     }
+    ],
+    "fill": [
+     "kind=cash",
+     "network=GLO"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   },
+   {
+    "fi": 1,
+    "fields": [
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "promo-kind",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "promo-title",
+      "required": true
+     },
+     {
+      "tag": "TEXTAREA",
+      "type": "textarea",
+      "name": "promo-summary",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "url",
+      "name": "promo-link",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "url",
+      "name": "promo-media",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "promo-category",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "promo-city",
+      "required": false
+     }
+    ],
+    "fill": [
+     "promo-kind=creator",
+     "promo-title=uisweep",
+     "promo-summary=testmsg",
+     "promo-category=uisweep",
+     "promo-city=uisweep"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   },
+   {
+    "fi": 2,
+    "fields": [
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "kyc-basic-legal-name",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "kyc-basic-bank-name",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "kyc-basic-last4",
+      "required": true
+     }
+    ],
+    "fill": [
+     "kyc-basic-legal-name=UI Sweep Test",
+     "kyc-basic-bank-name=UI Sweep Test",
+     "kyc-basic-last4=uisweep"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   },
+   {
+    "fi": 3,
+    "fields": [
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "kyc-id-type",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "kyc-id-value",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "date",
+      "name": "kyc-dob",
+      "required": true
+     }
+    ],
+    "fill": [
+     "kyc-id-type=BVN",
+     "kyc-id-value=uisweep"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   },
+   {
+    "fi": 4,
+    "fields": [
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "legalName",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "bankName",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "bankCode",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "accountNumber",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "accountName",
+      "required": true
+     }
+    ],
+    "fill": [
+     "legalname=UI Sweep Test",
+     "bankname=UI Sweep Test",
+     "bankcode=000000",
+     "accountnumber=uisweep",
+     "accountname=UI Sweep Test"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   }
+  ],
+  "skipped": [],
+  "url": "https://promota.click/dashboard.html",
+  "title": "Dashboard — Promota Promoters"
+ },
+ {
+  "page": "/business.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota business",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Theme",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Sign in",
+    "ok": true,
+    "nav": "https://promota.click/?next=/business.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "My dashboard",
+    "ok": true,
+    "nav": "https://promota.click/?next=/dashboard.html",
+    "modal": null,
+    "errors": []
+   }
+  ],
+  "forms": [
+   {
+    "fi": 0,
+    "fields": [
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "title",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "platform",
+      "required": true
+     },
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "objective",
+      "required": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "type": "textarea",
+      "name": "brief",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "budget",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "price",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "promoterShareBp",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "fraudReserveBp",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "marginFloorBp",
+      "required": false
+     }
+    ],
+    "fill": [
+     "title=uisweep",
+     "platform=uisweep",
+     "objective=signup",
+     "brief=testmsg"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   },
+   {
+    "fi": 1,
+    "fields": [
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "payments-campaign",
+      "required": false
+     }
+    ],
+    "fill": [],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   },
+   {
+    "fi": 2,
+    "fields": [
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "kind",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "displayName",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "businessName",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "businessReg",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "url",
+      "name": "website",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "contact",
+      "required": true
+     }
+    ],
+    "fill": [
+     "kind=individual",
+     "displayname=UI Sweep Test",
+     "businessname=UI Sweep Test",
+     "businessreg=uisweep",
+     "contact=uisweep"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   }
+  ],
+  "skipped": [],
+  "url": "https://promota.click/business.html",
+  "title": "Business console — Promota campaigns"
+ },
+ {
+  "page": "/admin.html",
+  "loadErrors": [],
+  "clicks": [
+   {
+    "label": "Skip to content",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Promota admin",
+    "ok": true,
+    "nav": "https://promota.click/",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Theme",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "Sign in",
+    "ok": true,
+    "nav": "https://promota.click/?next=/admin.html",
+    "modal": null,
+    "errors": []
+   },
+   {
+    "label": "My dashboard",
+    "ok": true,
+    "nav": null,
+    "modal": null,
+    "errors": []
+   }
+  ],
+  "forms": [
+   {
+    "fi": 0,
+    "fields": [
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "users-state",
+      "required": false
+     },
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "users-role",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "users-q",
+      "required": false
+     }
+    ],
+    "fill": [
+     "users-state=pending",
+     "users-role=promoter",
+     "users-q=uisweep"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   },
+   {
+    "fi": 1,
+    "fields": [
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "review-state",
+      "required": false
+     }
+    ],
+    "fill": [
+     "review-state=checking"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   },
+   {
+    "fi": 2,
+    "fields": [
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "c-title",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "text",
+      "name": "c-platform",
+      "required": true
+     },
+     {
+      "tag": "SELECT",
+      "type": "select-one",
+      "name": "c-objective",
+      "required": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "type": "textarea",
+      "name": "c-brief",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "c-budget",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "c-price",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "c-share",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "c-floor",
+      "required": true
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "c-reserve",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "c-hold",
+      "required": false
+     },
+     {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "c-pause",
+      "required": false
+     }
+    ],
+    "fill": [
+     "c-title=uisweep",
+     "c-platform=uisweep",
+     "c-objective=signup",
+     "c-brief=testmsg"
+    ],
+    "submitted": true,
+    "posts": [],
+    "status": "",
+    "errors": []
+   }
+  ],
+  "skipped": [],
+  "url": "https://promota.click/admin.html",
+  "title": "Admin Console — Promota"
+ }
+]
