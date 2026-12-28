@@ -1,12 +1,11 @@
 # Creator Delivery Protocol
 
-**Status:** implemented in migration `0018_task_policy_gate.sql`, `api/business.mjs`,
-`api/routes.mjs`, `apps/web/business.js` and `apps/web/dashboard.js`.
+**Status:** Existing delivery-policy implementation record. The managed-promotion target operating model is defined separately in [MANAGED-PROMOTION-REWARD-MODEL.md](MANAGED-PROMOTION-REWARD-MODEL.md).
 **Date:** 2026-10-26.
 
-This document is the operating model for how Promota hands work to a creator. It exists
-so the product can keep paying creators without selling engagement that platforms
-prohibit.
+**Important distinction:** This protocol documents existing task and platform-policy behaviour. It must not be read as the complete future campaigner/Promota/promoter commercial and settlement model. The target model requires Promota to manage the campaign and promoter reward fulfilment, with promoters choosing among supported cash, airtime and data options. Campaigners must not directly pay promoters or control promoter reward methods/providers. Existing code, migrations and live provider state remain authoritative for what is implemented today; do not claim target behaviour is live until its acceptance criteria are implemented and verified.
+
+This document records how Promota hands work to a creator while avoiding the sale of engagement that platforms prohibit.
 
 ---
 
@@ -48,7 +47,7 @@ Rules 2–5 are enforced in `claim_task()`; a client cannot skip them.
 - **One active task per campaign per creator.** Prevents the same account from posting
   the same campaign repeatedly in a short window. A creator can take another task from
   the same campaign only after the previous one is paid.
-- **Staggered release.** `tasks.release_at` lets an admin or the campaign scheduler
+- **Staggered release.** `tasks.release_at` lets an admin or campaign scheduler
   release work in waves (for example 10 tasks every 30 minutes) instead of all at once.
   The dashboard hides unreleased tasks and `claim_task()` refuses them.
 - **Per-campaign cap.** The number of live tasks is bounded by the campaign budget and
