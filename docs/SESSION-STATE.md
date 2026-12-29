@@ -1,8 +1,17 @@
 # SESSION-STATE — live resume point (owner-requested, update as work progresses)
 
-**Updated:** 2026-12-26 (resume after power cut) · **Repo HEAD at resume:** `8a2ae59` (main == origin/main)
+**Updated:** 2026-12-29 · **Repo HEAD:** `3dfab02` (main == origin/main; 0021 set
+still uncommitted/unpushed on purpose — see `PROOF/RECHECK-20261229/REPORT.md`)
 **Purpose:** any session can resume the Promota OTP-unblock work from here
 without re-discovery. Read this + STATUS.md top section first.
+
+## Latest resume pointer (2026-12-29)
+- Live still healthy at 20/20 migrations (`/readyz` 200 ready:true); live UI
+  re-swept (11 pages, 158 real clicks, 0 console/page errors).
+- `0021` escrow fix + regression test + apply bundle remain prepared locally and
+  HELD: no zaew-owning account session, PAT, or DB password exists on this
+  machine (2026-12-29 re-audit confirmed; see STATUS.md top section).
+- OTP / BulkSMS / four-dashboard proof remain owner-gated (see below + REPORT).
 
 ## Approved by owner (2026-12-26, in chat)
 - Route D: probe Termii **v4 API** — key IN-MEMORY only (never print/commit),

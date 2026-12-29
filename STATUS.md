@@ -4,6 +4,26 @@
 **Rule:** nothing below is claimed without a passing check. Items that
 cannot be proven here are marked UNVERIFIED with their proof venue, never passed.
 
+## Latest verified state (2026-12-29)
+
+- **Live re-verified** (`PROOF/RECHECK-20261229/REPORT.md`): `/healthz` 200
+  (`smsProvider:"termii"`); `/readyz` 200 `ready:true` `{repo:20, applied:20}`;
+  `verifyLive` 19 PASS / 0 FAIL / 1 SKIP (`ALL HOLD`); `npm run site` 228 PASS /
+  0 FAIL; `npm test` exit 0 (733 PASS, `UI WIRING: PASS`, `DOM CONTRACT: PASS`,
+  escrow suite 7/0). `0021` bundle checksum `2956f1b7eccaf7fc` matches the
+  migration; the set remains uncommitted/unpushed on purpose.
+- **Live UI re-sweep** (`ui/` + `ui2/`): 11 pages, 158 real clicks, 0 console /
+  page errors, 0 failed HTTP responses. The 28 "not found" clicks in pass 1
+  were harness navigation races on blog/contact (not site defects) and re-ran
+  clean with a navigation-aware harness (`ui2/`: blog 26 + contact 15 = 41
+  clicks, 0 not found, 0 errors). Money paths still not clicked.
+- **Owner gates re-audited, unchanged:** zaew owning account unresolved (vault
+  DB password 28P01; no PAT; only live key belongs to old `ykyv`; browser
+  sessions expired/403; GitHub Actions has no SQL path) -> `0021` push+apply
+  held. OTP still needs owner Gmail verification link + BulkSMS token + Hostinger
+  env access; authenticated four-dashboard proof waits on OTP or zaew DB access.
+  No production rows written; no secrets printed or committed.
+
 ## Latest verified state (2026-12-27)
 
 - **Conclude campaign** (`PROOF/CONCLUDE-20261227/CONCLUSION.md`): live UI swept
